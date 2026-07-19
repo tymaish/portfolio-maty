@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#fff7ed"/>
+  <g fill="#fdba74">
+    <circle cx="240" cy="150" r="36"/>
+    <rect x="200" y="196" width="80" height="90" rx="16"/>
+    <circle cx="400" cy="150" r="36"/>
+    <rect x="360" y="196" width="80" height="90" rx="16"/>
+  </g>
+  <text x="320" y="330" font-family="Arial, sans-serif" font-size="20" fill="#c2410c" text-anchor="middle">Tableau de bord RH — à venir</text>
+</svg>

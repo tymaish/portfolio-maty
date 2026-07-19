@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* Dark mode driven by a `.dark` class on <html>, toggled by useDarkMode.js — not by prefers-color-scheme alone. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --color-surface: #ffffff;
+  --color-surface-dark: #0b1120;
+  --color-surface-alt: #f8fafc;
+  --color-surface-alt-dark: #161d2e;
+  --color-ink: #0f172a;
+  --color-ink-dark: #f1f5f9;
+  --color-ink-muted: #475569;
+  --color-ink-muted-dark: #94a3b8;
+  --color-border: #e2e8f0;
+  --color-border-dark: #263248;
+  --color-accent: #2563eb;
+  --color-accent-dark: #60a5fa;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface text-ink antialiased dark:bg-surface-dark dark:text-ink-dark;
+    font-family: var(--font-sans);
+  }
+
+  ::selection {
+    @apply bg-accent/20;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer utilities {
+  .focus-ring {
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-surface dark:focus-visible:ring-accent-dark dark:focus-visible:ring-offset-surface-dark;
+  }
+
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-accent focus:px-4 focus:py-2 focus:text-white;
+  }
+}

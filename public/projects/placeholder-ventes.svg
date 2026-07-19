@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#eff6ff"/>
+  <g stroke="#93c5fd" stroke-width="3" fill="none">
+    <polyline points="60,260 160,200 260,230 360,140 460,170 560,90"/>
+  </g>
+  <text x="320" y="320" font-family="Arial, sans-serif" font-size="20" fill="#1d4ed8" text-anchor="middle">Analyse des ventes — à venir</text>
+</svg>

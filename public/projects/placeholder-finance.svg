@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#f0fdf4"/>
+  <g fill="#86efac">
+    <rect x="80" y="200" width="40" height="100"/>
+    <rect x="150" y="160" width="40" height="140"/>
+    <rect x="220" y="220" width="40" height="80"/>
+    <rect x="290" y="120" width="40" height="180"/>
+    <rect x="360" y="180" width="40" height="120"/>
+    <rect x="430" y="100" width="40" height="200"/>
+  </g>
+  <text x="320" y="330" font-family="Arial, sans-serif" font-size="20" fill="#15803d" text-anchor="middle">Dashboard financier — à venir</text>
+</svg>
