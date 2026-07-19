@@ -4,8 +4,7 @@ export const siteConfig = {
   name: 'Maty Thiaw',
   role: 'Data Analyst Junior — Finance & Business Intelligence',
   location: 'Dakar, Sénégal',
-  // TODO(maty): remplacez par votre email réel
-  email: 'maty.thiaw@example.com',
+  email: 'matyemploi@gmail.com',
   // TODO(maty): remplacez par votre profil LinkedIn réel
   linkedin: 'https://www.linkedin.com/in/maty-thiaw-placeholder',
   github: 'https://github.com/tymaish',
