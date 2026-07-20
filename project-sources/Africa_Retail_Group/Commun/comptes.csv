@@ -1,0 +1,73 @@
+﻿ID_Compte,Libelle,Type,Classe
+101,Capital social,Passif,1
+106,Réserves,Passif,1
+120,Résultat de l'exercice,Passif,1
+164,Emprunts bancaires,Passif,1
+171,Dettes de location,Passif,1
+201,Frais de développement,Actif,2
+211,Terrains,Actif,2
+213,Constructions,Actif,2
+215,Matériel et outillage,Actif,2
+218,Matériel de transport,Actif,2
+244,Matériel informatique,Actif,2
+271,Titres de participation,Actif,2
+281,Amort. constructions,Actif,2
+283,Amort. installations,Actif,2
+284,Amort. matériel,Actif,2
+301,Stocks de marchandises,Actif,3
+303,Stocks de matières premières,Actif,3
+351,Stocks de produits finis,Actif,3
+361,Stocks en cours de route,Actif,3
+391,Provisions pour stocks,Passif,3
+401,Fournisseurs,Passif,4
+403,Fournisseurs-effets à payer,Passif,4
+411,Clients,Actif,4
+413,Clients-effets à recevoir,Actif,4
+416,Clients douteux,Actif,4
+421,Personnel - rémunérations dues,Passif,4
+431,Organismes sociaux,Passif,4
+441,État - impôts et taxes,Passif,4
+471,Comptes d'attente,Actif,4
+481,Charges constatées d'avance,Actif,4
+486,Produits constatés d'avance,Passif,4
+511,Banque,Actif,5
+521,Caisse,Actif,5
+532,Virements internes,Actif,5
+571,Dépôts en banque,Actif,5
+601,Achats de marchandises,Charge,6
+603,Achats de matières premières,Charge,6
+604,Achats d'emballages,Charge,6
+611,Sous-traitance générale,Charge,6
+612,Redevances de crédit-bail,Charge,6
+613,Locations,Charge,6
+614,Entretien et réparations,Charge,6
+615,Primes d'assurance,Charge,6
+616,Études et recherches,Charge,6
+621,Services bancaires,Charge,6
+622,Rémunérations d'intermédiaires,Charge,6
+623,Publicité et promotion,Charge,6
+625,Frais de déplacement,Charge,6
+626,Frais postaux et télécommunications,Charge,6
+631,Impôts et taxes sur rémunérations,Charge,6
+633,Impôts et taxes sur le chiffre d'affaires,Charge,6
+641,Rémunérations du personnel,Charge,6
+643,Primes et gratifications,Charge,6
+645,Charges sociales,Charge,6
+651,Pertes sur créances,Charge,6
+661,Charges d'intérêts,Charge,6
+671,Charges exceptionnelles,Charge,6
+681,Dotations aux amortissements,Charge,6
+691,Impôts sur les bénéfices,Charge,6
+701,Ventes de marchandises,Produit,7
+702,Ventes de produits finis,Produit,7
+706,Prestations de services,Produit,7
+707,Ventes de marchandises (export),Produit,7
+708,Produits accessoires,Produit,7
+709,RRR accordés,Produit,7
+713,Variation des stocks,Produit,7
+740,Subventions d'exploitation,Produit,7
+751,Produits des participations,Produit,7
+756,Revenus des créances,Produit,7
+761,Produits d'intérêts,Produit,7
+771,Produits exceptionnels,Produit,7
+781,Reprises sur amortissements,Produit,7

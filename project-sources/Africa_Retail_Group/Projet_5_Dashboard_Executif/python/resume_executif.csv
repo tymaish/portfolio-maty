@@ -1,0 +1,18 @@
+﻿Domaine,Indicateur,Valeur,Unité
+Ventes,CA Total,6783516335.0,FCFA
+Ventes,Nombre de ventes,55000.0,Ventes
+Ventes,Nombre de pays,5.0,Pays
+Finance,CA (résultats),35578828387.0,FCFA
+Finance,Marge brute totale,13031329360.0,FCFA
+Finance,EBITDA total,4438483336.0,FCFA
+Finance,Résultat net total,2634534719.0,FCFA
+Finance,Solde trésorerie (dernier mois),5659608514.0,FCFA
+Clients,Nombre de clients,14914.0,Clients
+Clients,Panier moyen,138299.23394126323,FCFA
+Clients,Churn moyen,41.279200750972244,%
+Clients,Score satisfaction moyen,6.144244779018941,/10
+RH,Effectif total,2050.0,Employés
+RH,Effectif actif,1431.0,Employés
+RH,Turnover moyen,4.861111111111111,%
+RH,Absentéisme moyen,8.36111111111111,%
+Croissance,Croissance 2023-2025,13.11103312577766,%

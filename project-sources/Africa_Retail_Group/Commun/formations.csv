@@ -1,0 +1,530 @@
+﻿ID_Formation,ID_Employe,Theme,Date_Debut,Date_Fin,Duree_Jours,Formateur,Cout_Unitaire,Statut,Evaluation_Pct
+FOR-00001,EMP-00267,Vente et négociation,2023-12-17,2023-12-21,4,Externe,268144,Planifiée,93.0
+FOR-00002,EMP-01855,Vente et négociation,2023-12-17,2023-12-21,4,Externe,268144,En cours,88.0
+FOR-00003,EMP-00605,Vente et négociation,2023-12-17,2023-12-21,4,Externe,268144,Terminée,90.0
+FOR-00004,EMP-00615,Vente et négociation,2023-12-17,2023-12-21,4,Interne,268144,Terminée,71.0
+FOR-00005,EMP-01314,Vente et négociation,2023-12-17,2023-12-21,4,Externe,268144,Terminée,
+FOR-00006,EMP-00392,Vente et négociation,2023-12-17,2023-12-21,4,Interne,268144,En cours,70.0
+FOR-00007,EMP-00155,Vente et négociation,2023-12-17,2023-12-21,4,Interne,268144,Terminée,84.0
+FOR-00008,EMP-00127,Vente et négociation,2023-12-17,2023-12-21,4,Externe,268144,Terminée,91.0
+FOR-00009,EMP-01761,Vente et négociation,2023-12-17,2023-12-21,4,Externe,268144,En cours,84.0
+FOR-00010,EMP-01099,Vente et négociation,2023-12-17,2023-12-21,4,Externe,268144,Terminée,98.0
+FOR-00011,EMP-01944,Vente et négociation,2023-12-17,2023-12-21,4,Externe,268144,En cours,
+FOR-00012,EMP-00352,Vente et négociation,2023-12-17,2023-12-21,4,Externe,268144,Terminée,67.0
+FOR-00013,EMP-00661,Vente et négociation,2023-12-17,2023-12-21,4,Externe,268144,Terminée,
+FOR-00014,EMP-01917,Vente et négociation,2023-12-17,2023-12-21,4,Externe,268144,En cours,62.0
+FOR-00015,EMP-01347,Vente et négociation,2023-12-17,2023-12-21,4,Interne,268144,En cours,76.0
+FOR-00016,EMP-01239,Vente et négociation,2023-12-17,2023-12-21,4,Externe,268144,Terminée,77.0
+FOR-00017,EMP-01569,Vente et négociation,2023-12-17,2023-12-21,4,Interne,268144,En cours,82.0
+FOR-00018,EMP-01983,Vente et négociation,2023-12-17,2023-12-21,4,Interne,268144,Terminée,83.0
+FOR-00019,EMP-00599,Vente et négociation,2023-12-17,2023-12-21,4,Externe,268144,Planifiée,85.0
+FOR-00020,EMP-00228,Vente et négociation,2023-12-17,2023-12-21,4,Externe,268144,Terminée,85.0
+FOR-00021,EMP-00875,Vente et négociation,2023-12-17,2023-12-21,4,Interne,268144,Terminée,62.0
+FOR-00022,EMP-01400,Vente et négociation,2023-12-17,2023-12-21,4,Interne,268144,Terminée,99.0
+FOR-00023,EMP-00316,Vente et négociation,2023-12-17,2023-12-21,4,Interne,268144,Terminée,85.0
+FOR-00024,EMP-01792,Vente et négociation,2023-12-17,2023-12-21,4,Interne,268144,En cours,
+FOR-00025,EMP-00821,Vente et négociation,2023-12-17,2023-12-21,4,Interne,268144,Terminée,61.0
+FOR-00026,EMP-00003,Anglais professionnel,2023-10-04,2023-10-08,4,Interne,207507,Terminée,100.0
+FOR-00027,EMP-01369,Anglais professionnel,2023-10-04,2023-10-08,4,Externe,207507,Planifiée,
+FOR-00028,EMP-00546,Anglais professionnel,2023-10-04,2023-10-08,4,Interne,207507,En cours,73.0
+FOR-00029,EMP-00708,Anglais professionnel,2023-10-04,2023-10-08,4,Interne,207507,Terminée,75.0
+FOR-00030,EMP-00101,Anglais professionnel,2023-10-04,2023-10-08,4,Externe,207507,Terminée,97.0
+FOR-00031,EMP-01896,Anglais professionnel,2023-10-04,2023-10-08,4,Interne,207507,Terminée,
+FOR-00032,EMP-01041,Anglais professionnel,2023-10-04,2023-10-08,4,Interne,207507,Planifiée,97.0
+FOR-00033,EMP-00080,Anglais professionnel,2023-10-04,2023-10-08,4,Interne,207507,Planifiée,63.0
+FOR-00034,EMP-00276,Anglais professionnel,2023-10-04,2023-10-08,4,Externe,207507,Planifiée,87.0
+FOR-00035,EMP-01798,Anglais professionnel,2023-10-04,2023-10-08,4,Interne,207507,Terminée,
+FOR-00036,EMP-01149,Anglais professionnel,2023-10-04,2023-10-08,4,Externe,207507,Terminée,68.0
+FOR-00037,EMP-00305,Anglais professionnel,2023-10-04,2023-10-08,4,Externe,207507,Terminée,68.0
+FOR-00038,EMP-01474,Anglais professionnel,2023-10-04,2023-10-08,4,Externe,207507,Terminée,85.0
+FOR-00039,EMP-01622,Anglais professionnel,2023-10-04,2023-10-08,4,Externe,207507,Terminée,72.0
+FOR-00040,EMP-01625,Anglais professionnel,2023-10-04,2023-10-08,4,Interne,207507,Terminée,85.0
+FOR-00041,EMP-01817,Anglais professionnel,2023-10-04,2023-10-08,4,Externe,207507,Terminée,62.0
+FOR-00042,EMP-00863,Anglais professionnel,2023-10-04,2023-10-08,4,Interne,207507,Planifiée,93.0
+FOR-00043,EMP-01413,Anglais professionnel,2023-10-04,2023-10-08,4,Interne,207507,Terminée,75.0
+FOR-00044,EMP-01656,Anglais professionnel,2023-10-04,2023-10-08,4,Interne,207507,Planifiée,73.0
+FOR-00045,EMP-01248,Anglais professionnel,2023-10-04,2023-10-08,4,Interne,207507,Terminée,80.0
+FOR-00046,EMP-00625,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,En cours,98.0
+FOR-00047,EMP-01139,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,En cours,64.0
+FOR-00048,EMP-00366,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,Terminée,
+FOR-00049,EMP-01459,Digital marketing,2023-04-27,2023-05-01,4,Externe,229080,Terminée,91.0
+FOR-00050,EMP-00786,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,Terminée,82.0
+FOR-00051,EMP-01564,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,Terminée,
+FOR-00052,EMP-00033,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,En cours,60.0
+FOR-00053,EMP-00192,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,Terminée,64.0
+FOR-00054,EMP-01098,Digital marketing,2023-04-27,2023-05-01,4,Externe,229080,Terminée,88.0
+FOR-00055,EMP-01010,Digital marketing,2023-04-27,2023-05-01,4,Externe,229080,Terminée,71.0
+FOR-00056,EMP-00889,Digital marketing,2023-04-27,2023-05-01,4,Externe,229080,Terminée,78.0
+FOR-00057,EMP-01626,Digital marketing,2023-04-27,2023-05-01,4,Externe,229080,Planifiée,83.0
+FOR-00058,EMP-00690,Digital marketing,2023-04-27,2023-05-01,4,Externe,229080,Planifiée,68.0
+FOR-00059,EMP-00039,Digital marketing,2023-04-27,2023-05-01,4,Externe,229080,En cours,90.0
+FOR-00060,EMP-01036,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,Terminée,84.0
+FOR-00061,EMP-00271,Digital marketing,2023-04-27,2023-05-01,4,Externe,229080,Terminée,
+FOR-00062,EMP-00862,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,Terminée,76.0
+FOR-00063,EMP-00709,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,En cours,78.0
+FOR-00064,EMP-01330,Digital marketing,2023-04-27,2023-05-01,4,Externe,229080,Terminée,
+FOR-00065,EMP-00767,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,Planifiée,62.0
+FOR-00066,EMP-01673,Digital marketing,2023-04-27,2023-05-01,4,Externe,229080,Planifiée,78.0
+FOR-00067,EMP-01938,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,Planifiée,96.0
+FOR-00068,EMP-00677,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,Terminée,73.0
+FOR-00069,EMP-01512,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,Terminée,70.0
+FOR-00070,EMP-00934,Digital marketing,2023-04-27,2023-05-01,4,Externe,229080,Planifiée,
+FOR-00071,EMP-00630,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,Planifiée,95.0
+FOR-00072,EMP-01328,Digital marketing,2023-04-27,2023-05-01,4,Externe,229080,En cours,
+FOR-00073,EMP-01077,Digital marketing,2023-04-27,2023-05-01,4,Interne,229080,Terminée,78.0
+FOR-00074,EMP-02024,Intelligence artificielle,2023-10-21,2023-10-26,5,Interne,109491,Terminée,93.0
+FOR-00075,EMP-00623,Intelligence artificielle,2023-10-21,2023-10-26,5,Externe,109491,Terminée,83.0
+FOR-00076,EMP-00192,Intelligence artificielle,2023-10-21,2023-10-26,5,Interne,109491,Terminée,93.0
+FOR-00077,EMP-01586,Intelligence artificielle,2023-10-21,2023-10-26,5,Interne,109491,Terminée,100.0
+FOR-00078,EMP-01908,Intelligence artificielle,2023-10-21,2023-10-26,5,Interne,109491,Terminée,
+FOR-00079,EMP-00535,Intelligence artificielle,2023-10-21,2023-10-26,5,Interne,109491,Terminée,81.0
+FOR-00080,EMP-01102,Intelligence artificielle,2023-10-21,2023-10-26,5,Interne,109491,Planifiée,
+FOR-00081,EMP-00828,Intelligence artificielle,2023-10-21,2023-10-26,5,Externe,109491,Planifiée,88.0
+FOR-00082,EMP-01086,Intelligence artificielle,2023-10-21,2023-10-26,5,Interne,109491,Terminée,96.0
+FOR-00083,EMP-00642,Intelligence artificielle,2023-10-21,2023-10-26,5,Externe,109491,Terminée,82.0
+FOR-00084,EMP-00742,Intelligence artificielle,2023-10-21,2023-10-26,5,Externe,109491,Planifiée,84.0
+FOR-00085,EMP-00814,Intelligence artificielle,2023-10-21,2023-10-26,5,Interne,109491,Terminée,76.0
+FOR-00086,EMP-01601,Intelligence artificielle,2023-10-21,2023-10-26,5,Interne,109491,En cours,77.0
+FOR-00087,EMP-01028,Intelligence artificielle,2023-10-21,2023-10-26,5,Externe,109491,Terminée,82.0
+FOR-00088,EMP-01624,Intelligence artificielle,2023-10-21,2023-10-26,5,Interne,109491,Terminée,82.0
+FOR-00089,EMP-00175,Intelligence artificielle,2023-10-21,2023-10-26,5,Externe,109491,Terminée,
+FOR-00090,EMP-00229,Intelligence artificielle,2023-10-21,2023-10-26,5,Externe,109491,Terminée,74.0
+FOR-00091,EMP-00999,Intelligence artificielle,2023-10-21,2023-10-26,5,Interne,109491,Terminée,70.0
+FOR-00092,EMP-01507,Intelligence artificielle,2023-10-21,2023-10-26,5,Externe,109491,Terminée,78.0
+FOR-00093,EMP-01615,Intelligence artificielle,2023-10-21,2023-10-26,5,Externe,109491,En cours,72.0
+FOR-00094,EMP-00804,Intelligence artificielle,2023-10-21,2023-10-26,5,Externe,109491,Terminée,
+FOR-00095,EMP-00610,Intelligence artificielle,2023-10-21,2023-10-26,5,Interne,109491,En cours,85.0
+FOR-00096,EMP-01758,Intelligence artificielle,2023-10-21,2023-10-26,5,Externe,109491,Terminée,62.0
+FOR-00097,EMP-00783,Intelligence artificielle,2023-10-21,2023-10-26,5,Externe,109491,Terminée,95.0
+FOR-00098,EMP-01702,Intelligence artificielle,2023-10-21,2023-10-26,5,Externe,109491,Planifiée,70.0
+FOR-00099,EMP-00596,Intelligence artificielle,2023-10-21,2023-10-26,5,Interne,109491,Terminée,62.0
+FOR-00100,EMP-01446,Gestion des stocks,2023-10-06,2023-10-07,1,Externe,279723,Terminée,83.0
+FOR-00101,EMP-01925,Gestion des stocks,2023-10-06,2023-10-07,1,Interne,279723,Terminée,77.0
+FOR-00102,EMP-00722,Gestion des stocks,2023-10-06,2023-10-07,1,Externe,279723,Terminée,95.0
+FOR-00103,EMP-01095,Gestion des stocks,2023-10-06,2023-10-07,1,Externe,279723,Terminée,79.0
+FOR-00104,EMP-01247,Gestion des stocks,2023-10-06,2023-10-07,1,Interne,279723,Terminée,
+FOR-00105,EMP-00892,Gestion des stocks,2023-10-06,2023-10-07,1,Externe,279723,Terminée,80.0
+FOR-00106,EMP-01488,Gestion des stocks,2023-10-06,2023-10-07,1,Externe,279723,Terminée,100.0
+FOR-00107,EMP-00852,Gestion des stocks,2023-10-06,2023-10-07,1,Interne,279723,Planifiée,66.0
+FOR-00108,EMP-00525,Gestion des stocks,2023-10-06,2023-10-07,1,Externe,279723,Terminée,68.0
+FOR-00109,EMP-01771,Gestion des stocks,2023-10-06,2023-10-07,1,Externe,279723,En cours,
+FOR-00110,EMP-01175,Gestion des stocks,2023-10-06,2023-10-07,1,Externe,279723,Terminée,
+FOR-00111,EMP-00918,Gestion des stocks,2023-10-06,2023-10-07,1,Interne,279723,Terminée,
+FOR-00112,EMP-00678,Gestion des stocks,2023-10-06,2023-10-07,1,Interne,279723,En cours,61.0
+FOR-00113,EMP-00238,Gestion des stocks,2023-10-06,2023-10-07,1,Externe,279723,Planifiée,
+FOR-00114,EMP-00450,Gestion des stocks,2023-10-06,2023-10-07,1,Interne,279723,Terminée,62.0
+FOR-00115,EMP-00059,Gestion des stocks,2023-10-06,2023-10-07,1,Externe,279723,Terminée,
+FOR-00116,EMP-01147,Gestion des stocks,2023-10-06,2023-10-07,1,Externe,279723,Terminée,77.0
+FOR-00117,EMP-01999,Gestion des stocks,2023-10-06,2023-10-07,1,Externe,279723,Planifiée,69.0
+FOR-00118,EMP-00456,Gestion des stocks,2023-10-06,2023-10-07,1,Interne,279723,Terminée,73.0
+FOR-00119,EMP-00233,Management,2023-11-12,2023-11-16,4,Externe,197514,Terminée,
+FOR-00120,EMP-00983,Management,2023-11-12,2023-11-16,4,Externe,197514,Terminée,
+FOR-00121,EMP-00089,Management,2023-11-12,2023-11-16,4,Externe,197514,En cours,88.0
+FOR-00122,EMP-00063,Management,2023-11-12,2023-11-16,4,Externe,197514,Terminée,81.0
+FOR-00123,EMP-00075,Management,2023-11-12,2023-11-16,4,Interne,197514,Terminée,67.0
+FOR-00124,EMP-01038,Management,2023-11-12,2023-11-16,4,Externe,197514,En cours,61.0
+FOR-00125,EMP-00116,Management,2023-11-12,2023-11-16,4,Interne,197514,En cours,88.0
+FOR-00126,EMP-00655,Management,2023-11-12,2023-11-16,4,Interne,197514,Terminée,86.0
+FOR-00127,EMP-00131,Management,2023-11-12,2023-11-16,4,Externe,197514,Terminée,71.0
+FOR-00128,EMP-00018,Management,2023-11-12,2023-11-16,4,Externe,197514,En cours,83.0
+FOR-00129,EMP-00054,Management,2023-11-12,2023-11-16,4,Externe,197514,Terminée,99.0
+FOR-00130,EMP-00015,Management,2023-11-12,2023-11-16,4,Interne,197514,Terminée,81.0
+FOR-00131,EMP-02009,Management,2023-11-12,2023-11-16,4,Interne,197514,Terminée,88.0
+FOR-00132,EMP-00073,Management,2023-11-12,2023-11-16,4,Interne,197514,Planifiée,
+FOR-00133,EMP-01528,Management,2023-11-12,2023-11-16,4,Interne,197514,Terminée,70.0
+FOR-00134,EMP-00408,Management,2023-11-12,2023-11-16,4,Interne,197514,Terminée,
+FOR-00135,EMP-00841,Management,2023-11-12,2023-11-16,4,Interne,197514,Terminée,93.0
+FOR-00136,EMP-00731,Management,2023-11-12,2023-11-16,4,Externe,197514,Planifiée,85.0
+FOR-00137,EMP-01983,Management,2023-11-12,2023-11-16,4,Externe,197514,Terminée,71.0
+FOR-00138,EMP-00954,Management,2023-11-12,2023-11-16,4,Externe,197514,Terminée,78.0
+FOR-00139,EMP-00052,Management,2023-11-12,2023-11-16,4,Interne,197514,Terminée,
+FOR-00140,EMP-01559,Management,2023-11-12,2023-11-16,4,Interne,197514,En cours,60.0
+FOR-00141,EMP-01523,Management,2023-11-12,2023-11-16,4,Externe,197514,Terminée,61.0
+FOR-00142,EMP-01016,Management,2023-11-12,2023-11-16,4,Externe,197514,En cours,90.0
+FOR-00143,EMP-01602,Management,2023-11-12,2023-11-16,4,Externe,197514,En cours,84.0
+FOR-00144,EMP-01622,Management,2023-11-12,2023-11-16,4,Externe,197514,Terminée,60.0
+FOR-00145,EMP-00085,Management,2023-11-12,2023-11-16,4,Interne,197514,Terminée,83.0
+FOR-00146,EMP-01154,Management,2023-11-12,2023-11-16,4,Externe,197514,Planifiée,
+FOR-00147,EMP-00520,Management,2023-11-12,2023-11-16,4,Externe,197514,En cours,94.0
+FOR-00148,EMP-01590,Digital marketing,2023-10-05,2023-10-08,3,Interne,257304,Planifiée,80.0
+FOR-00149,EMP-01526,Digital marketing,2023-10-05,2023-10-08,3,Interne,257304,Terminée,86.0
+FOR-00150,EMP-00790,Digital marketing,2023-10-05,2023-10-08,3,Interne,257304,Terminée,69.0
+FOR-00151,EMP-00075,Digital marketing,2023-10-05,2023-10-08,3,Interne,257304,Planifiée,87.0
+FOR-00152,EMP-01389,Digital marketing,2023-10-05,2023-10-08,3,Externe,257304,En cours,75.0
+FOR-00153,EMP-01574,Comptabilité OHADA,2023-05-07,2023-05-12,5,Externe,160391,Terminée,61.0
+FOR-00154,EMP-01700,Comptabilité OHADA,2023-05-07,2023-05-12,5,Externe,160391,En cours,77.0
+FOR-00155,EMP-02022,Comptabilité OHADA,2023-05-07,2023-05-12,5,Interne,160391,En cours,68.0
+FOR-00156,EMP-00883,Comptabilité OHADA,2023-05-07,2023-05-12,5,Externe,160391,Terminée,63.0
+FOR-00157,EMP-00704,Comptabilité OHADA,2023-05-07,2023-05-12,5,Interne,160391,Planifiée,
+FOR-00158,EMP-01618,Comptabilité OHADA,2023-05-07,2023-05-12,5,Externe,160391,Terminée,64.0
+FOR-00159,EMP-00908,Comptabilité OHADA,2023-05-07,2023-05-12,5,Interne,160391,Terminée,87.0
+FOR-00160,EMP-01598,Comptabilité OHADA,2023-05-07,2023-05-12,5,Externe,160391,Terminée,69.0
+FOR-00161,EMP-01769,Comptabilité OHADA,2023-05-07,2023-05-12,5,Externe,160391,Terminée,
+FOR-00162,EMP-01622,Comptabilité OHADA,2023-05-07,2023-05-12,5,Externe,160391,En cours,66.0
+FOR-00163,EMP-01508,Comptabilité OHADA,2023-05-07,2023-05-12,5,Externe,160391,Planifiée,85.0
+FOR-00164,EMP-01919,Comptabilité OHADA,2023-05-07,2023-05-12,5,Interne,160391,Terminée,75.0
+FOR-00165,EMP-01699,Analyse de données,2023-03-28,2023-03-30,2,Interne,121972,Terminée,72.0
+FOR-00166,EMP-02008,Analyse de données,2023-03-28,2023-03-30,2,Externe,121972,En cours,65.0
+FOR-00167,EMP-01051,Analyse de données,2023-03-28,2023-03-30,2,Externe,121972,Planifiée,97.0
+FOR-00168,EMP-01285,Analyse de données,2023-03-28,2023-03-30,2,Interne,121972,Terminée,62.0
+FOR-00169,EMP-01580,Analyse de données,2023-03-28,2023-03-30,2,Externe,121972,En cours,66.0
+FOR-00170,EMP-01790,Analyse de données,2023-03-28,2023-03-30,2,Externe,121972,Planifiée,97.0
+FOR-00171,EMP-00390,Analyse de données,2023-03-28,2023-03-30,2,Interne,121972,Planifiée,81.0
+FOR-00172,EMP-01596,Analyse de données,2023-03-28,2023-03-30,2,Interne,121972,Terminée,
+FOR-00173,EMP-01911,Analyse de données,2023-03-28,2023-03-30,2,Interne,121972,Planifiée,90.0
+FOR-00174,EMP-00366,Analyse de données,2023-03-28,2023-03-30,2,Interne,121972,Terminée,100.0
+FOR-00175,EMP-01136,Analyse de données,2023-03-28,2023-03-30,2,Externe,121972,Terminée,88.0
+FOR-00176,EMP-01354,Analyse de données,2023-03-28,2023-03-30,2,Interne,121972,Terminée,100.0
+FOR-00177,EMP-00407,Analyse de données,2023-03-28,2023-03-30,2,Externe,121972,Terminée,
+FOR-00178,EMP-01413,Analyse de données,2023-03-28,2023-03-30,2,Externe,121972,Terminée,
+FOR-00179,EMP-01630,Analyse de données,2023-03-28,2023-03-30,2,Interne,121972,Terminée,
+FOR-00180,EMP-00273,Analyse de données,2023-03-28,2023-03-30,2,Externe,121972,Terminée,81.0
+FOR-00181,EMP-00300,Analyse de données,2023-03-28,2023-03-30,2,Externe,121972,Terminée,
+FOR-00182,EMP-01050,Analyse de données,2023-03-28,2023-03-30,2,Interne,121972,Terminée,67.0
+FOR-00183,EMP-01834,Analyse de données,2023-03-28,2023-03-30,2,Externe,121972,Terminée,
+FOR-00184,EMP-01806,Analyse de données,2023-03-28,2023-03-30,2,Interne,121972,Terminée,83.0
+FOR-00185,EMP-01565,Analyse de données,2023-03-28,2023-03-30,2,Externe,121972,Planifiée,86.0
+FOR-00186,EMP-01029,Analyse de données,2023-03-28,2023-03-30,2,Interne,121972,Terminée,95.0
+FOR-00187,EMP-01015,Analyse de données,2023-03-28,2023-03-30,2,Interne,121972,Planifiée,81.0
+FOR-00188,EMP-01819,Analyse de données,2023-03-28,2023-03-30,2,Externe,121972,Terminée,87.0
+FOR-00189,EMP-01998,Analyse de données,2023-03-28,2023-03-30,2,Externe,121972,Terminée,70.0
+FOR-00190,EMP-01492,Analyse de données,2023-03-28,2023-03-30,2,Interne,121972,Terminée,92.0
+FOR-00191,EMP-00971,Analyse de données,2023-03-28,2023-03-30,2,Externe,121972,En cours,73.0
+FOR-00192,EMP-01940,Analyse de données,2024-08-11,2024-08-16,5,Interne,149263,Terminée,89.0
+FOR-00193,EMP-00012,Analyse de données,2024-08-11,2024-08-16,5,Externe,149263,Terminée,89.0
+FOR-00194,EMP-01018,Analyse de données,2024-08-11,2024-08-16,5,Externe,149263,En cours,98.0
+FOR-00195,EMP-00962,Analyse de données,2024-08-11,2024-08-16,5,Externe,149263,Terminée,99.0
+FOR-00196,EMP-01564,Analyse de données,2024-08-11,2024-08-16,5,Interne,149263,Terminée,98.0
+FOR-00197,EMP-00410,Analyse de données,2024-08-11,2024-08-16,5,Interne,149263,Terminée,68.0
+FOR-00198,EMP-01600,Analyse de données,2024-08-11,2024-08-16,5,Interne,149263,Terminée,
+FOR-00199,EMP-01502,Analyse de données,2024-08-11,2024-08-16,5,Interne,149263,Terminée,60.0
+FOR-00200,EMP-00194,Analyse de données,2024-08-11,2024-08-16,5,Externe,149263,Terminée,
+FOR-00201,EMP-01081,Analyse de données,2024-08-11,2024-08-16,5,Externe,149263,Terminée,98.0
+FOR-00202,EMP-01370,Analyse de données,2024-08-11,2024-08-16,5,Externe,149263,Terminée,98.0
+FOR-00203,EMP-00619,Analyse de données,2024-08-11,2024-08-16,5,Externe,149263,Terminée,91.0
+FOR-00204,EMP-01387,Analyse de données,2024-08-11,2024-08-16,5,Interne,149263,En cours,
+FOR-00205,EMP-00424,Service client,2024-10-12,2024-10-15,3,Externe,130993,Planifiée,90.0
+FOR-00206,EMP-01355,Service client,2024-10-12,2024-10-15,3,Externe,130993,En cours,67.0
+FOR-00207,EMP-00155,Service client,2024-10-12,2024-10-15,3,Externe,130993,Planifiée,65.0
+FOR-00208,EMP-01061,Service client,2024-10-12,2024-10-15,3,Externe,130993,En cours,64.0
+FOR-00209,EMP-00884,Service client,2024-10-12,2024-10-15,3,Externe,130993,Planifiée,71.0
+FOR-00210,EMP-01682,Service client,2024-10-12,2024-10-15,3,Externe,130993,Planifiée,70.0
+FOR-00211,EMP-00757,Service client,2024-10-12,2024-10-15,3,Externe,130993,Terminée,84.0
+FOR-00212,EMP-01683,Service client,2024-10-12,2024-10-15,3,Interne,130993,Planifiée,83.0
+FOR-00213,EMP-00705,Droit du travail,2024-02-09,2024-02-14,5,Externe,84859,Terminée,85.0
+FOR-00214,EMP-01673,Droit du travail,2024-02-09,2024-02-14,5,Interne,84859,Terminée,89.0
+FOR-00215,EMP-01502,Droit du travail,2024-02-09,2024-02-14,5,Externe,84859,Terminée,96.0
+FOR-00216,EMP-01240,Droit du travail,2024-02-09,2024-02-14,5,Externe,84859,Terminée,99.0
+FOR-00217,EMP-00010,Droit du travail,2024-02-09,2024-02-14,5,Interne,84859,Terminée,80.0
+FOR-00218,EMP-01628,Droit du travail,2024-02-09,2024-02-14,5,Externe,84859,Terminée,
+FOR-00219,EMP-00512,Droit du travail,2024-02-09,2024-02-14,5,Externe,84859,Terminée,78.0
+FOR-00220,EMP-00106,Intelligence artificielle,2024-10-06,2024-10-08,2,Externe,234515,Terminée,69.0
+FOR-00221,EMP-00527,Intelligence artificielle,2024-10-06,2024-10-08,2,Interne,234515,Terminée,
+FOR-00222,EMP-00637,Intelligence artificielle,2024-10-06,2024-10-08,2,Externe,234515,En cours,95.0
+FOR-00223,EMP-00596,Intelligence artificielle,2024-10-06,2024-10-08,2,Interne,234515,En cours,87.0
+FOR-00224,EMP-00111,Intelligence artificielle,2024-10-06,2024-10-08,2,Externe,234515,Terminée,77.0
+FOR-00225,EMP-00007,Communication,2024-06-20,2024-06-23,3,Interne,147561,Terminée,96.0
+FOR-00226,EMP-00191,Communication,2024-06-20,2024-06-23,3,Interne,147561,Terminée,71.0
+FOR-00227,EMP-00077,Communication,2024-06-20,2024-06-23,3,Externe,147561,Terminée,
+FOR-00228,EMP-00848,Communication,2024-06-20,2024-06-23,3,Interne,147561,Terminée,84.0
+FOR-00229,EMP-00438,Communication,2024-06-20,2024-06-23,3,Externe,147561,Terminée,62.0
+FOR-00230,EMP-00530,Communication,2024-06-20,2024-06-23,3,Interne,147561,Terminée,86.0
+FOR-00231,EMP-00661,Communication,2024-06-20,2024-06-23,3,Externe,147561,Terminée,79.0
+FOR-00232,EMP-00759,Communication,2024-06-20,2024-06-23,3,Interne,147561,Terminée,99.0
+FOR-00233,EMP-00703,Communication,2024-06-20,2024-06-23,3,Interne,147561,Terminée,92.0
+FOR-00234,EMP-01573,Communication,2024-06-20,2024-06-23,3,Externe,147561,Planifiée,81.0
+FOR-00235,EMP-01591,Communication,2024-06-20,2024-06-23,3,Interne,147561,Terminée,98.0
+FOR-00236,EMP-00637,Communication,2024-06-20,2024-06-23,3,Interne,147561,Planifiée,
+FOR-00237,EMP-00519,Communication,2024-06-28,2024-07-02,4,Externe,269554,Planifiée,91.0
+FOR-00238,EMP-00703,Communication,2024-06-28,2024-07-02,4,Interne,269554,Planifiée,70.0
+FOR-00239,EMP-01369,Communication,2024-06-28,2024-07-02,4,Externe,269554,Terminée,73.0
+FOR-00240,EMP-00410,Communication,2024-06-28,2024-07-02,4,Interne,269554,Planifiée,71.0
+FOR-00241,EMP-00698,Communication,2024-06-28,2024-07-02,4,Interne,269554,En cours,95.0
+FOR-00242,EMP-01775,Communication,2024-06-28,2024-07-02,4,Interne,269554,Terminée,87.0
+FOR-00243,EMP-01329,Communication,2024-06-28,2024-07-02,4,Interne,269554,Terminée,72.0
+FOR-00244,EMP-01989,Communication,2024-06-28,2024-07-02,4,Interne,269554,En cours,90.0
+FOR-00245,EMP-00070,Communication,2024-06-28,2024-07-02,4,Externe,269554,En cours,
+FOR-00246,EMP-01898,Communication,2024-06-28,2024-07-02,4,Interne,269554,Planifiée,92.0
+FOR-00247,EMP-00569,Communication,2024-08-08,2024-08-11,3,Interne,66004,Terminée,
+FOR-00248,EMP-00352,Communication,2024-08-08,2024-08-11,3,Externe,66004,En cours,80.0
+FOR-00249,EMP-01855,Communication,2024-08-08,2024-08-11,3,Externe,66004,Terminée,65.0
+FOR-00250,EMP-00071,Communication,2024-08-08,2024-08-11,3,Externe,66004,Planifiée,79.0
+FOR-00251,EMP-01506,Communication,2024-08-08,2024-08-11,3,Externe,66004,En cours,100.0
+FOR-00252,EMP-00276,Communication,2024-08-08,2024-08-11,3,Externe,66004,Terminée,69.0
+FOR-00253,EMP-00880,Communication,2024-08-08,2024-08-11,3,Interne,66004,Planifiée,60.0
+FOR-00254,EMP-01143,Intelligence artificielle,2024-05-26,2024-05-30,4,Externe,230053,Terminée,73.0
+FOR-00255,EMP-00169,Intelligence artificielle,2024-05-26,2024-05-30,4,Externe,230053,Terminée,88.0
+FOR-00256,EMP-00267,Intelligence artificielle,2024-05-26,2024-05-30,4,Interne,230053,Planifiée,60.0
+FOR-00257,EMP-00994,Intelligence artificielle,2024-05-26,2024-05-30,4,Interne,230053,En cours,77.0
+FOR-00258,EMP-01846,Intelligence artificielle,2024-05-26,2024-05-30,4,Interne,230053,Terminée,70.0
+FOR-00259,EMP-00586,Intelligence artificielle,2024-05-26,2024-05-30,4,Interne,230053,Terminée,61.0
+FOR-00260,EMP-01661,Intelligence artificielle,2024-05-26,2024-05-30,4,Interne,230053,Planifiée,90.0
+FOR-00261,EMP-00733,Intelligence artificielle,2024-05-26,2024-05-30,4,Externe,230053,Planifiée,89.0
+FOR-00262,EMP-00025,Intelligence artificielle,2024-05-26,2024-05-30,4,Interne,230053,En cours,
+FOR-00263,EMP-00114,Intelligence artificielle,2024-05-26,2024-05-30,4,Externe,230053,En cours,75.0
+FOR-00264,EMP-01247,Intelligence artificielle,2024-05-26,2024-05-30,4,Interne,230053,Terminée,99.0
+FOR-00265,EMP-01985,Intelligence artificielle,2024-05-26,2024-05-30,4,Interne,230053,Terminée,
+FOR-00266,EMP-01199,Intelligence artificielle,2024-05-26,2024-05-30,4,Externe,230053,Terminée,
+FOR-00267,EMP-01844,Intelligence artificielle,2024-05-26,2024-05-30,4,Interne,230053,En cours,85.0
+FOR-00268,EMP-00112,Intelligence artificielle,2024-05-26,2024-05-30,4,Interne,230053,Terminée,95.0
+FOR-00269,EMP-01226,Intelligence artificielle,2024-05-26,2024-05-30,4,Interne,230053,Terminée,67.0
+FOR-00270,EMP-00690,Intelligence artificielle,2024-05-26,2024-05-30,4,Externe,230053,Terminée,91.0
+FOR-00271,EMP-01271,Intelligence artificielle,2024-05-26,2024-05-30,4,Externe,230053,Planifiée,94.0
+FOR-00272,EMP-00549,Intelligence artificielle,2024-05-26,2024-05-30,4,Interne,230053,Planifiée,64.0
+FOR-00273,EMP-01810,Intelligence artificielle,2024-05-26,2024-05-30,4,Interne,230053,Terminée,98.0
+FOR-00274,EMP-00888,Intelligence artificielle,2024-05-26,2024-05-30,4,Interne,230053,Terminée,78.0
+FOR-00275,EMP-01321,Vente et négociation,2024-01-07,2024-01-09,2,Interne,210948,En cours,80.0
+FOR-00276,EMP-01999,Vente et négociation,2024-01-07,2024-01-09,2,Externe,210948,En cours,64.0
+FOR-00277,EMP-01183,Vente et négociation,2024-01-07,2024-01-09,2,Externe,210948,Terminée,63.0
+FOR-00278,EMP-00131,Vente et négociation,2024-01-07,2024-01-09,2,Interne,210948,Planifiée,
+FOR-00279,EMP-01069,Vente et négociation,2024-01-07,2024-01-09,2,Interne,210948,Terminée,95.0
+FOR-00280,EMP-00975,Vente et négociation,2024-01-07,2024-01-09,2,Interne,210948,Terminée,
+FOR-00281,EMP-01077,Vente et négociation,2024-01-07,2024-01-09,2,Interne,210948,Planifiée,74.0
+FOR-00282,EMP-01355,Vente et négociation,2024-01-07,2024-01-09,2,Externe,210948,Terminée,
+FOR-00283,EMP-01154,Power BI,2024-02-25,2024-03-01,5,Externe,143087,En cours,93.0
+FOR-00284,EMP-01742,Power BI,2024-02-25,2024-03-01,5,Externe,143087,Terminée,66.0
+FOR-00285,EMP-00312,Power BI,2024-02-25,2024-03-01,5,Externe,143087,En cours,60.0
+FOR-00286,EMP-01333,Power BI,2024-02-25,2024-03-01,5,Interne,143087,Terminée,
+FOR-00287,EMP-01316,Power BI,2024-02-25,2024-03-01,5,Interne,143087,Planifiée,86.0
+FOR-00288,EMP-01542,Power BI,2024-02-25,2024-03-01,5,Externe,143087,Terminée,
+FOR-00289,EMP-01412,Power BI,2024-02-25,2024-03-01,5,Interne,143087,Terminée,100.0
+FOR-00290,EMP-00617,Power BI,2024-02-25,2024-03-01,5,Externe,143087,Terminée,
+FOR-00291,EMP-01203,Power BI,2024-02-25,2024-03-01,5,Interne,143087,Planifiée,78.0
+FOR-00292,EMP-01432,Power BI,2024-02-25,2024-03-01,5,Interne,143087,Terminée,94.0
+FOR-00293,EMP-01443,Power BI,2024-02-25,2024-03-01,5,Interne,143087,Terminée,72.0
+FOR-00294,EMP-01803,Power BI,2024-02-25,2024-03-01,5,Externe,143087,Terminée,86.0
+FOR-00295,EMP-01889,Power BI,2024-02-25,2024-03-01,5,Interne,143087,Planifiée,
+FOR-00296,EMP-01569,Power BI,2024-02-25,2024-03-01,5,Externe,143087,Terminée,
+FOR-00297,EMP-00789,Power BI,2024-02-25,2024-03-01,5,Interne,143087,Planifiée,61.0
+FOR-00298,EMP-00552,Power BI,2024-02-25,2024-03-01,5,Interne,143087,En cours,94.0
+FOR-00299,EMP-01986,Power BI,2024-02-25,2024-03-01,5,Interne,143087,Terminée,
+FOR-00300,EMP-00239,Power BI,2024-02-25,2024-03-01,5,Externe,143087,Terminée,93.0
+FOR-00301,EMP-02021,Power BI,2024-02-25,2024-03-01,5,Interne,143087,En cours,
+FOR-00302,EMP-01603,Power BI,2024-02-25,2024-03-01,5,Externe,143087,Terminée,70.0
+FOR-00303,EMP-01303,Power BI,2024-02-25,2024-03-01,5,Externe,143087,En cours,94.0
+FOR-00304,EMP-00402,Power BI,2024-02-25,2024-03-01,5,Externe,143087,Terminée,79.0
+FOR-00305,EMP-00494,Power BI,2024-02-25,2024-03-01,5,Externe,143087,Planifiée,85.0
+FOR-00306,EMP-01414,Power BI,2024-02-25,2024-03-01,5,Interne,143087,En cours,65.0
+FOR-00307,EMP-01780,Power BI,2024-02-25,2024-03-01,5,Interne,143087,Terminée,93.0
+FOR-00308,EMP-00403,Power BI,2024-02-25,2024-03-01,5,Externe,143087,Terminée,
+FOR-00309,EMP-01223,Management,2025-06-06,2025-06-11,5,Interne,235847,En cours,92.0
+FOR-00310,EMP-00632,Management,2025-06-06,2025-06-11,5,Interne,235847,Terminée,81.0
+FOR-00311,EMP-00308,Management,2025-06-06,2025-06-11,5,Interne,235847,Terminée,99.0
+FOR-00312,EMP-00222,Management,2025-06-06,2025-06-11,5,Interne,235847,Terminée,69.0
+FOR-00313,EMP-00015,Management,2025-06-06,2025-06-11,5,Externe,235847,Terminée,87.0
+FOR-00314,EMP-01535,Management,2025-06-06,2025-06-11,5,Externe,235847,Planifiée,61.0
+FOR-00315,EMP-00972,Management,2025-06-06,2025-06-11,5,Externe,235847,Terminée,90.0
+FOR-00316,EMP-00280,Management,2025-06-06,2025-06-11,5,Externe,235847,Terminée,99.0
+FOR-00317,EMP-01850,Management,2025-06-06,2025-06-11,5,Externe,235847,En cours,
+FOR-00318,EMP-01089,Management,2025-06-06,2025-06-11,5,Externe,235847,Terminée,87.0
+FOR-00319,EMP-00574,Management,2025-06-06,2025-06-11,5,Interne,235847,Terminée,80.0
+FOR-00320,EMP-01509,Management,2025-06-06,2025-06-11,5,Externe,235847,Terminée,96.0
+FOR-00321,EMP-01013,Management,2025-06-06,2025-06-11,5,Interne,235847,Terminée,96.0
+FOR-00322,EMP-01524,Management,2025-06-06,2025-06-11,5,Externe,235847,En cours,
+FOR-00323,EMP-00702,Management,2025-06-06,2025-06-11,5,Externe,235847,En cours,88.0
+FOR-00324,EMP-00471,Management,2025-04-27,2025-05-02,5,Externe,77688,Terminée,86.0
+FOR-00325,EMP-00289,Management,2025-04-27,2025-05-02,5,Externe,77688,Terminée,64.0
+FOR-00326,EMP-01257,Management,2025-04-27,2025-05-02,5,Externe,77688,Terminée,86.0
+FOR-00327,EMP-01566,Management,2025-04-27,2025-05-02,5,Externe,77688,Terminée,93.0
+FOR-00328,EMP-00522,Management,2025-04-27,2025-05-02,5,Externe,77688,En cours,79.0
+FOR-00329,EMP-00944,Management,2025-04-27,2025-05-02,5,Interne,77688,En cours,99.0
+FOR-00330,EMP-00667,Management,2025-04-27,2025-05-02,5,Externe,77688,Terminée,
+FOR-00331,EMP-01691,Management,2025-04-27,2025-05-02,5,Interne,77688,Terminée,64.0
+FOR-00332,EMP-00577,Management,2025-04-27,2025-05-02,5,Interne,77688,Planifiée,83.0
+FOR-00333,EMP-00117,Management,2025-04-27,2025-05-02,5,Interne,77688,Terminée,73.0
+FOR-00334,EMP-00163,Management,2025-04-27,2025-05-02,5,Externe,77688,Planifiée,73.0
+FOR-00335,EMP-00883,Management,2025-04-27,2025-05-02,5,Externe,77688,Terminée,97.0
+FOR-00336,EMP-00822,Management,2025-04-27,2025-05-02,5,Interne,77688,Planifiée,60.0
+FOR-00337,EMP-00791,Management,2025-04-27,2025-05-02,5,Interne,77688,En cours,65.0
+FOR-00338,EMP-01704,Management,2025-04-27,2025-05-02,5,Interne,77688,Planifiée,84.0
+FOR-00339,EMP-00458,Management,2025-04-27,2025-05-02,5,Externe,77688,Terminée,84.0
+FOR-00340,EMP-00824,Management,2025-04-27,2025-05-02,5,Externe,77688,Planifiée,68.0
+FOR-00341,EMP-01956,Management,2025-04-27,2025-05-02,5,Interne,77688,Terminée,100.0
+FOR-00342,EMP-01343,Communication,2025-08-07,2025-08-11,4,Interne,82120,En cours,68.0
+FOR-00343,EMP-00815,Communication,2025-08-07,2025-08-11,4,Interne,82120,Planifiée,
+FOR-00344,EMP-01297,Communication,2025-08-07,2025-08-11,4,Externe,82120,Terminée,81.0
+FOR-00345,EMP-00824,Communication,2025-08-07,2025-08-11,4,Externe,82120,Planifiée,85.0
+FOR-00346,EMP-00596,Communication,2025-08-07,2025-08-11,4,Externe,82120,Terminée,83.0
+FOR-00347,EMP-01794,Communication,2025-08-07,2025-08-11,4,Interne,82120,Terminée,97.0
+FOR-00348,EMP-01623,Communication,2025-08-07,2025-08-11,4,Externe,82120,En cours,61.0
+FOR-00349,EMP-01122,Communication,2025-08-07,2025-08-11,4,Interne,82120,Terminée,95.0
+FOR-00350,EMP-02037,Communication,2025-08-07,2025-08-11,4,Interne,82120,Terminée,
+FOR-00351,EMP-00724,Communication,2025-08-07,2025-08-11,4,Interne,82120,Planifiée,65.0
+FOR-00352,EMP-01954,Communication,2025-08-07,2025-08-11,4,Interne,82120,Planifiée,81.0
+FOR-00353,EMP-00805,Communication,2025-08-07,2025-08-11,4,Interne,82120,Terminée,100.0
+FOR-00354,EMP-01432,Droit du travail,2025-04-02,2025-04-04,2,Interne,277120,Planifiée,82.0
+FOR-00355,EMP-01911,Droit du travail,2025-04-02,2025-04-04,2,Interne,277120,En cours,
+FOR-00356,EMP-00043,Droit du travail,2025-04-02,2025-04-04,2,Externe,277120,Terminée,85.0
+FOR-00357,EMP-00478,Droit du travail,2025-04-02,2025-04-04,2,Interne,277120,Terminée,
+FOR-00358,EMP-00594,Droit du travail,2025-04-02,2025-04-04,2,Externe,277120,Terminée,
+FOR-00359,EMP-01353,Droit du travail,2025-04-02,2025-04-04,2,Externe,277120,En cours,
+FOR-00360,EMP-01040,Droit du travail,2025-04-02,2025-04-04,2,Externe,277120,Terminée,85.0
+FOR-00361,EMP-01434,Droit du travail,2025-04-02,2025-04-04,2,Externe,277120,Terminée,74.0
+FOR-00362,EMP-01425,Droit du travail,2025-04-02,2025-04-04,2,Interne,277120,Planifiée,98.0
+FOR-00363,EMP-00183,Droit du travail,2025-04-02,2025-04-04,2,Interne,277120,En cours,78.0
+FOR-00364,EMP-01955,Droit du travail,2025-04-02,2025-04-04,2,Externe,277120,Terminée,
+FOR-00365,EMP-01272,Droit du travail,2025-04-02,2025-04-04,2,Interne,277120,Planifiée,64.0
+FOR-00366,EMP-00849,Droit du travail,2025-04-02,2025-04-04,2,Externe,277120,Terminée,84.0
+FOR-00367,EMP-01010,Droit du travail,2025-04-02,2025-04-04,2,Externe,277120,En cours,80.0
+FOR-00368,EMP-00382,Droit du travail,2025-04-02,2025-04-04,2,Interne,277120,Planifiée,69.0
+FOR-00369,EMP-00498,Droit du travail,2025-04-02,2025-04-04,2,Interne,277120,Planifiée,86.0
+FOR-00370,EMP-01187,Droit du travail,2025-04-02,2025-04-04,2,Externe,277120,En cours,100.0
+FOR-00371,EMP-01056,Droit du travail,2025-04-02,2025-04-04,2,Interne,277120,En cours,63.0
+FOR-00372,EMP-01429,Droit du travail,2025-04-02,2025-04-04,2,Interne,277120,En cours,
+FOR-00373,EMP-01524,Droit du travail,2025-04-02,2025-04-04,2,Interne,277120,Terminée,95.0
+FOR-00374,EMP-01349,Droit du travail,2025-04-02,2025-04-04,2,Externe,277120,En cours,67.0
+FOR-00375,EMP-01305,Droit du travail,2025-04-02,2025-04-04,2,Externe,277120,Planifiée,
+FOR-00376,EMP-01226,Leadership,2025-11-03,2025-11-08,5,Externe,138550,Terminée,94.0
+FOR-00377,EMP-00307,Leadership,2025-11-03,2025-11-08,5,Interne,138550,Planifiée,86.0
+FOR-00378,EMP-00771,Leadership,2025-11-03,2025-11-08,5,Externe,138550,Terminée,96.0
+FOR-00379,EMP-00071,Leadership,2025-11-03,2025-11-08,5,Interne,138550,Planifiée,
+FOR-00380,EMP-00357,Leadership,2025-11-03,2025-11-08,5,Interne,138550,Terminée,65.0
+FOR-00381,EMP-01657,Leadership,2025-11-03,2025-11-08,5,Externe,138550,En cours,67.0
+FOR-00382,EMP-02008,Leadership,2025-11-03,2025-11-08,5,Interne,138550,Terminée,
+FOR-00383,EMP-01485,Leadership,2025-11-03,2025-11-08,5,Externe,138550,En cours,75.0
+FOR-00384,EMP-00086,Leadership,2025-11-03,2025-11-08,5,Externe,138550,Terminée,73.0
+FOR-00385,EMP-00157,Leadership,2025-11-03,2025-11-08,5,Externe,138550,Terminée,82.0
+FOR-00386,EMP-00047,Leadership,2025-11-03,2025-11-08,5,Interne,138550,Planifiée,68.0
+FOR-00387,EMP-01545,Leadership,2025-11-03,2025-11-08,5,Interne,138550,Terminée,66.0
+FOR-00388,EMP-01465,Leadership,2025-11-03,2025-11-08,5,Interne,138550,Terminée,81.0
+FOR-00389,EMP-00648,Leadership,2025-11-03,2025-11-08,5,Interne,138550,Planifiée,94.0
+FOR-00390,EMP-00106,Leadership,2025-11-03,2025-11-08,5,Externe,138550,Planifiée,78.0
+FOR-00391,EMP-00613,Leadership,2025-11-03,2025-11-08,5,Externe,138550,En cours,
+FOR-00392,EMP-01917,Leadership,2025-11-03,2025-11-08,5,Interne,138550,Terminée,84.0
+FOR-00393,EMP-00532,Cybersécurité,2025-11-03,2025-11-05,2,Externe,238198,Terminée,63.0
+FOR-00394,EMP-00525,Cybersécurité,2025-11-03,2025-11-05,2,Externe,238198,En cours,62.0
+FOR-00395,EMP-00389,Cybersécurité,2025-11-03,2025-11-05,2,Externe,238198,En cours,81.0
+FOR-00396,EMP-01536,Cybersécurité,2025-11-03,2025-11-05,2,Externe,238198,Planifiée,87.0
+FOR-00397,EMP-00994,Cybersécurité,2025-11-03,2025-11-05,2,Interne,238198,Planifiée,65.0
+FOR-00398,EMP-01411,Cybersécurité,2025-11-03,2025-11-05,2,Interne,238198,Terminée,93.0
+FOR-00399,EMP-00339,Cybersécurité,2025-11-03,2025-11-05,2,Interne,238198,Terminée,91.0
+FOR-00400,EMP-01015,Cybersécurité,2025-11-03,2025-11-05,2,Interne,238198,Terminée,78.0
+FOR-00401,EMP-01641,Cybersécurité,2025-11-03,2025-11-05,2,Externe,238198,En cours,79.0
+FOR-00402,EMP-00565,Cybersécurité,2025-11-03,2025-11-05,2,Interne,238198,Terminée,62.0
+FOR-00403,EMP-00173,Cybersécurité,2025-11-03,2025-11-05,2,Interne,238198,Terminée,
+FOR-00404,EMP-01878,Cybersécurité,2025-11-03,2025-11-05,2,Interne,238198,Terminée,96.0
+FOR-00405,EMP-00110,Cybersécurité,2025-11-03,2025-11-05,2,Interne,238198,Terminée,
+FOR-00406,EMP-00381,Cybersécurité,2025-11-03,2025-11-05,2,Externe,238198,Terminée,80.0
+FOR-00407,EMP-00035,Cybersécurité,2025-11-03,2025-11-05,2,Externe,238198,Terminée,75.0
+FOR-00408,EMP-00263,Cybersécurité,2025-11-03,2025-11-05,2,Interne,238198,Planifiée,
+FOR-00409,EMP-01147,Cybersécurité,2025-11-03,2025-11-05,2,Externe,238198,Terminée,85.0
+FOR-00410,EMP-01203,Cybersécurité,2025-11-03,2025-11-05,2,Interne,238198,En cours,69.0
+FOR-00411,EMP-00438,Cybersécurité,2025-11-03,2025-11-05,2,Interne,238198,En cours,
+FOR-00412,EMP-01966,Cybersécurité,2025-11-03,2025-11-05,2,Externe,238198,Terminée,91.0
+FOR-00413,EMP-01997,Cybersécurité,2025-11-03,2025-11-05,2,Externe,238198,Terminée,87.0
+FOR-00414,EMP-00036,Cybersécurité,2025-11-03,2025-11-05,2,Interne,238198,Planifiée,67.0
+FOR-00415,EMP-01326,Cybersécurité,2025-11-03,2025-11-05,2,Interne,238198,En cours,81.0
+FOR-00416,EMP-00026,Cybersécurité,2025-11-03,2025-11-05,2,Interne,238198,Terminée,80.0
+FOR-00417,EMP-00074,Cybersécurité,2025-11-03,2025-11-05,2,Externe,238198,Terminée,64.0
+FOR-00418,EMP-00437,Norme ISO 9001,2025-01-22,2025-01-25,3,Interne,193030,Terminée,81.0
+FOR-00419,EMP-01547,Norme ISO 9001,2025-01-22,2025-01-25,3,Externe,193030,Planifiée,
+FOR-00420,EMP-00824,Norme ISO 9001,2025-01-22,2025-01-25,3,Interne,193030,Terminée,90.0
+FOR-00421,EMP-01860,Norme ISO 9001,2025-01-22,2025-01-25,3,Externe,193030,Terminée,66.0
+FOR-00422,EMP-00524,Norme ISO 9001,2025-01-22,2025-01-25,3,Externe,193030,Terminée,
+FOR-00423,EMP-00532,Norme ISO 9001,2025-01-22,2025-01-25,3,Externe,193030,Terminée,90.0
+FOR-00424,EMP-00302,Norme ISO 9001,2025-01-22,2025-01-25,3,Interne,193030,Terminée,85.0
+FOR-00425,EMP-00304,Norme ISO 9001,2025-01-22,2025-01-25,3,Interne,193030,Terminée,90.0
+FOR-00426,EMP-02008,Norme ISO 9001,2025-01-22,2025-01-25,3,Externe,193030,Planifiée,
+FOR-00427,EMP-00238,Norme ISO 9001,2025-01-22,2025-01-25,3,Externe,193030,Terminée,91.0
+FOR-00428,EMP-00744,Norme ISO 9001,2025-01-22,2025-01-25,3,Interne,193030,En cours,
+FOR-00429,EMP-01102,Norme ISO 9001,2025-01-22,2025-01-25,3,Externe,193030,Planifiée,88.0
+FOR-00430,EMP-00117,Norme ISO 9001,2025-01-22,2025-01-25,3,Externe,193030,Terminée,70.0
+FOR-00431,EMP-01374,Norme ISO 9001,2025-01-22,2025-01-25,3,Interne,193030,Terminée,84.0
+FOR-00432,EMP-01448,Norme ISO 9001,2025-01-22,2025-01-25,3,Externe,193030,En cours,80.0
+FOR-00433,EMP-00369,Norme ISO 9001,2025-01-22,2025-01-25,3,Interne,193030,Terminée,81.0
+FOR-00434,EMP-01736,Communication,2025-01-13,2025-01-14,1,Interne,96487,Terminée,81.0
+FOR-00435,EMP-01086,Communication,2025-01-13,2025-01-14,1,Externe,96487,Terminée,
+FOR-00436,EMP-00537,Communication,2025-01-13,2025-01-14,1,Externe,96487,Terminée,86.0
+FOR-00437,EMP-01838,Communication,2025-01-13,2025-01-14,1,Interne,96487,En cours,77.0
+FOR-00438,EMP-01178,Communication,2025-01-13,2025-01-14,1,Externe,96487,Terminée,67.0
+FOR-00439,EMP-00659,Communication,2025-01-13,2025-01-14,1,Interne,96487,Terminée,90.0
+FOR-00440,EMP-01497,Communication,2025-01-13,2025-01-14,1,Interne,96487,Terminée,93.0
+FOR-00441,EMP-01061,Communication,2025-01-13,2025-01-14,1,Externe,96487,Terminée,95.0
+FOR-00442,EMP-00603,Communication,2025-01-13,2025-01-14,1,Interne,96487,Terminée,81.0
+FOR-00443,EMP-00104,Communication,2025-01-13,2025-01-14,1,Externe,96487,Terminée,
+FOR-00444,EMP-00013,Gestion de projet,2025-04-04,2025-04-08,4,Interne,158608,Terminée,95.0
+FOR-00445,EMP-01007,Gestion de projet,2025-04-04,2025-04-08,4,Interne,158608,Terminée,84.0
+FOR-00446,EMP-01944,Gestion de projet,2025-04-04,2025-04-08,4,Externe,158608,Planifiée,62.0
+FOR-00447,EMP-00480,Gestion de projet,2025-04-04,2025-04-08,4,Externe,158608,En cours,75.0
+FOR-00448,EMP-00664,Gestion de projet,2025-04-04,2025-04-08,4,Interne,158608,En cours,75.0
+FOR-00449,EMP-00109,Gestion de projet,2025-04-04,2025-04-08,4,Interne,158608,En cours,64.0
+FOR-00450,EMP-00312,Gestion de projet,2025-04-04,2025-04-08,4,Externe,158608,Terminée,93.0
+FOR-00451,EMP-00380,Gestion de projet,2025-04-04,2025-04-08,4,Externe,158608,Terminée,87.0
+FOR-00452,EMP-01984,Gestion de projet,2025-04-04,2025-04-08,4,Interne,158608,Terminée,
+FOR-00453,EMP-00984,Droit du travail,2025-07-23,2025-07-25,2,Externe,72119,Terminée,
+FOR-00454,EMP-01224,Droit du travail,2025-07-23,2025-07-25,2,Externe,72119,Terminée,97.0
+FOR-00455,EMP-01546,Droit du travail,2025-07-23,2025-07-25,2,Externe,72119,Terminée,99.0
+FOR-00456,EMP-00630,Droit du travail,2025-07-23,2025-07-25,2,Externe,72119,Terminée,
+FOR-00457,EMP-01787,Droit du travail,2025-07-23,2025-07-25,2,Interne,72119,Terminée,96.0
+FOR-00458,EMP-01674,Analyse de données,2025-07-07,2025-07-11,4,Interne,295768,Terminée,60.0
+FOR-00459,EMP-00362,Analyse de données,2025-07-07,2025-07-11,4,Interne,295768,Terminée,93.0
+FOR-00460,EMP-00690,Analyse de données,2025-07-07,2025-07-11,4,Interne,295768,Terminée,
+FOR-00461,EMP-01607,Analyse de données,2025-07-07,2025-07-11,4,Externe,295768,Planifiée,60.0
+FOR-00462,EMP-01307,Analyse de données,2025-07-07,2025-07-11,4,Interne,295768,Planifiée,100.0
+FOR-00463,EMP-01667,Analyse de données,2025-07-07,2025-07-11,4,Externe,295768,Terminée,79.0
+FOR-00464,EMP-00031,Analyse de données,2025-07-07,2025-07-11,4,Externe,295768,Terminée,99.0
+FOR-00465,EMP-01188,Analyse de données,2025-07-07,2025-07-11,4,Externe,295768,Planifiée,62.0
+FOR-00466,EMP-01747,Analyse de données,2025-07-07,2025-07-11,4,Interne,295768,Terminée,
+FOR-00467,EMP-01007,Analyse de données,2025-07-07,2025-07-11,4,Externe,295768,Planifiée,77.0
+FOR-00468,EMP-00280,Analyse de données,2025-07-07,2025-07-11,4,Interne,295768,Terminée,90.0
+FOR-00469,EMP-00990,Analyse de données,2025-07-07,2025-07-11,4,Interne,295768,Terminée,71.0
+FOR-00470,EMP-01943,Analyse de données,2025-07-07,2025-07-11,4,Interne,295768,Terminée,98.0
+FOR-00471,EMP-00973,Analyse de données,2025-07-07,2025-07-11,4,Interne,295768,En cours,
+FOR-00472,EMP-02017,Analyse de données,2025-07-07,2025-07-11,4,Interne,295768,Terminée,
+FOR-00473,EMP-00676,Analyse de données,2025-07-07,2025-07-11,4,Externe,295768,Planifiée,74.0
+FOR-00474,EMP-01525,Analyse de données,2025-07-07,2025-07-11,4,Externe,295768,Terminée,81.0
+FOR-00475,EMP-00337,Communication,2025-04-21,2025-04-24,3,Interne,289457,Terminée,78.0
+FOR-00476,EMP-00472,Communication,2025-04-21,2025-04-24,3,Interne,289457,Planifiée,60.0
+FOR-00477,EMP-01903,Communication,2025-04-21,2025-04-24,3,Interne,289457,Planifiée,82.0
+FOR-00478,EMP-00910,Communication,2025-04-21,2025-04-24,3,Externe,289457,Terminée,71.0
+FOR-00479,EMP-00602,Communication,2025-04-21,2025-04-24,3,Externe,289457,Terminée,74.0
+FOR-00480,EMP-01586,Communication,2025-04-21,2025-04-24,3,Externe,289457,Planifiée,65.0
+FOR-00481,EMP-01786,Communication,2025-04-21,2025-04-24,3,Externe,289457,Terminée,
+FOR-00482,EMP-00803,Communication,2025-04-21,2025-04-24,3,Externe,289457,Terminée,65.0
+FOR-00483,EMP-00876,Communication,2025-04-21,2025-04-24,3,Interne,289457,Terminée,88.0
+FOR-00484,EMP-00488,Communication,2025-04-21,2025-04-24,3,Interne,289457,En cours,67.0
+FOR-00485,EMP-00312,Communication,2025-04-21,2025-04-24,3,Interne,289457,Terminée,89.0
+FOR-00486,EMP-01877,Communication,2025-04-21,2025-04-24,3,Interne,289457,Terminée,74.0
+FOR-00487,EMP-01305,Communication,2025-04-21,2025-04-24,3,Externe,289457,Terminée,96.0
+FOR-00488,EMP-01572,Communication,2025-04-21,2025-04-24,3,Externe,289457,Planifiée,
+FOR-00489,EMP-01761,Communication,2025-04-21,2025-04-24,3,Externe,289457,Terminée,78.0
+FOR-00490,EMP-00278,Communication,2025-04-21,2025-04-24,3,Externe,289457,En cours,71.0
+FOR-00491,EMP-01417,Communication,2025-04-21,2025-04-24,3,Externe,289457,Terminée,89.0
+FOR-00492,EMP-01828,Communication,2025-04-21,2025-04-24,3,Externe,289457,Terminée,72.0
+FOR-00493,EMP-00276,Gestion des stocks,2025-02-21,2025-02-23,2,Interne,288112,Terminée,72.0
+FOR-00494,EMP-01071,Gestion des stocks,2025-02-21,2025-02-23,2,Interne,288112,Terminée,75.0
+FOR-00495,EMP-01733,Gestion des stocks,2025-02-21,2025-02-23,2,Externe,288112,Terminée,
+FOR-00496,EMP-00948,Gestion des stocks,2025-02-21,2025-02-23,2,Interne,288112,Terminée,83.0
+FOR-00497,EMP-01525,Gestion des stocks,2025-02-21,2025-02-23,2,Interne,288112,Terminée,78.0
+FOR-00498,EMP-01026,Gestion des stocks,2025-02-21,2025-02-23,2,Externe,288112,Terminée,84.0
+FOR-00499,EMP-02004,Gestion des stocks,2025-02-21,2025-02-23,2,Externe,288112,Terminée,75.0
+FOR-00500,EMP-01700,Gestion des stocks,2025-02-21,2025-02-23,2,Externe,288112,En cours,
+FOR-00501,EMP-01649,Gestion des stocks,2025-02-21,2025-02-23,2,Interne,288112,Terminée,
+FOR-00502,EMP-00396,Cybersécurité,2025-10-14,2025-10-17,3,Interne,179239,Terminée,93.0
+FOR-00503,EMP-01173,Cybersécurité,2025-10-14,2025-10-17,3,Interne,179239,Planifiée,93.0
+FOR-00504,EMP-00288,Cybersécurité,2025-10-14,2025-10-17,3,Interne,179239,En cours,76.0
+FOR-00505,EMP-00341,Cybersécurité,2025-10-14,2025-10-17,3,Externe,179239,Terminée,
+FOR-00506,EMP-01883,Cybersécurité,2025-10-14,2025-10-17,3,Interne,179239,En cours,75.0
+FOR-00507,EMP-00402,Cybersécurité,2025-10-14,2025-10-17,3,Interne,179239,Planifiée,88.0
+FOR-00508,EMP-00849,Cybersécurité,2025-10-14,2025-10-17,3,Interne,179239,En cours,82.0
+FOR-00509,EMP-01856,Cybersécurité,2025-10-14,2025-10-17,3,Interne,179239,Terminée,98.0
+FOR-00510,EMP-01553,Cybersécurité,2025-10-14,2025-10-17,3,Interne,179239,Terminée,85.0
+FOR-00511,EMP-01418,Cybersécurité,2025-10-14,2025-10-17,3,Externe,179239,Terminée,99.0
+FOR-00512,EMP-01021,Cybersécurité,2025-10-14,2025-10-17,3,Interne,179239,Terminée,85.0
+FOR-00513,EMP-00126,Cybersécurité,2025-10-14,2025-10-17,3,Externe,179239,Terminée,79.0
+FOR-00514,EMP-01774,Cybersécurité,2025-10-14,2025-10-17,3,Interne,179239,En cours,97.0
+FOR-00515,EMP-00985,Cybersécurité,2025-10-14,2025-10-17,3,Interne,179239,Planifiée,79.0
+FOR-00516,EMP-00078,Gestion des stocks,2025-11-18,2025-11-19,1,Interne,89716,Planifiée,
+FOR-00517,EMP-00265,Gestion des stocks,2025-11-18,2025-11-19,1,Externe,89716,Terminée,
+FOR-00518,EMP-00624,Gestion des stocks,2025-11-18,2025-11-19,1,Interne,89716,Planifiée,
+FOR-00519,EMP-01157,Gestion des stocks,2025-11-18,2025-11-19,1,Externe,89716,Terminée,66.0
+FOR-00520,EMP-01606,Gestion des stocks,2025-11-18,2025-11-19,1,Externe,89716,Terminée,76.0
+FOR-00521,EMP-00776,Gestion des stocks,2025-11-18,2025-11-19,1,Externe,89716,Terminée,65.0
+FOR-00522,EMP-01834,Gestion des stocks,2025-11-18,2025-11-19,1,Externe,89716,Planifiée,94.0
+FOR-00523,EMP-01675,Gestion des stocks,2025-11-18,2025-11-19,1,Externe,89716,Terminée,81.0
+FOR-00524,EMP-01113,Gestion des stocks,2025-11-18,2025-11-19,1,Interne,89716,Planifiée,96.0
+FOR-00525,EMP-01580,Gestion des stocks,2025-11-18,2025-11-19,1,Externe,89716,Terminée,96.0
+FOR-00526,EMP-00978,Gestion des stocks,2025-11-18,2025-11-19,1,Interne,89716,Terminée,93.0
+FOR-00527,EMP-00648,Gestion des stocks,2025-11-18,2025-11-19,1,Externe,89716,Planifiée,
+FOR-00528,EMP-00693,Gestion des stocks,2025-11-18,2025-11-19,1,Interne,89716,En cours,89.0
+FOR-00529,EMP-00844,Gestion des stocks,2025-11-18,2025-11-19,1,Externe,89716,En cours,95.0

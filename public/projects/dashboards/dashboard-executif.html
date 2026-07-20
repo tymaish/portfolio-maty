@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFRICA RETAIL GROUP - Dashboard Exécutif</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0c0f1a;
+            color: #e0e0e0;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* ===== TOP NAV BAR ===== */
+        .nav-bar {
+            background: linear-gradient(135deg, #060818 0%, #0d1230 100%);
+            padding: 0 30px;
+            display: flex;
+            align-items: center;
+            height: 50px;
+            border-bottom: 1px solid #1e2548;
+        }
+        .nav-logo {
+            width: 36px; height: 36px;
+            background: linear-gradient(135deg, #d4a843, #f0d078);
+            border-radius: 8px;
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 900; font-size: 14px; color: #0c0f1a;
+            margin-right: 16px;
+            box-shadow: 0 2px 8px rgba(212,168,67,0.3);
+        }
+        .nav-brand {
+            font-size: 15px; font-weight: 700; color: #fff;
+            margin-right: 32px;
+        }
+        .nav-links { display: flex; gap: 4px; flex: 1; }
+        .nav-link {
+            padding: 12px 18px;
+            font-size: 12px;
+            color: #8b8fa8;
+            text-decoration: none;
+            border-bottom: 2px solid transparent;
+            transition: all 0.3s;
+            display: flex; align-items: center; gap: 6px;
+            cursor: pointer;
+        }
+        .nav-link:hover { color: #d4a843; background: rgba(212,168,67,0.05); }
+        .nav-link.active {
+            color: #d4a843;
+            border-bottom-color: #d4a843;
+            background: rgba(212,168,67,0.08);
+        }
+        .nav-icon { font-size: 14px; }
+        .nav-right { display: flex; align-items: center; gap: 16px; }
+        .nav-date { font-size: 12px; color: #d4a843; }
+        .nav-badge {
+            background: rgba(212,168,67,0.15);
+            border: 1px solid rgba(212,168,67,0.3);
+            padding: 3px 10px; border-radius: 16px;
+            font-size: 10px; color: #d4a843; font-weight: 600;
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            background: linear-gradient(135deg, #0a0e24 0%, #141a40 50%, #0a0e24 100%);
+            padding: 16px 30px;
+            display: flex; align-items: center; justify-content: space-between;
+            border-bottom: 3px solid #d4a843;
+            box-shadow: 0 4px 24px rgba(212,168,67,0.08);
+        }
+        .header-left { display: flex; align-items: center; gap: 16px; }
+        .header-title { font-size: 22px; font-weight: 800; color: #fff; }
+        .header-subtitle { font-size: 12px; color: #d4a843; margin-top: 2px; letter-spacing: 0.5px; }
+        .header-right { display: flex; align-items: center; gap: 16px; }
+        .exec-period {
+            background: rgba(212,168,67,0.12);
+            border: 1px solid rgba(212,168,67,0.25);
+            padding: 6px 14px; border-radius: 8px;
+            font-size: 12px; color: #d4a843;
+        }
+        .refresh-btn {
+            background: rgba(212,168,67,0.2);
+            border: 1px solid rgba(212,168,67,0.4);
+            color: #d4a843; padding: 6px 14px; border-radius: 6px;
+            cursor: pointer; font-size: 12px; transition: all 0.3s;
+        }
+        .refresh-btn:hover { background: rgba(212,168,67,0.4); }
+
+        /* ===== CONTENT ===== */
+        .content-area { padding: 24px 30px; overflow-y: auto; }
+
+        /* ===== KPI CARDS ===== */
+        .kpi-row { display: grid; grid-template-columns: repeat(7, 1fr); gap: 12px; margin-bottom: 24px; }
+        .kpi-card {
+            background: linear-gradient(145deg, #121630, #171c3e);
+            border: 1px solid #1e2548; border-radius: 12px;
+            padding: 14px 16px; position: relative; overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .kpi-card:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(0,0,0,0.3); }
+        .kpi-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; }
+        .kpi-card.gold::before { background: linear-gradient(90deg, #d4a843, #f0d078); }
+        .kpi-card.blue::before { background: linear-gradient(90deg, #3b82f6, #60a5fa); }
+        .kpi-card.green::before { background: linear-gradient(90deg, #22c55e, #4ade80); }
+        .kpi-card.teal::before { background: linear-gradient(90deg, #14b8a6, #5eead4); }
+        .kpi-card.purple::before { background: linear-gradient(90deg, #8b5cf6, #a78bfa); }
+        .kpi-card.orange::before { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
+        .kpi-card.rose::before { background: linear-gradient(90deg, #f43f5e, #fb7185); }
+        .kpi-icon {
+            width: 30px; height: 30px; border-radius: 7px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 13px; margin-bottom: 6px;
+        }
+        .kpi-card.gold .kpi-icon { background: rgba(212,168,67,0.15); color: #f0d078; }
+        .kpi-card.blue .kpi-icon { background: rgba(59,130,246,0.15); color: #60a5fa; }
+        .kpi-card.green .kpi-icon { background: rgba(34,197,94,0.15); color: #4ade80; }
+        .kpi-card.teal .kpi-icon { background: rgba(20,184,166,0.15); color: #5eead4; }
+        .kpi-card.purple .kpi-icon { background: rgba(139,92,246,0.15); color: #a78bfa; }
+        .kpi-card.orange .kpi-icon { background: rgba(245,158,11,0.15); color: #fbbf24; }
+        .kpi-card.rose .kpi-icon { background: rgba(244,63,94,0.15); color: #fb7185; }
+        .kpi-label { font-size: 9px; color: #6b7094; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+        .kpi-value { font-size: 20px; font-weight: 800; color: #fff; }
+        .kpi-change { font-size: 10px; margin-top: 4px; display: flex; align-items: center; gap: 3px; }
+        .kpi-change.up { color: #4ade80; }
+        .kpi-change.down { color: #f87171; }
+
+        /* ===== CHARTS ===== */
+        .charts-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+        .chart-card {
+            background: linear-gradient(145deg, #121630, #171c3e);
+            border: 1px solid #1e2548; border-radius: 12px;
+            padding: 18px; transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .chart-card:hover { transform: translateY(-2px); box-shadow: 0 6px 24px rgba(0,0,0,0.25); }
+        .chart-card.span-4 { grid-column: span 4; }
+        .chart-card.span-5 { grid-column: span 5; }
+        .chart-card.span-6 { grid-column: span 6; }
+        .chart-card.span-7 { grid-column: span 7; }
+        .chart-card.span-8 { grid-column: span 8; }
+        .chart-card.span-12 { grid-column: span 12; }
+        .chart-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+        .chart-title { font-size: 14px; font-weight: 600; color: #e0e0e0; }
+        .chart-subtitle { font-size: 11px; color: #6b7094; margin-top: 2px; }
+        .chart-menu { width: 28px; height: 28px; border-radius: 6px; display: flex; align-items: center; justify-content: center; cursor: pointer; color: #6b7094; transition: all 0.3s; }
+        .chart-menu:hover { background: rgba(212,168,67,0.15); color: #d4a843; }
+
+        /* ===== REVENUE BY COUNTRY ===== */
+        .country-bars { display: flex; flex-direction: column; gap: 10px; }
+        .country-row { display: flex; align-items: center; gap: 10px; }
+        .country-flag { font-size: 16px; width: 28px; text-align: center; }
+        .country-name { width: 80px; font-size: 12px; color: #b0b4cc; flex-shrink: 0; }
+        .country-track { flex: 1; height: 24px; background: rgba(212,168,67,0.06); border-radius: 4px; position: relative; overflow: hidden; }
+        .country-fill { height: 100%; border-radius: 4px; transition: width 1.5s ease-out; position: relative; }
+        .country-fill-label {
+            position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+            font-size: 10px; font-weight: 700; color: #0c0f1a;
+        }
+        .country-value { font-size: 11px; color: #d4a843; font-weight: 600; width: 55px; text-align: right; }
+
+        /* ===== YOY GROWTH ===== */
+        .growth-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+        .growth-card {
+            background: rgba(212,168,67,0.04); border: 1px solid rgba(212,168,67,0.08);
+            border-radius: 10px; padding: 14px; transition: all 0.3s;
+        }
+        .growth-card:hover { background: rgba(212,168,67,0.08); border-color: rgba(212,168,67,0.15); }
+        .growth-label { font-size: 10px; color: #6b7094; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+        .growth-row { display: flex; align-items: baseline; gap: 8px; }
+        .growth-value { font-size: 22px; font-weight: 800; }
+        .growth-unit { font-size: 11px; color: #6b7094; }
+        .growth-change { font-size: 11px; margin-top: 4px; display: flex; align-items: center; gap: 4px; }
+        .growth-change.up { color: #4ade80; }
+        .growth-change.down { color: #f87171; }
+        .growth-sparkline { margin-top: 8px; }
+
+        /* ===== SCORECARD ===== */
+        .scorecard-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+        .score-item {
+            border-radius: 8px; padding: 12px; text-align: center;
+            transition: all 0.3s;
+        }
+        .score-item.on-track { background: rgba(34,197,94,0.1); border: 1px solid rgba(34,197,94,0.2); }
+        .score-item.at-risk { background: rgba(245,158,11,0.1); border: 1px solid rgba(245,158,11,0.2); }
+        .score-item.off-track { background: rgba(239,68,68,0.1); border: 1px solid rgba(239,68,68,0.2); }
+        .score-kpi { font-size: 10px; color: #6b7094; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+        .score-value { font-size: 16px; font-weight: 700; color: #fff; }
+        .score-status { font-size: 9px; font-weight: 600; margin-top: 3px; }
+        .score-item.on-track .score-status { color: #4ade80; }
+        .score-item.at-risk .score-status { color: #fbbf24; }
+        .score-item.off-track .score-status { color: #f87171; }
+        .score-indicator {
+            width: 8px; height: 8px; border-radius: 50%;
+            display: inline-block; margin-right: 4px;
+        }
+        .score-item.on-track .score-indicator { background: #22c55e; box-shadow: 0 0 6px rgba(34,197,94,0.5); }
+        .score-item.at-risk .score-indicator { background: #f59e0b; box-shadow: 0 0 6px rgba(245,158,11,0.5); }
+        .score-item.off-track .score-indicator { background: #ef4444; box-shadow: 0 0 6px rgba(239,68,68,0.5); }
+
+        /* ===== CONSOLIDATED TREND ===== */
+        .trend-legend { display: flex; gap: 16px; margin-top: 8px; justify-content: center; }
+        .trend-legend-item { display: flex; align-items: center; gap: 6px; font-size: 11px; color: #8b8fa8; }
+        .trend-legend-dot { width: 8px; height: 8px; border-radius: 50%; }
+
+        /* ===== ALERT BANNER ===== */
+        .alert-banner {
+            background: linear-gradient(90deg, rgba(212,168,67,0.08), rgba(212,168,67,0.03));
+            border: 1px solid rgba(212,168,67,0.15);
+            border-radius: 10px; padding: 12px 18px;
+            margin-bottom: 20px;
+            display: flex; align-items: center; gap: 12px;
+        }
+        .alert-icon { font-size: 18px; color: #d4a843; }
+        .alert-text { font-size: 12px; color: #d4a843; flex: 1; }
+        .alert-count {
+            background: rgba(212,168,67,0.2); padding: 2px 10px;
+            border-radius: 12px; font-size: 11px; color: #f0d078; font-weight: 600;
+        }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        .kpi-card { animation: fadeInUp 0.6s ease-out forwards; opacity: 0; }
+        .kpi-card:nth-child(1) { animation-delay: 0.05s; }
+        .kpi-card:nth-child(2) { animation-delay: 0.1s; }
+        .kpi-card:nth-child(3) { animation-delay: 0.15s; }
+        .kpi-card:nth-child(4) { animation-delay: 0.2s; }
+        .kpi-card:nth-child(5) { animation-delay: 0.25s; }
+        .kpi-card:nth-child(6) { animation-delay: 0.3s; }
+        .kpi-card:nth-child(7) { animation-delay: 0.35s; }
+        .chart-card { animation: fadeInUp 0.6s ease-out forwards; opacity: 0; }
+        .chart-card:nth-child(1) { animation-delay: 0.4s; }
+        .chart-card:nth-child(2) { animation-delay: 0.5s; }
+        .chart-card:nth-child(3) { animation-delay: 0.6s; }
+        .chart-card:nth-child(4) { animation-delay: 0.7s; }
+
+        @keyframes barGrow { from { width: 0; } }
+        .country-fill { animation: barGrow 1.5s ease-out; }
+
+        .score-indicator { animation: pulse 2s ease-in-out infinite; }
+
+        /* ===== SCROLLBAR ===== */
+        .content-area::-webkit-scrollbar { width: 6px; }
+        .content-area::-webkit-scrollbar-track { background: #0c0f1a; }
+        .content-area::-webkit-scrollbar-thumb { background: #1e2548; border-radius: 3px; }
+        .content-area::-webkit-scrollbar-thumb:hover { background: #d4a843; }
+    </style>
+</head>
+<body>
+
+<!-- ===== TOP NAV BAR ===== -->
+<div class="nav-bar">
+    <div class="nav-logo">AR</div>
+    <div class="nav-brand">AFRICA RETAIL GROUP</div>
+    <div class="nav-links">
+        <a class="nav-link active" href="../Projet_5_Dashboard_Executif/powerbi/dashboard_executif.html">
+            <span class="nav-icon">&#127968;</span> Ex&eacute;cutif
+        </a>
+        <a class="nav-link" href="../Projet_1_Analyse_Ventes/powerbi/dashboard_ventes.html">
+            <span class="nav-icon">&#128200;</span> Commercial
+        </a>
+        <a class="nav-link" href="../Projet_2_Dashboard_Finance/powerbi/dashboard_finance.html">
+            <span class="nav-icon">&#128176;</span> Finance
+        </a>
+        <a class="nav-link" href="../Projet_3_Analyse_Clients/powerbi/dashboard_clients.html">
+            <span class="nav-icon">&#128101;</span> Clients
+        </a>
+        <a class="nav-link" href="../Projet_4_Ressources_Humaines/powerbi/dashboard_rh.html">
+            <span class="nav-icon">&#128188;</span> RH
+        </a>
+    </div>
+    <div class="nav-right">
+        <div class="nav-badge">COMIT&Eacute; EX&Eacute;CUTIF</div>
+        <div class="nav-date">&#128197; Mars 2025</div>
+    </div>
+</div>
+
+<!-- ===== HEADER ===== -->
+<div class="header">
+    <div class="header-left">
+        <div>
+            <div class="header-title">Dashboard Ex&eacute;cutif</div>
+            <div class="header-subtitle">Vue Consolid&eacute;e | Pilotage Strat&eacute;gique du Groupe</div>
+        </div>
+    </div>
+    <div class="header-right">
+        <div class="exec-period">&#128197; Exercice 2025 - T1 Cl&ocirc;tur&eacute;</div>
+        <button class="refresh-btn">&#8635; Actualiser</button>
+    </div>
+</div>
+
+<!-- ===== CONTENT ===== -->
+<div class="content-area">
+
+    <!-- ALERT BANNER -->
+    <div class="alert-banner">
+        <div class="alert-icon">&#9888;</div>
+        <div class="alert-text">
+            <strong>Points d'attention :</strong> Turnover RH en hausse (+1,2 pts) | Taux de retour clients en l&eacute;g&egrave;re augmentation | Marge EBITDA en am&eacute;lioration continue
+        </div>
+        <div class="alert-count">3 alertes</div>
+    </div>
+
+    <!-- KPI ROW -->
+    <div class="kpi-row">
+        <div class="kpi-card gold">
+            <div class="kpi-icon">&#128176;</div>
+            <div class="kpi-label">CA</div>
+            <div class="kpi-value">6,78 Mrd</div>
+            <div class="kpi-change up">&#9650; +12,4%</div>
+        </div>
+        <div class="kpi-card green">
+            <div class="kpi-icon">&#128200;</div>
+            <div class="kpi-label">Marge</div>
+            <div class="kpi-value">35%</div>
+            <div class="kpi-change up">&#9650; +2 pts</div>
+        </div>
+        <div class="kpi-card blue">
+            <div class="kpi-icon">&#127974;</div>
+            <div class="kpi-label">B&eacute;n&eacute;fice</div>
+            <div class="kpi-value">420 M</div>
+            <div class="kpi-change up">&#9650; +22,1%</div>
+        </div>
+        <div class="kpi-card teal">
+            <div class="kpi-icon">&#127974;</div>
+            <div class="kpi-label">Tr&eacute;sorerie</div>
+            <div class="kpi-value">1,2 Mrd</div>
+            <div class="kpi-change up">&#9650; +8,7%</div>
+        </div>
+        <div class="kpi-card purple">
+            <div class="kpi-icon">&#11088;</div>
+            <div class="kpi-label">Satisfaction</div>
+            <div class="kpi-value">NPS 62</div>
+            <div class="kpi-change up">&#9650; +8 pts</div>
+        </div>
+        <div class="kpi-card orange">
+            <div class="kpi-icon">&#128101;</div>
+            <div class="kpi-label">Effectif</div>
+            <div class="kpi-value">2 450</div>
+            <div class="kpi-change up">&#9650; +180</div>
+        </div>
+        <div class="kpi-card rose">
+            <div class="kpi-icon">&#128640;</div>
+            <div class="kpi-label">Croissance</div>
+            <div class="kpi-value">+12,4%</div>
+            <div class="kpi-change up">&#9650; +2,1 pts</div>
+        </div>
+    </div>
+
+    <!-- CHARTS -->
+    <div class="charts-grid">
+
+        <!-- Revenue by Country -->
+        <div class="chart-card span-5">
+            <div class="chart-header">
+                <div>
+                    <div class="chart-title">Revenus par Pays</div>
+                    <div class="chart-subtitle">CA en millions FCFA</div>
+                </div>
+                <div class="chart-menu">&#8942;</div>
+            </div>
+            <div class="country-bars">
+                <div class="country-row">
+                    <div class="country-flag">&#127475;&#127921;</div>
+                    <div class="country-name">C&ocirc;te d'Ivoire</div>
+                    <div class="country-track">
+                        <div class="country-fill" style="width:88%;background:linear-gradient(90deg,#d4a843,#f0d078);">
+                            <span class="country-fill-label">32%</span>
+                        </div>
+                    </div>
+                    <div class="country-value">2 180M</div>
+                </div>
+                <div class="country-row">
+                    <div class="country-flag">&#127475;&#127918;</div>
+                    <div class="country-name">S&eacute;n&eacute;gal</div>
+                    <div class="country-track">
+                        <div class="country-fill" style="width:65%;background:linear-gradient(90deg,#14b8a6,#5eead4);">
+                            <span class="country-fill-label">24%</span>
+                        </div>
+                    </div>
+                    <div class="country-value">1 610M</div>
+                </div>
+                <div class="country-row">
+                    <div class="country-flag">&#127475;&#127919;</div>
+                    <div class="country-name">Cameroun</div>
+                    <div class="country-track">
+                        <div class="country-fill" style="width:52%;background:linear-gradient(90deg,#3b82f6,#60a5fa);">
+                            <span class="country-fill-label">19%</span>
+                        </div>
+                    </div>
+                    <div class="country-value">1 300M</div>
+                </div>
+                <div class="country-row">
+                    <div class="country-flag">&#127475;&#127922;</div>
+                    <div class="country-name">Mali</div>
+                    <div class="country-track">
+                        <div class="country-fill" style="width:34%;background:linear-gradient(90deg,#8b5cf6,#a78bfa);">
+                            <span class="country-fill-label" style="color:#fff;">12%</span>
+                        </div>
+                    </div>
+                    <div class="country-value">830M</div>
+                </div>
+                <div class="country-row">
+                    <div class="country-flag">&#127475;&#127930;</div>
+                    <div class="country-name">Burkina Faso</div>
+                    <div class="country-track">
+                        <div class="country-fill" style="width:24%;background:linear-gradient(90deg,#f59e0b,#fbbf24);">
+                            <span class="country-fill-label" style="color:#0c0f1a;">9%</span>
+                        </div>
+                    </div>
+                    <div class="country-value">590M</div>
+                </div>
+                <div class="country-row">
+                    <div class="country-flag">&#127475;&#127931;</div>
+                    <div class="country-name">Guin&eacute;e</div>
+                    <div class="country-track">
+                        <div class="country-fill" style="width:17%;background:linear-gradient(90deg,#f43f5e,#fb7185);">
+                            <span class="country-fill-label" style="color:#fff;">6%</span>
+                        </div>
+                    </div>
+                    <div class="country-value">420M</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- YoY Growth -->
+        <div class="chart-card span-4">
+            <div class="chart-header">
+                <div>
+                    <div class="chart-title">Croissance Annuelle (YoY)</div>
+                    <div class="chart-subtitle">&Eacute;volution vs ann&eacute;e pr&eacute;c&eacute;dente</div>
+                </div>
+                <div class="chart-menu">&#8942;</div>
+            </div>
+            <div class="growth-cards">
+                <div class="growth-card">
+                    <div class="growth-label">Chiffre d'Affaires</div>
+                    <div class="growth-row">
+                        <div class="growth-value" style="color:#4ade80;">+12,4%</div>
+                    </div>
+                    <div class="growth-change up">&#9650; +2,1 pts vs N-1</div>
+                    <svg class="growth-sparkline" viewBox="0 0 120 25" style="width:100%;height:25px;">
+                        <polyline points="0,20 20,18 40,15 60,12 80,8 100,5 120,3" fill="none" stroke="#4ade80" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="growth-card">
+                    <div class="growth-label">Marge Brute</div>
+                    <div class="growth-row">
+                        <div class="growth-value" style="color:#4ade80;">+14,2%</div>
+                    </div>
+                    <div class="growth-change up">&#9650; +3,5 pts vs N-1</div>
+                    <svg class="growth-sparkline" viewBox="0 0 120 25" style="width:100%;height:25px;">
+                        <polyline points="0,22 20,18 40,16 60,12 80,8 100,6 120,2" fill="none" stroke="#4ade80" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="growth-card">
+                    <div class="growth-label">R&eacute;sultat Net</div>
+                    <div class="growth-row">
+                        <div class="growth-value" style="color:#4ade80;">+22,1%</div>
+                    </div>
+                    <div class="growth-change up">&#9650; +8,3 pts vs N-1</div>
+                    <svg class="growth-sparkline" viewBox="0 0 120 25" style="width:100%;height:25px;">
+                        <polyline points="0,22 20,20 40,16 60,10 80,7 100,4 120,1" fill="none" stroke="#4ade80" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="growth-card">
+                    <div class="growth-label">Turnover RH</div>
+                    <div class="growth-row">
+                        <div class="growth-value" style="color:#f87171;">12,8%</div>
+                    </div>
+                    <div class="growth-change down">&#9660; +1,2 pts vs N-1</div>
+                    <svg class="growth-sparkline" viewBox="0 0 120 25" style="width:100%;height:25px;">
+                        <polyline points="0,10 20,12 40,14 60,13 80,16 100,18 120,20" fill="none" stroke="#f87171" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scorecard -->
+        <div class="chart-card span-3">
+            <div class="chart-header">
+                <div>
+                    <div class="chart-title">Scorecard</div>
+                    <div class="chart-subtitle">Objectifs strat&eacute;giques</div>
+                </div>
+                <div class="chart-menu">&#8942;</div>
+            </div>
+            <div class="scorecard-grid">
+                <div class="score-item on-track">
+                    <div class="score-kpi">CA</div>
+                    <div class="score-value">112%</div>
+                    <div class="score-status"><span class="score-indicator"></span>Atteint</div>
+                </div>
+                <div class="score-item on-track">
+                    <div class="score-kpi">Marge</div>
+                    <div class="score-value">105%</div>
+                    <div class="score-status"><span class="score-indicator"></span>Atteint</div>
+                </div>
+                <div class="score-item at-risk">
+                    <div class="score-kpi">EBITDA</div>
+                    <div class="score-value">94%</div>
+                    <div class="score-status"><span class="score-indicator"></span>En cours</div>
+                </div>
+                <div class="score-item on-track">
+                    <div class="score-kpi">Tr&eacute;so</div>
+                    <div class="score-value">108%</div>
+                    <div class="score-status"><span class="score-indicator"></span>Atteint</div>
+                </div>
+                <div class="score-item on-track">
+                    <div class="score-kpi">NPS</div>
+                    <div class="score-value">118%</div>
+                    <div class="score-status"><span class="score-indicator"></span>Atteint</div>
+                </div>
+                <div class="score-item off-track">
+                    <div class="score-kpi">Turnover</div>
+                    <div class="score-value">78%</div>
+                    <div class="score-status"><span class="score-indicator"></span>Risque</div>
+                </div>
+                <div class="score-item on-track">
+                    <div class="score-kpi">Clients</div>
+                    <div class="score-value">115%</div>
+                    <div class="score-status"><span class="score-indicator"></span>Atteint</div>
+                </div>
+                <div class="score-item at-risk">
+                    <div class="score-kpi">Diversit&eacute;</div>
+                    <div class="score-value">95%</div>
+                    <div class="score-status"><span class="score-indicator"></span>En cours</div>
+                </div>
+                <div class="score-item on-track">
+                    <div class="score-kpi">Digital</div>
+                    <div class="score-value">122%</div>
+                    <div class="score-status"><span class="score-indicator"></span>Atteint</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Consolidated Trend -->
+        <div class="chart-card span-8">
+            <div class="chart-header">
+                <div>
+                    <div class="chart-title">&Eacute;volution Consolid&eacute;e (Mrd FCFA)</div>
+                    <div class="chart-subtitle">Tendance CA, Marge, EBITDA et R&eacute;sultat Net</div>
+                </div>
+                <div class="chart-menu">&#8942;</div>
+            </div>
+            <svg viewBox="0 0 700 200" style="width:100%;height:200px;">
+                <defs>
+                    <linearGradient id="consGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#d4a843" stop-opacity="0.2"/>
+                        <stop offset="100%" stop-color="#d4a843" stop-opacity="0.02"/>
+                    </linearGradient>
+                </defs>
+                <!-- Grid -->
+                <line x1="40" y1="10" x2="700" y2="10" stroke="rgba(212,168,67,0.06)" stroke-width="1"/>
+                <line x1="40" y1="50" x2="700" y2="50" stroke="rgba(212,168,67,0.06)" stroke-width="1"/>
+                <line x1="40" y1="90" x2="700" y2="90" stroke="rgba(212,168,67,0.06)" stroke-width="1"/>
+                <line x1="40" y1="130" x2="700" y2="130" stroke="rgba(212,168,67,0.06)" stroke-width="1"/>
+                <line x1="40" y1="170" x2="700" y2="170" stroke="rgba(212,168,67,0.06)" stroke-width="1"/>
+                <!-- Y labels -->
+                <text x="5" y="14" fill="#6b7094" font-size="8">8 Mrd</text>
+                <text x="5" y="54" fill="#6b7094" font-size="8">6 Mrd</text>
+                <text x="5" y="94" fill="#6b7094" font-size="8">4 Mrd</text>
+                <text x="5" y="134" fill="#6b7094" font-size="8">2 Mrd</text>
+                <text x="5" y="174" fill="#6b7094" font-size="8">0</text>
+                <!-- CA Area -->
+                <polygon points="70,100 140,95 210,90 280,85 350,80 420,72 490,65 560,55 630,48 690,40 690,180 70,180" fill="url(#consGrad)"/>
+                <!-- CA Line -->
+                <polyline points="70,100 140,95 210,90 280,85 350,80 420,72 490,65 560,55 630,48 690,40" fill="none" stroke="#d4a843" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- Marge Line -->
+                <polyline points="70,145 140,142 210,138 280,133 350,128 420,122 490,115 560,108 630,102 690,95" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- EBITDA Line -->
+                <polyline points="70,162 140,159 210,156 280,152 350,148 420,143 490,137 560,130 630,125 690,118" fill="none" stroke="#14b8a6" stroke-width="1.5" stroke-dasharray="6,3" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- R&eacute;sultat Net Line -->
+                <polyline points="70,172 140,170 210,168 280,165 350,162 420,158 490,153 560,148 630,143 690,137" fill="none" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="3,3" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- Dots CA -->
+                <circle cx="70" cy="100" r="3" fill="#d4a843" stroke="#121630" stroke-width="2"/>
+                <circle cx="140" cy="95" r="3" fill="#d4a843" stroke="#121630" stroke-width="2"/>
+                <circle cx="210" cy="90" r="3" fill="#d4a843" stroke="#121630" stroke-width="2"/>
+                <circle cx="280" cy="85" r="3" fill="#d4a843" stroke="#121630" stroke-width="2"/>
+                <circle cx="350" cy="80" r="3" fill="#d4a843" stroke="#121630" stroke-width="2"/>
+                <circle cx="420" cy="72" r="3" fill="#d4a843" stroke="#121630" stroke-width="2"/>
+                <circle cx="490" cy="65" r="3" fill="#d4a843" stroke="#121630" stroke-width="2"/>
+                <circle cx="560" cy="55" r="3" fill="#d4a843" stroke="#121630" stroke-width="2"/>
+                <circle cx="630" cy="48" r="3" fill="#d4a843" stroke="#121630" stroke-width="2"/>
+                <circle cx="690" cy="40" r="4" fill="#d4a843" stroke="#121630" stroke-width="2"/>
+                <!-- X labels -->
+                <text x="70" y="192" fill="#6b7094" font-size="8" text-anchor="middle">2016</text>
+                <text x="140" y="192" fill="#6b7094" font-size="8" text-anchor="middle">2017</text>
+                <text x="210" y="192" fill="#6b7094" font-size="8" text-anchor="middle">2018</text>
+                <text x="280" y="192" fill="#6b7094" font-size="8" text-anchor="middle">2019</text>
+                <text x="350" y="192" fill="#6b7094" font-size="8" text-anchor="middle">2020</text>
+                <text x="420" y="192" fill="#6b7094" font-size="8" text-anchor="middle">2021</text>
+                <text x="490" y="192" fill="#6b7094" font-size="8" text-anchor="middle">2022</text>
+                <text x="560" y="192" fill="#6b7094" font-size="8" text-anchor="middle">2023</text>
+                <text x="630" y="192" fill="#6b7094" font-size="8" text-anchor="middle">2024</text>
+                <text x="690" y="192" fill="#d4a843" font-size="9" font-weight="700" text-anchor="middle">2025</text>
+            </svg>
+            <div class="trend-legend">
+                <div class="trend-legend-item"><div class="trend-legend-dot" style="background:#d4a843;"></div> CA</div>
+                <div class="trend-legend-item"><div class="trend-legend-dot" style="background:#22c55e;"></div> Marge Brute</div>
+                <div class="trend-legend-item"><div class="trend-legend-dot" style="background:#14b8a6;"></div> EBITDA</div>
+                <div class="trend-legend-item"><div class="trend-legend-dot" style="background:#8b5cf6;"></div> R&eacute;sultat Net</div>
+            </div>
+        </div>
+
+        <!-- Key Insights Panel -->
+        <div class="chart-card span-4">
+            <div class="chart-header">
+                <div>
+                    <div class="chart-title">Points Cl&eacute;s du Trimestre</div>
+                    <div class="chart-subtitle">Synth&egrave;se pour le COMEX</div>
+                </div>
+                <div class="chart-menu">&#8942;</div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:12px;">
+                <div style="display:flex;align-items:flex-start;gap:10px;background:rgba(34,197,94,0.06);border:1px solid rgba(34,197,94,0.12);border-radius:8px;padding:12px;">
+                    <div style="width:28px;height:28px;border-radius:6px;background:rgba(34,197,94,0.15);display:flex;align-items:center;justify-content:center;font-size:13px;color:#4ade80;flex-shrink:0;">&#10003;</div>
+                    <div>
+                        <div style="font-size:12px;color:#e0e0e0;font-weight:600;">CA en forte croissance</div>
+                        <div style="font-size:11px;color:#6b7094;margin-top:2px;">+12,4% vs N-1, port&eacute; par la C&ocirc;te d'Ivoire (+15%) et le digital (+28%)</div>
+                    </div>
+                </div>
+                <div style="display:flex;align-items:flex-start;gap:10px;background:rgba(34,197,94,0.06);border:1px solid rgba(34,197,94,0.12);border-radius:8px;padding:12px;">
+                    <div style="width:28px;height:28px;border-radius:6px;background:rgba(34,197,94,0.15);display:flex;align-items:center;justify-content:center;font-size:13px;color:#4ade80;flex-shrink:0;">&#10003;</div>
+                    <div>
+                        <div style="font-size:12px;color:#e0e0e0;font-weight:600;">Marge en am&eacute;lioration</div>
+                        <div style="font-size:11px;color:#6b7094;margin-top:2px;">+2 pts sur la marge brute, optimisation des co&ucirc;ts d'achat (-3,2%)</div>
+                    </div>
+                </div>
+                <div style="display:flex;align-items:flex-start;gap:10px;background:rgba(245,158,11,0.06);border:1px solid rgba(245,158,11,0.12);border-radius:8px;padding:12px;">
+                    <div style="width:28px;height:28px;border-radius:6px;background:rgba(245,158,11,0.15);display:flex;align-items:center;justify-content:center;font-size:13px;color:#fbbf24;flex-shrink:0;">!</div>
+                    <div>
+                        <div style="font-size:12px;color:#e0e0e0;font-weight:600;">Turnover pr&eacute;occupant</div>
+                        <div style="font-size:11px;color:#6b7094;margin-top:2px;">12,8% (+1,2 pts), surtout dans les magasins et la logistique. Plan de r&eacute;tention en cours.</div>
+                    </div>
+                </div>
+                <div style="display:flex;align-items:flex-start;gap:10px;background:rgba(245,158,11,0.06);border:1px solid rgba(245,158,11,0.12);border-radius:8px;padding:12px;">
+                    <div style="width:28px;height:28px;border-radius:6px;background:rgba(245,158,11,0.15);display:flex;align-items:center;justify-content:center;font-size:13px;color:#fbbf24;flex-shrink:0;">!</div>
+                    <div>
+                        <div style="font-size:12px;color:#e0e0e0;font-weight:600;">Taux de retour produits</div>
+                        <div style="font-size:11px;color:#6b7094;margin-top:2px;">3,4% (+0,3 pts), principalement sur la cat&eacute;gorie &eacute;lectronique (6,2%)</div>
+                    </div>
+                </div>
+                <div style="display:flex;align-items:flex-start;gap:10px;background:rgba(34,197,94,0.06);border:1px solid rgba(34,197,94,0.12);border-radius:8px;padding:12px;">
+                    <div style="width:28px;height:28px;border-radius:6px;background:rgba(34,197,94,0.15);display:flex;align-items:center;justify-content:center;font-size:13px;color:#4ade80;flex-shrink:0;">&#10003;</div>
+                    <div>
+                        <div style="font-size:12px;color:#e0e0e0;font-weight:600;">NPS excellent</div>
+                        <div style="font-size:11px;color:#6b7094;margin-top:2px;">Score de +62 (+8 pts), les promoteurs repr&eacute;sentent 72% des r&eacute;ponses</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

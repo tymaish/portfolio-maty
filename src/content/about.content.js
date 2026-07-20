@@ -1,8 +1,9 @@
 /* === CONTENU MODIFIABLE === */
+import { withBase } from '@/lib/paths';
 
 export const aboutContent = {
   // TODO(maty): remplacez par une vraie photo dans public/photo-profil.jpg
-  photo: '/photo-profil-placeholder.svg',
+  photo: withBase('/photo-profil-placeholder.svg'),
   photoAlt: 'Photo de profil de Maty Thiaw',
   paragraphs: [
     "Je m'appelle Maty Thiaw. Mon parcours a commencé en comptabilité, ce qui m'a donné une compréhension fine des données financières, des KPI et des enjeux métier des entreprises.",

@@ -1,0 +1,22 @@
+﻿Indicateur,Valeur,Unité
+Nombre de clients analysés,14914.0,Clients
+Segment Clients Fidèles,4531.0,Clients
+Segment Clients à Risque,2521.0,Clients
+Segment Clients Perdus,2376.0,Clients
+Segment Champions,1732.0,Clients
+Segment Nouveaux Clients,1680.0,Clients
+Segment Clients Perdus VIP,1053.0,Clients
+Segment Clients Moyens,872.0,Clients
+Segment Gros Acheteurs,149.0,Clients
+Probabilité de churn moyenne,41.279200750972244,%
+Clients haut risque (>50%),5035.0,Clients
+Score satisfaction moyen,6.144244779018941,/10
+NPS Promoteur,507.0,Réponses
+NPS Passif,1312.0,Réponses
+NPS Détracteur,2299.0,Réponses
+Nombre de campagnes,106.0,Campagnes
+ROI moyen campagnes,-17.699056603773588,%
+Nombre de retours,3000.0,Retours
+Montant total remboursé,435868113.0,FCFA
+CLV moyenne,721351.6637387689,FCFA
+Panier moyen global,138299.23394126323,FCFA

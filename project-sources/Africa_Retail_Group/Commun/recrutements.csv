@@ -1,0 +1,292 @@
+﻿ID_Recrutement,Date_Publication,Service,Poste,Source,Nb_Candidats,Nb_Interviews,Statut,Date_Pourvu,Delai_Recrutement_Jours,Cout_Recrutement
+REC-00001,2023-06-03,Qualité,Technicien Qualité,Cabinet de recrutement,109,15,En cours,2023-08-06,64.0,2379093
+REC-00002,2023-01-12,Communication,Attaché de Presse,Candidature spontanée,36,13,Annulé,2023-03-25,72.0,2157238
+REC-00003,2023-05-13,Qualité,Inspecteur Qualité,Job board,68,19,Annulé,2023-06-08,26.0,2221590
+REC-00004,2023-07-27,Qualité,Inspecteur Qualité,Université,73,16,Annulé,,,849527
+REC-00005,2023-08-03,Marketing,Community Manager,Site web,139,8,Pourvu,2023-08-30,27.0,2112728
+REC-00006,2023-08-27,Finance,Analyste Financier,Cabinet de recrutement,121,13,Pourvu,2023-10-20,54.0,2850131
+REC-00007,2023-02-03,Qualité,Inspecteur Qualité,Site web,131,16,Pourvu,2023-03-17,42.0,900176
+REC-00008,2023-12-08,Qualité,Technicien Qualité,Université,28,20,Pourvu,2024-02-23,77.0,2095845
+REC-00009,2023-03-14,Communication,Attaché de Presse,Candidature spontanée,120,13,Annulé,2023-05-07,54.0,2936802
+REC-00010,2023-06-12,Achat,Approvisionneur,Recommandation,38,16,Pourvu,2023-07-25,43.0,2844088
+REC-00011,2023-06-18,Communication,Attaché de Presse,Cabinet de recrutement,48,6,En cours,2023-08-18,61.0,959608
+REC-00012,2023-12-04,Achat,Acheteur,Job board,149,18,Pourvu,2023-12-19,15.0,929794
+REC-00013,2023-11-05,Achat,Assistant Achat,Job board,106,15,Pourvu,2023-12-02,27.0,1722132
+REC-00014,2023-10-26,Informatique,Administrateur Réseau,Cabinet de recrutement,90,17,En cours,2023-11-20,25.0,1193517
+REC-00015,2023-01-12,Informatique,Data Analyst,Université,100,3,Pourvu,,,292902
+REC-00016,2023-01-23,Logistique,Magasinier,Candidature spontanée,148,11,Annulé,2023-04-10,77.0,1926643
+REC-00017,2023-06-12,Service Client,Téléconseiller,Job board,49,7,Pourvu,2023-07-31,49.0,229306
+REC-00018,2023-11-14,Commercial,Commercial Terrain,Candidature spontanée,120,16,En cours,2023-12-13,29.0,1379510
+REC-00019,2023-09-15,Marketing,Community Manager,Cabinet de recrutement,144,8,Pourvu,2023-10-08,23.0,1585589
+REC-00020,2023-03-07,Logistique,Cariste,Site web,119,13,Annulé,2023-03-24,17.0,698468
+REC-00021,2023-01-27,Logistique,Cariste,Job board,11,10,En cours,,,204329
+REC-00022,2023-09-27,Ressources Humaines,Gestionnaire Paie,Candidature spontanée,146,4,Pourvu,2023-11-16,50.0,735972
+REC-00023,2023-06-05,Marketing,Chargé d'Études,Recommandation,77,7,Pourvu,2023-07-25,50.0,2113432
+REC-00024,2023-10-15,Service Client,Téléconseiller,Candidature spontanée,56,8,Pourvu,,,2681691
+REC-00025,2023-01-23,Service Client,Téléconseiller,Recommandation,112,18,Pourvu,2023-03-26,62.0,1912902
+REC-00026,2023-01-12,Qualité,Technicien Qualité,LinkedIn,28,14,Annulé,2023-04-03,81.0,2596950
+REC-00027,2023-07-23,Informatique,Administrateur Réseau,Université,101,11,Annulé,2023-08-07,15.0,1681176
+REC-00028,2023-10-21,Informatique,Data Analyst,Cabinet de recrutement,23,19,En cours,2023-12-10,50.0,872875
+REC-00029,2023-10-24,Qualité,Inspecteur Qualité,LinkedIn,31,14,Annulé,2023-11-18,25.0,2002939
+REC-00030,2023-03-20,Achat,Acheteur,LinkedIn,59,19,Pourvu,2023-05-31,72.0,1296595
+REC-00031,2023-09-11,Finance,Comptable,Candidature spontanée,124,15,Pourvu,2023-10-30,49.0,1208600
+REC-00032,2023-08-23,Marketing,Community Manager,Université,86,16,Pourvu,,,1127052
+REC-00033,2023-05-06,Achat,Acheteur,Recommandation,88,20,Pourvu,2023-06-13,38.0,2491118
+REC-00034,2023-03-20,Logistique,Préparateur de Commandes,LinkedIn,127,6,En cours,2023-04-27,38.0,1259502
+REC-00035,2023-06-08,Communication,Attaché de Presse,LinkedIn,69,20,Pourvu,,,248558
+REC-00036,2023-10-02,Logistique,Chef d'Équipe,Site web,120,18,Pourvu,,,2134093
+REC-00037,2023-10-01,Marketing,Community Manager,Candidature spontanée,70,20,Pourvu,2023-12-14,74.0,789981
+REC-00038,2023-12-13,Service Client,Téléconseiller,Job board,42,5,Pourvu,,,1620858
+REC-00039,2023-03-01,Ressources Humaines,Gestionnaire Paie,Recommandation,84,17,Pourvu,2023-04-22,52.0,2927495
+REC-00040,2023-12-21,Communication,Attaché de Presse,Candidature spontanée,142,12,Pourvu,2024-03-11,81.0,2493733
+REC-00041,2023-06-06,Finance,Comptable,Job board,150,9,Annulé,2023-08-06,61.0,776868
+REC-00042,2023-01-18,Marketing,Community Manager,Université,148,14,Pourvu,2023-02-27,40.0,544603
+REC-00043,2023-09-25,Communication,Rédacteur,Cabinet de recrutement,146,10,En cours,2023-10-12,17.0,563578
+REC-00044,2023-03-25,Communication,Attaché de Presse,Job board,110,6,Pourvu,2023-06-22,89.0,2047581
+REC-00045,2023-09-07,Marketing,Community Manager,Recommandation,65,3,En cours,2023-10-04,27.0,621481
+REC-00046,2023-08-06,Marketing,Community Manager,LinkedIn,90,12,Pourvu,2023-10-03,58.0,1295886
+REC-00047,2023-01-07,Finance,Comptable,Job board,78,8,Pourvu,2023-03-10,62.0,2959129
+REC-00048,2023-06-18,Achat,Acheteur,LinkedIn,62,14,En cours,2023-07-09,21.0,595762
+REC-00049,2023-07-18,Marketing,Community Manager,LinkedIn,29,12,Pourvu,2023-10-08,82.0,361665
+REC-00050,2023-02-25,Qualité,Technicien Qualité,Site web,61,9,Pourvu,,,345337
+REC-00051,2023-05-22,Qualité,Inspecteur Qualité,Cabinet de recrutement,105,16,Pourvu,2023-08-12,82.0,1630314
+REC-00052,2023-08-20,Informatique,Développeur,LinkedIn,109,8,Annulé,2023-10-10,51.0,2687279
+REC-00053,2023-12-23,Logistique,Chef d'Équipe,Job board,147,10,Pourvu,2024-02-20,59.0,437304
+REC-00054,2023-04-17,Service Client,Chargé de Relation Client,Recommandation,39,18,En cours,2023-07-11,85.0,1565290
+REC-00055,2023-02-05,Logistique,Chef d'Équipe,Site web,26,11,Pourvu,2023-03-19,42.0,2748462
+REC-00056,2023-04-07,Marketing,Chargé d'Études,LinkedIn,135,3,Annulé,2023-05-24,47.0,2225178
+REC-00057,2023-03-24,Ressources Humaines,Chargé RH,LinkedIn,66,4,Pourvu,2023-04-18,25.0,752150
+REC-00058,2023-06-02,Achat,Acheteur,Job board,135,4,Pourvu,2023-08-26,85.0,2722670
+REC-00059,2023-10-25,Commercial,Chargé d'Affaires,Job board,134,18,Pourvu,2024-01-12,79.0,869616
+REC-00060,2023-10-03,Qualité,Technicien Qualité,Cabinet de recrutement,65,19,En cours,2023-11-12,40.0,1908603
+REC-00061,2023-06-17,Informatique,Administrateur Réseau,Candidature spontanée,63,12,Pourvu,2023-07-13,26.0,1186676
+REC-00062,2023-12-22,Service Client,Téléconseiller,Job board,38,3,En cours,2024-02-07,47.0,1288889
+REC-00063,2023-07-24,Commercial,Vendeur,Job board,125,3,Annulé,2023-08-09,16.0,822447
+REC-00064,2023-12-11,Communication,Rédacteur,Candidature spontanée,58,18,Pourvu,2024-02-14,65.0,1515521
+REC-00065,2023-06-07,Marketing,Chargé d'Études,Site web,143,8,Pourvu,,,2771238
+REC-00066,2023-08-11,Ressources Humaines,Chargé RH,Recommandation,143,6,En cours,2023-08-30,19.0,554560
+REC-00067,2023-09-03,Logistique,Chef d'Équipe,Université,60,5,En cours,,,2480224
+REC-00068,2023-10-15,Logistique,Magasinier,LinkedIn,26,4,Pourvu,2023-12-30,76.0,2530198
+REC-00069,2023-08-10,Marketing,Chargé d'Études,Recommandation,114,4,Pourvu,2023-09-05,26.0,602684
+REC-00070,2023-01-28,Logistique,Cariste,Candidature spontanée,125,9,Pourvu,2023-04-01,63.0,636968
+REC-00071,2023-02-14,Achat,Acheteur,Candidature spontanée,93,20,En cours,2023-03-28,42.0,1035643
+REC-00072,2023-04-15,Logistique,Cariste,Site web,78,11,Pourvu,2023-05-28,43.0,1985923
+REC-00073,2023-08-20,Qualité,Inspecteur Qualité,Recommandation,113,12,Pourvu,2023-10-28,69.0,1612309
+REC-00074,2023-07-07,Service Client,Téléconseiller,Université,132,16,Pourvu,2023-10-04,89.0,510026
+REC-00075,2023-12-20,Communication,Attaché de Presse,Site web,90,7,Pourvu,2024-03-04,75.0,923547
+REC-00076,2023-01-13,Informatique,Développeur,Candidature spontanée,125,17,Annulé,2023-02-03,21.0,813461
+REC-00077,2023-08-03,Marketing,Chef de Produit,Cabinet de recrutement,101,8,Pourvu,2023-10-20,78.0,452040
+REC-00078,2023-07-26,Service Client,Téléconseiller,Université,61,16,En cours,2023-10-18,84.0,2381411
+REC-00079,2023-11-24,Finance,Contrôleur de Gestion,Candidature spontanée,15,4,Pourvu,2024-01-06,43.0,2922228
+REC-00080,2023-09-19,Marketing,Chargé d'Études,Job board,81,18,Pourvu,2023-11-04,46.0,385805
+REC-00081,2023-03-26,Finance,Comptable,LinkedIn,93,14,En cours,2023-04-12,17.0,2513311
+REC-00082,2023-05-07,Finance,Analyste Financier,Recommandation,73,9,Pourvu,2023-05-31,24.0,448160
+REC-00083,2024-06-06,Ressources Humaines,Chargé RH,Job board,85,6,En cours,,,479296
+REC-00084,2024-08-15,Achat,Approvisionneur,Université,66,17,Pourvu,2024-09-02,18.0,525779
+REC-00085,2024-07-27,Commercial,Vendeur,Cabinet de recrutement,70,19,Pourvu,2024-09-28,63.0,1418575
+REC-00086,2024-05-18,Marketing,Chef de Produit,LinkedIn,72,7,En cours,2024-06-25,38.0,1228134
+REC-00087,2024-01-01,Marketing,Community Manager,Site web,10,7,Pourvu,2024-01-22,21.0,2972841
+REC-00088,2024-11-23,Informatique,Développeur,Job board,74,14,Pourvu,2025-01-18,56.0,386446
+REC-00089,2024-05-21,Logistique,Cariste,Université,100,20,Annulé,2024-07-30,70.0,2815648
+REC-00090,2024-03-23,Achat,Approvisionneur,Job board,49,8,Pourvu,2024-05-05,43.0,2935084
+REC-00091,2024-10-03,Informatique,Développeur,Cabinet de recrutement,136,11,En cours,,,2402243
+REC-00092,2024-02-13,Service Client,Chargé de Relation Client,Job board,27,14,Annulé,2024-05-13,90.0,791111
+REC-00093,2024-11-27,Logistique,Chef d'Équipe,Université,14,6,Pourvu,2025-01-03,37.0,975006
+REC-00094,2024-01-02,Commercial,Commercial Terrain,Candidature spontanée,55,16,Pourvu,2024-02-10,39.0,2002431
+REC-00095,2024-04-21,Finance,Comptable,LinkedIn,53,17,Pourvu,2024-06-28,68.0,782669
+REC-00096,2024-11-14,Qualité,Inspecteur Qualité,Job board,110,19,Pourvu,,,2761691
+REC-00097,2024-03-12,Logistique,Magasinier,Site web,39,8,Pourvu,2024-05-16,65.0,1704055
+REC-00098,2024-04-04,Achat,Assistant Achat,Université,53,6,En cours,2024-04-26,22.0,1130034
+REC-00099,2024-04-06,Informatique,Administrateur Réseau,Recommandation,42,15,Pourvu,,,287200
+REC-00100,2024-06-11,Finance,Contrôleur de Gestion,Université,65,14,Annulé,2024-09-03,84.0,922613
+REC-00101,2024-02-05,Marketing,Community Manager,LinkedIn,81,13,Pourvu,,,2486400
+REC-00102,2024-01-04,Ressources Humaines,Responsable Recrutement,Université,52,14,Pourvu,,,742296
+REC-00103,2024-05-03,Service Client,Chargé de Relation Client,Université,145,9,Pourvu,2024-06-15,43.0,313657
+REC-00104,2024-05-07,Marketing,Chef de Produit,Job board,133,5,Pourvu,,,1806277
+REC-00105,2024-08-28,Ressources Humaines,Chargé RH,Université,126,11,Annulé,2024-11-23,87.0,2136837
+REC-00106,2024-02-25,Qualité,Inspecteur Qualité,Job board,90,15,Annulé,2024-05-04,69.0,694809
+REC-00107,2024-03-16,Finance,Analyste Financier,Job board,24,12,Pourvu,2024-04-16,31.0,2623390
+REC-00108,2024-08-22,Achat,Assistant Achat,LinkedIn,11,10,Pourvu,2024-09-30,39.0,696735
+REC-00109,2024-10-04,Service Client,Téléconseiller,LinkedIn,38,12,Pourvu,,,2709937
+REC-00110,2024-05-24,Achat,Acheteur,Recommandation,71,17,Pourvu,2024-08-09,77.0,1487048
+REC-00111,2024-04-06,Informatique,Administrateur Réseau,LinkedIn,24,3,Pourvu,2024-06-24,79.0,2910037
+REC-00112,2024-02-10,Service Client,Chargé de Relation Client,Candidature spontanée,96,10,Pourvu,2024-03-09,28.0,390914
+REC-00113,2024-10-22,Ressources Humaines,Chargé RH,LinkedIn,13,8,Pourvu,2024-11-16,25.0,1500343
+REC-00114,2024-10-02,Informatique,Data Analyst,Université,25,19,En cours,2024-10-19,17.0,728060
+REC-00115,2024-09-01,Logistique,Magasinier,Candidature spontanée,58,17,Pourvu,2024-10-25,54.0,2563487
+REC-00116,2024-01-02,Communication,Rédacteur,Recommandation,71,14,Annulé,,,906910
+REC-00117,2024-08-12,Qualité,Inspecteur Qualité,Université,60,10,Pourvu,2024-11-07,87.0,1870962
+REC-00118,2024-12-26,Ressources Humaines,Chargé RH,Recommandation,29,20,Annulé,2025-03-07,71.0,2157974
+REC-00119,2024-05-16,Ressources Humaines,Responsable Recrutement,LinkedIn,95,10,Pourvu,,,2739586
+REC-00120,2024-04-13,Informatique,Développeur,LinkedIn,63,12,Annulé,2024-05-22,39.0,1809705
+REC-00121,2024-09-23,Achat,Assistant Achat,Recommandation,110,20,Annulé,2024-11-01,39.0,363361
+REC-00122,2024-11-21,Qualité,Inspecteur Qualité,Cabinet de recrutement,131,8,Pourvu,2024-12-28,37.0,1190466
+REC-00123,2024-02-06,Ressources Humaines,Gestionnaire Paie,Job board,51,6,Annulé,,,1791355
+REC-00124,2024-04-07,Finance,Analyste Financier,Cabinet de recrutement,22,5,Pourvu,,,1337031
+REC-00125,2024-05-19,Ressources Humaines,Gestionnaire Paie,Cabinet de recrutement,65,17,Pourvu,2024-06-27,39.0,2978255
+REC-00126,2024-06-26,Ressources Humaines,Responsable Recrutement,Université,81,13,Pourvu,2024-09-03,69.0,1323581
+REC-00127,2024-11-23,Marketing,Community Manager,Cabinet de recrutement,87,3,Pourvu,2025-02-06,75.0,2347933
+REC-00128,2024-05-06,Communication,Attaché de Presse,Job board,31,11,Annulé,2024-06-25,50.0,550650
+REC-00129,2024-12-26,Commercial,Vendeur,Université,38,18,Annulé,2025-03-17,81.0,2023486
+REC-00130,2024-11-04,Service Client,Chargé de Relation Client,Job board,44,17,Annulé,2025-01-23,80.0,829099
+REC-00131,2024-01-17,Service Client,Téléconseiller,Site web,145,4,En cours,2024-04-15,89.0,629171
+REC-00132,2024-10-03,Qualité,Inspecteur Qualité,Site web,58,8,En cours,,,2714576
+REC-00133,2024-07-28,Achat,Acheteur,Candidature spontanée,12,7,Annulé,2024-08-20,23.0,2288511
+REC-00134,2024-02-25,Commercial,Chef des Ventes,Job board,147,3,En cours,2024-05-22,87.0,1615213
+REC-00135,2024-10-10,Service Client,Chargé de Relation Client,LinkedIn,42,11,Pourvu,2024-11-07,28.0,2592804
+REC-00136,2024-10-28,Achat,Assistant Achat,Site web,111,4,En cours,2024-12-25,58.0,2126461
+REC-00137,2024-07-16,Qualité,Inspecteur Qualité,Université,37,9,Pourvu,2024-08-28,43.0,775194
+REC-00138,2024-04-05,Commercial,Commercial Terrain,LinkedIn,17,8,En cours,2024-05-04,29.0,2174976
+REC-00139,2024-01-10,Logistique,Cariste,Job board,47,7,Pourvu,2024-02-22,43.0,880614
+REC-00140,2024-12-18,Qualité,Technicien Qualité,Université,101,14,Pourvu,2025-02-13,57.0,1093835
+REC-00141,2024-03-14,Informatique,Développeur,Cabinet de recrutement,78,15,En cours,2024-04-23,40.0,2413480
+REC-00142,2024-03-10,Ressources Humaines,Gestionnaire Paie,Job board,44,17,Pourvu,2024-06-07,89.0,2709768
+REC-00143,2024-07-17,Logistique,Préparateur de Commandes,Université,43,13,Annulé,2024-08-19,33.0,998297
+REC-00144,2024-02-04,Marketing,Community Manager,Job board,127,13,En cours,2024-04-26,82.0,1566832
+REC-00145,2024-02-15,Finance,Contrôleur de Gestion,LinkedIn,80,18,Pourvu,,,2529382
+REC-00146,2024-08-06,Informatique,Administrateur Réseau,Recommandation,121,7,Pourvu,2024-09-08,33.0,1837589
+REC-00147,2024-10-08,Ressources Humaines,Responsable Recrutement,Candidature spontanée,92,16,Pourvu,2025-01-02,86.0,1717029
+REC-00148,2024-04-26,Logistique,Cariste,Job board,32,8,Pourvu,2024-07-06,71.0,1494045
+REC-00149,2024-10-25,Commercial,Chef des Ventes,Candidature spontanée,127,4,Pourvu,,,2855880
+REC-00150,2024-03-15,Marketing,Chef de Produit,Recommandation,24,18,Pourvu,2024-05-18,64.0,1646668
+REC-00151,2024-04-10,Service Client,Chargé de Relation Client,Job board,17,3,Pourvu,2024-05-15,35.0,1591966
+REC-00152,2024-08-08,Qualité,Inspecteur Qualité,Recommandation,16,12,Pourvu,2024-09-11,34.0,2980565
+REC-00153,2024-10-22,Informatique,Data Analyst,LinkedIn,29,15,En cours,2024-11-14,23.0,1360164
+REC-00154,2024-02-04,Commercial,Chef des Ventes,Candidature spontanée,101,9,En cours,,,738276
+REC-00155,2024-03-06,Finance,Contrôleur de Gestion,Université,23,8,Pourvu,2024-05-23,78.0,2743154
+REC-00156,2024-05-09,Logistique,Préparateur de Commandes,Job board,30,4,Pourvu,,,1640788
+REC-00157,2024-08-09,Achat,Acheteur,Recommandation,13,13,Pourvu,2024-10-30,82.0,2664105
+REC-00158,2024-06-18,Informatique,Développeur,Cabinet de recrutement,17,8,Annulé,2024-07-03,15.0,885353
+REC-00159,2024-07-02,Marketing,Chargé d'Études,Université,10,10,Pourvu,,,737157
+REC-00160,2024-03-04,Marketing,Community Manager,Job board,13,7,Pourvu,2024-04-14,41.0,1471877
+REC-00161,2024-10-01,Finance,Analyste Financier,Site web,40,7,Pourvu,2024-11-21,51.0,1655224
+REC-00162,2024-08-11,Logistique,Magasinier,Job board,119,7,Pourvu,,,1348908
+REC-00163,2024-10-16,Communication,Attaché de Presse,Candidature spontanée,99,4,Pourvu,,,1944641
+REC-00164,2024-07-02,Service Client,Téléconseiller,Site web,113,3,Pourvu,2024-07-27,25.0,720443
+REC-00165,2024-10-01,Marketing,Chargé d'Études,Cabinet de recrutement,103,20,En cours,2024-12-23,83.0,563334
+REC-00166,2024-05-19,Finance,Contrôleur de Gestion,Université,59,13,Pourvu,2024-06-22,34.0,413697
+REC-00167,2024-10-10,Qualité,Technicien Qualité,Université,143,11,Pourvu,2024-11-01,22.0,727359
+REC-00168,2024-09-07,Finance,Contrôleur de Gestion,Site web,108,8,Pourvu,2024-10-17,40.0,2424457
+REC-00169,2024-03-07,Logistique,Chef d'Équipe,Job board,42,7,Pourvu,2024-05-23,77.0,1359973
+REC-00170,2024-09-20,Qualité,Inspecteur Qualité,Cabinet de recrutement,124,6,Pourvu,2024-10-14,24.0,1329131
+REC-00171,2024-01-10,Commercial,Vendeur,Cabinet de recrutement,75,15,Annulé,2024-02-20,41.0,2482535
+REC-00172,2024-03-11,Commercial,Commercial Terrain,Site web,106,7,Pourvu,2024-06-05,86.0,1910341
+REC-00173,2024-11-15,Finance,Analyste Financier,Job board,60,4,Pourvu,2024-12-19,34.0,377125
+REC-00174,2024-07-21,Service Client,Téléconseiller,Cabinet de recrutement,68,17,Annulé,,,567352
+REC-00175,2024-09-16,Ressources Humaines,Gestionnaire Paie,Cabinet de recrutement,65,8,Pourvu,2024-10-03,17.0,674580
+REC-00176,2024-08-13,Service Client,Téléconseiller,Candidature spontanée,79,20,Pourvu,2024-08-29,16.0,2960410
+REC-00177,2024-11-24,Qualité,Technicien Qualité,Candidature spontanée,63,4,Annulé,2025-02-01,69.0,1342565
+REC-00178,2024-01-04,Informatique,Administrateur Réseau,Cabinet de recrutement,26,5,En cours,,,1542770
+REC-00179,2024-06-21,Commercial,Chef des Ventes,Université,102,4,Annulé,2024-08-19,59.0,304545
+REC-00180,2024-05-04,Communication,Rédacteur,Job board,27,19,Pourvu,,,217654
+REC-00181,2024-05-02,Achat,Assistant Achat,Université,50,8,Annulé,,,739468
+REC-00182,2024-07-15,Finance,Comptable,LinkedIn,135,17,Pourvu,2024-09-14,61.0,2248200
+REC-00183,2024-11-07,Service Client,Téléconseiller,Cabinet de recrutement,109,8,Pourvu,2024-12-16,39.0,1327410
+REC-00184,2024-08-02,Logistique,Cariste,Université,102,18,Pourvu,2024-08-22,20.0,2326161
+REC-00185,2024-08-19,Ressources Humaines,Chargé RH,Site web,61,5,Pourvu,2024-10-15,57.0,1291861
+REC-00186,2024-10-17,Marketing,Community Manager,Candidature spontanée,141,8,Annulé,2024-12-05,49.0,1983611
+REC-00187,2025-09-18,Logistique,Magasinier,Recommandation,146,19,Pourvu,2025-11-23,66.0,1200731
+REC-00188,2025-09-25,Ressources Humaines,Chargé RH,Job board,120,19,Pourvu,2025-12-10,76.0,573277
+REC-00189,2025-01-23,Communication,Attaché de Presse,Site web,87,7,En cours,2025-04-02,69.0,2635319
+REC-00190,2025-09-23,Finance,Comptable,Recommandation,81,6,Pourvu,2025-12-21,89.0,973284
+REC-00191,2025-03-20,Service Client,Téléconseiller,Site web,101,7,Pourvu,2025-06-06,78.0,2762264
+REC-00192,2025-07-03,Finance,Analyste Financier,Site web,135,12,Pourvu,2025-08-05,33.0,1573948
+REC-00193,2025-10-01,Ressources Humaines,Gestionnaire Paie,Recommandation,116,11,Pourvu,2025-12-05,65.0,683567
+REC-00194,2025-04-26,Ressources Humaines,Chargé RH,Cabinet de recrutement,86,20,Pourvu,2025-06-27,62.0,1094092
+REC-00195,2025-07-01,Finance,Comptable,Université,129,17,Pourvu,,,553168
+REC-00196,2025-09-12,Ressources Humaines,Gestionnaire Paie,Recommandation,19,6,Pourvu,,,2613267
+REC-00197,2025-10-23,Ressources Humaines,Responsable Recrutement,Cabinet de recrutement,91,12,Pourvu,2026-01-20,89.0,1999054
+REC-00198,2025-11-22,Logistique,Préparateur de Commandes,Université,86,9,Pourvu,2026-02-09,79.0,2111269
+REC-00199,2025-02-16,Qualité,Inspecteur Qualité,Université,82,14,Pourvu,2025-03-29,41.0,932158
+REC-00200,2025-10-16,Logistique,Magasinier,LinkedIn,124,19,Pourvu,,,2370234
+REC-00201,2025-04-10,Finance,Analyste Financier,Site web,24,15,Pourvu,2025-07-04,85.0,2072295
+REC-00202,2025-12-25,Achat,Assistant Achat,Université,22,18,Pourvu,2026-01-28,34.0,1233518
+REC-00203,2025-11-01,Logistique,Magasinier,Site web,102,16,En cours,2026-01-01,61.0,1351756
+REC-00204,2025-09-25,Finance,Analyste Financier,LinkedIn,97,7,En cours,2025-12-05,71.0,2486421
+REC-00205,2025-12-02,Service Client,Téléconseiller,Job board,23,13,Pourvu,,,2917982
+REC-00206,2025-03-27,Informatique,Développeur,Recommandation,46,15,Annulé,2025-06-19,84.0,1098046
+REC-00207,2025-01-13,Achat,Acheteur,Recommandation,82,11,Annulé,2025-02-27,45.0,2957766
+REC-00208,2025-02-09,Qualité,Technicien Qualité,Université,140,6,En cours,2025-04-11,61.0,2377782
+REC-00209,2025-11-28,Achat,Assistant Achat,Université,141,5,Annulé,2025-12-27,29.0,1129047
+REC-00210,2025-11-08,Commercial,Vendeur,Site web,135,9,Pourvu,2025-12-05,27.0,2560753
+REC-00211,2025-12-24,Logistique,Chef d'Équipe,Job board,99,19,Pourvu,2026-02-17,55.0,1163294
+REC-00212,2025-08-07,Communication,Attaché de Presse,Recommandation,95,5,Pourvu,2025-09-21,45.0,2926208
+REC-00213,2025-11-17,Communication,Rédacteur,Cabinet de recrutement,42,16,Pourvu,2026-01-05,49.0,517922
+REC-00214,2025-09-20,Marketing,Chargé d'Études,Site web,87,15,Pourvu,2025-11-15,56.0,954139
+REC-00215,2025-05-25,Commercial,Vendeur,Cabinet de recrutement,119,13,Annulé,2025-07-24,60.0,2297598
+REC-00216,2025-08-15,Communication,Rédacteur,Candidature spontanée,125,14,Pourvu,2025-10-13,59.0,243124
+REC-00217,2025-09-19,Commercial,Vendeur,LinkedIn,124,9,Pourvu,2025-10-22,33.0,588677
+REC-00218,2025-10-18,Achat,Acheteur,LinkedIn,34,11,Pourvu,2025-11-06,19.0,684936
+REC-00219,2025-07-21,Service Client,Chargé de Relation Client,Candidature spontanée,146,12,Pourvu,2025-09-05,46.0,1659414
+REC-00220,2025-05-16,Qualité,Inspecteur Qualité,Site web,130,8,Pourvu,2025-08-05,81.0,2378267
+REC-00221,2025-10-18,Qualité,Technicien Qualité,Site web,102,8,Pourvu,2025-12-31,74.0,282884
+REC-00222,2025-05-05,Qualité,Inspecteur Qualité,Recommandation,144,12,Pourvu,2025-05-30,25.0,1502141
+REC-00223,2025-06-12,Communication,Rédacteur,Candidature spontanée,62,10,Annulé,,,1254171
+REC-00224,2025-03-23,Marketing,Chargé d'Études,Candidature spontanée,26,11,Annulé,2025-05-17,55.0,833274
+REC-00225,2025-07-07,Achat,Acheteur,LinkedIn,45,9,Pourvu,2025-08-12,36.0,383509
+REC-00226,2025-11-02,Logistique,Préparateur de Commandes,Candidature spontanée,60,5,Pourvu,2026-01-24,83.0,489695
+REC-00227,2025-11-17,Logistique,Cariste,Recommandation,108,18,Pourvu,2025-12-16,29.0,1648683
+REC-00228,2025-02-09,Communication,Rédacteur,LinkedIn,56,14,Pourvu,2025-04-22,72.0,772975
+REC-00229,2025-07-25,Qualité,Inspecteur Qualité,Recommandation,139,17,Annulé,2025-09-15,52.0,2062807
+REC-00230,2025-04-13,Commercial,Commercial Terrain,LinkedIn,113,6,Pourvu,2025-05-03,20.0,2206787
+REC-00231,2025-01-02,Logistique,Magasinier,LinkedIn,25,14,Pourvu,2025-03-14,71.0,1555699
+REC-00232,2025-05-11,Informatique,Data Analyst,Site web,52,18,Annulé,2025-06-09,29.0,369260
+REC-00233,2025-10-26,Service Client,Téléconseiller,Université,105,7,Pourvu,2026-01-11,77.0,2436022
+REC-00234,2025-09-07,Communication,Attaché de Presse,Cabinet de recrutement,63,5,Annulé,2025-09-29,22.0,643640
+REC-00235,2025-07-27,Communication,Attaché de Presse,Site web,36,10,Pourvu,2025-09-18,53.0,1061181
+REC-00236,2025-04-09,Service Client,Téléconseiller,Candidature spontanée,23,16,Pourvu,2025-05-11,32.0,878082
+REC-00237,2025-09-05,Ressources Humaines,Chargé RH,Cabinet de recrutement,25,14,En cours,2025-09-30,25.0,1321377
+REC-00238,2025-04-25,Ressources Humaines,Responsable Recrutement,Site web,130,16,Pourvu,2025-07-05,71.0,2721358
+REC-00239,2025-10-28,Informatique,Développeur,Recommandation,113,20,Annulé,2025-12-25,58.0,2323291
+REC-00240,2025-10-16,Marketing,Chargé d'Études,Job board,25,8,Pourvu,2025-12-20,65.0,1385092
+REC-00241,2025-03-08,Logistique,Magasinier,Candidature spontanée,134,11,En cours,2025-03-23,15.0,1200780
+REC-00242,2025-01-14,Informatique,Data Analyst,Candidature spontanée,83,5,Pourvu,2025-03-24,69.0,2995582
+REC-00243,2025-07-24,Informatique,Data Analyst,Job board,85,12,Pourvu,2025-08-14,21.0,524903
+REC-00244,2025-10-12,Achat,Acheteur,Cabinet de recrutement,33,11,Annulé,,,467893
+REC-00245,2025-01-22,Service Client,Téléconseiller,Cabinet de recrutement,34,18,Pourvu,2025-04-07,75.0,1740110
+REC-00246,2025-07-21,Achat,Assistant Achat,Université,15,8,Annulé,2025-10-16,87.0,673372
+REC-00247,2025-08-19,Communication,Attaché de Presse,Université,36,6,Pourvu,2025-10-08,50.0,844704
+REC-00248,2025-01-26,Communication,Attaché de Presse,LinkedIn,107,5,Pourvu,2025-02-24,29.0,2225430
+REC-00249,2025-10-11,Commercial,Vendeur,Recommandation,140,5,Annulé,2025-11-09,29.0,666419
+REC-00250,2025-07-09,Achat,Assistant Achat,Job board,36,4,Pourvu,2025-08-26,48.0,2701682
+REC-00251,2025-02-14,Commercial,Chef des Ventes,Recommandation,140,11,Pourvu,2025-04-20,65.0,2693047
+REC-00252,2025-09-14,Commercial,Chargé d'Affaires,Candidature spontanée,80,15,Pourvu,2025-10-29,45.0,1987290
+REC-00253,2025-09-22,Ressources Humaines,Gestionnaire Paie,LinkedIn,41,14,Pourvu,2025-12-20,89.0,2443164
+REC-00254,2025-09-02,Finance,Analyste Financier,Recommandation,13,13,Pourvu,2025-11-16,75.0,208250
+REC-00255,2025-02-03,Communication,Rédacteur,Cabinet de recrutement,11,9,Pourvu,,,2297898
+REC-00256,2025-01-27,Service Client,Téléconseiller,Job board,66,4,Pourvu,,,465236
+REC-00257,2025-07-03,Logistique,Préparateur de Commandes,LinkedIn,146,14,Pourvu,,,2581122
+REC-00258,2025-09-21,Informatique,Développeur,LinkedIn,129,8,Pourvu,2025-11-27,67.0,1026024
+REC-00259,2025-12-22,Informatique,Administrateur Réseau,Recommandation,15,9,Pourvu,,,372366
+REC-00260,2025-07-06,Commercial,Chef des Ventes,LinkedIn,150,20,Pourvu,2025-09-11,67.0,2560691
+REC-00261,2025-07-02,Finance,Analyste Financier,Cabinet de recrutement,92,4,Pourvu,2025-09-02,62.0,1298944
+REC-00262,2025-12-25,Qualité,Inspecteur Qualité,Site web,134,3,Pourvu,2026-03-11,76.0,2046416
+REC-00263,2025-08-22,Informatique,Développeur,Candidature spontanée,76,20,Pourvu,2025-09-20,29.0,2242846
+REC-00264,2025-06-23,Marketing,Chargé d'Études,Université,65,12,Pourvu,2025-07-19,26.0,1598731
+REC-00265,2025-02-15,Communication,Attaché de Presse,Job board,15,11,Pourvu,2025-04-19,63.0,1163355
+REC-00266,2025-10-13,Marketing,Chargé d'Études,Job board,88,6,En cours,2025-10-31,18.0,916867
+REC-00267,2025-05-17,Achat,Acheteur,Recommandation,38,14,Pourvu,2025-06-01,15.0,2061784
+REC-00268,2025-03-24,Informatique,Administrateur Réseau,Site web,137,8,Pourvu,,,828559
+REC-00269,2025-05-08,Logistique,Cariste,Site web,121,17,Pourvu,2025-05-26,18.0,1944023
+REC-00270,2025-05-19,Qualité,Inspecteur Qualité,Candidature spontanée,56,4,Pourvu,2025-08-09,82.0,2989525
+REC-00271,2025-09-23,Logistique,Chef d'Équipe,Recommandation,103,5,Pourvu,,,1201450
+REC-00272,2025-06-11,Marketing,Chargé d'Études,Site web,33,6,Pourvu,2025-08-11,61.0,2407218
+REC-00273,2025-04-22,Marketing,Community Manager,Site web,128,17,Pourvu,2025-07-01,70.0,1713123
+REC-00274,2025-04-09,Finance,Analyste Financier,Université,49,14,Pourvu,2025-04-25,16.0,2039398
+REC-00275,2025-12-28,Service Client,Chargé de Relation Client,Recommandation,80,7,Pourvu,2026-03-16,78.0,291520
+REC-00276,2025-12-12,Ressources Humaines,Chargé RH,Université,128,9,Pourvu,2026-01-31,50.0,1821444
+REC-00277,2025-10-03,Communication,Rédacteur,Recommandation,48,8,Annulé,2025-11-08,36.0,2059458
+REC-00278,2025-12-04,Achat,Approvisionneur,Candidature spontanée,14,3,Pourvu,2026-01-20,47.0,1427556
+REC-00279,2025-11-01,Commercial,Chargé d'Affaires,Job board,76,7,Pourvu,2025-12-25,54.0,231985
+REC-00280,2025-06-13,Service Client,Chargé de Relation Client,Site web,54,10,Pourvu,2025-08-25,73.0,2325936
+REC-00281,2025-10-05,Logistique,Préparateur de Commandes,Job board,75,7,Pourvu,2025-12-01,57.0,2505897
+REC-00282,2025-02-15,Logistique,Préparateur de Commandes,Job board,82,19,Pourvu,2025-05-04,78.0,2669027
+REC-00283,2025-01-27,Communication,Rédacteur,Recommandation,56,19,Pourvu,2025-04-12,75.0,1921753
+REC-00284,2025-03-15,Finance,Analyste Financier,Job board,76,13,Pourvu,2025-03-31,16.0,1839991
+REC-00285,2025-10-06,Marketing,Community Manager,Recommandation,125,11,Pourvu,2025-10-28,22.0,2781637
+REC-00286,2025-05-19,Logistique,Préparateur de Commandes,LinkedIn,52,10,En cours,2025-07-11,53.0,856104
+REC-00287,2025-11-11,Marketing,Chef de Produit,LinkedIn,42,11,Pourvu,,,2963922
+REC-00288,2025-04-20,Service Client,Téléconseiller,Job board,130,19,En cours,2025-05-21,31.0,384760
+REC-00289,2025-06-24,Qualité,Inspecteur Qualité,Site web,23,8,Annulé,2025-08-22,59.0,286703
+REC-00290,2025-08-11,Finance,Comptable,Université,121,6,Annulé,2025-10-18,68.0,1684902
+REC-00291,2025-08-14,Service Client,Téléconseiller,Cabinet de recrutement,36,19,Pourvu,,,300390

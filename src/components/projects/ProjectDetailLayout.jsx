@@ -1,4 +1,4 @@
-import { Download } from 'lucide-react';
+import { Download, Maximize2 } from 'lucide-react';
 import { Container } from '@/components/ui/Container';
 import { Badge } from '@/components/ui/Badge';
 import { Card } from '@/components/ui/Card';
@@ -79,15 +79,36 @@ export function ProjectDetailLayout({ project }) {
             <Block title="Nettoyage des données">{project.nettoyageDonnees}</Block>
             <Block title="Analyse">{project.analyse}</Block>
 
-            {project.dashboardImage && (
+            {(project.dashboardEmbedUrl || project.dashboardImage) && (
               <RevealOnScroll>
                 <Card>
-                  <h2 className="font-semibold text-ink dark:text-ink-dark">Dashboard</h2>
-                  <img
-                    src={project.dashboardImage}
-                    alt={project.dashboardImageAlt ?? ''}
-                    className="mt-3 w-full rounded-lg border border-border dark:border-border-dark"
-                  />
+                  <div className="flex items-center justify-between gap-3">
+                    <h2 className="font-semibold text-ink dark:text-ink-dark">Dashboard</h2>
+                    {project.dashboardEmbedUrl && (
+                      <a
+                        href={project.dashboardEmbedUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="focus-ring inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline dark:text-accent-dark"
+                      >
+                        <Maximize2 className="h-3.5 w-3.5" aria-hidden="true" /> Plein écran
+                      </a>
+                    )}
+                  </div>
+                  {project.dashboardEmbedUrl ? (
+                    <iframe
+                      src={project.dashboardEmbedUrl}
+                      title={`Dashboard interactif — ${project.title}`}
+                      loading="lazy"
+                      className="mt-3 h-[600px] w-full rounded-lg border border-border dark:border-border-dark"
+                    />
+                  ) : (
+                    <img
+                      src={project.dashboardImage}
+                      alt={project.dashboardImageAlt ?? ''}
+                      className="mt-3 w-full rounded-lg border border-border dark:border-border-dark"
+                    />
+                  )}
                 </Card>
               </RevealOnScroll>
             )}

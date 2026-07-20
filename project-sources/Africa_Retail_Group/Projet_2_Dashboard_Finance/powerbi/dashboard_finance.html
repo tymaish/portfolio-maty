@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFRICA RETAIL GROUP - Dashboard Finance</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0f1a14;
+            color: #e0e0e0;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            background: linear-gradient(135deg, #0a1f0d 0%, #143d1a 50%, #0a1f0d 100%);
+            padding: 14px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 3px solid #d4a843;
+            box-shadow: 0 4px 20px rgba(212, 168, 67, 0.1);
+        }
+        .header-left { display: flex; align-items: center; gap: 16px; }
+        .logo {
+            width: 44px; height: 44px;
+            background: linear-gradient(135deg, #d4a843, #f0d078);
+            border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 900; font-size: 18px; color: #0a1f0d;
+            box-shadow: 0 4px 12px rgba(212, 168, 67, 0.4);
+        }
+        .header-title { font-size: 20px; font-weight: 700; color: #fff; }
+        .header-subtitle { font-size: 12px; color: #d4a843; margin-top: 2px; }
+        .header-right { display: flex; align-items: center; gap: 20px; }
+        .header-date { font-size: 13px; color: #d4a843; }
+        .header-badge {
+            background: rgba(212, 168, 67, 0.15);
+            border: 1px solid rgba(212, 168, 67, 0.3);
+            padding: 4px 12px; border-radius: 20px;
+            font-size: 11px; color: #d4a843;
+        }
+        .refresh-btn {
+            background: rgba(212, 168, 67, 0.2);
+            border: 1px solid rgba(212, 168, 67, 0.4);
+            color: #d4a843; padding: 6px 14px; border-radius: 6px;
+            cursor: pointer; font-size: 12px; transition: all 0.3s;
+        }
+        .refresh-btn:hover { background: rgba(212, 168, 67, 0.4); }
+
+        /* ===== MAIN LAYOUT ===== */
+        .main-layout { display: flex; min-height: calc(100vh - 70px); }
+
+        /* ===== FILTERS ===== */
+        .filters-panel {
+            width: 240px; background: #0c160f;
+            border-right: 1px solid #1d3022; padding: 20px 16px; flex-shrink: 0;
+        }
+        .filter-title {
+            font-size: 13px; font-weight: 700; color: #d4a843;
+            text-transform: uppercase; letter-spacing: 1.5px;
+            margin-bottom: 20px; padding-bottom: 10px;
+            border-bottom: 1px solid #1d3022;
+        }
+        .filter-group { margin-bottom: 18px; }
+        .filter-label {
+            font-size: 11px; color: #7a8f7e; text-transform: uppercase;
+            letter-spacing: 1px; margin-bottom: 6px; display: block;
+        }
+        .filter-select {
+            width: 100%; background: #142018; border: 1px solid #1d3022;
+            color: #e0e0e0; padding: 8px 10px; border-radius: 6px;
+            font-size: 12px; cursor: pointer; transition: border-color 0.3s;
+        }
+        .filter-select:hover { border-color: #d4a843; }
+        .filter-select:focus { outline: none; border-color: #d4a843; box-shadow: 0 0 0 2px rgba(212, 168, 67, 0.2); }
+        .filter-divider { height: 1px; background: #1d3022; margin: 16px 0; }
+        .filter-reset {
+            width: 100%; background: transparent; border: 1px solid #d4a843;
+            color: #d4a843; padding: 8px; border-radius: 6px;
+            cursor: pointer; font-size: 12px; transition: all 0.3s;
+        }
+        .filter-reset:hover { background: rgba(212, 168, 67, 0.15); }
+        .filter-checkbox-group { display: flex; flex-direction: column; gap: 6px; }
+        .filter-checkbox {
+            display: flex; align-items: center; gap: 8px;
+            font-size: 12px; color: #b0c4b4; cursor: pointer;
+        }
+        .filter-checkbox input[type="checkbox"] { accent-color: #d4a843; width: 14px; height: 14px; }
+
+        /* ===== CONTENT ===== */
+        .content-area { flex: 1; padding: 20px; overflow-y: auto; }
+
+        /* ===== KPI CARDS ===== */
+        .kpi-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-bottom: 20px; }
+        .kpi-card {
+            background: linear-gradient(145deg, #142018, #18301e);
+            border: 1px solid #1d3022; border-radius: 12px;
+            padding: 16px 18px; position: relative; overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .kpi-card:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(0,0,0,0.3); }
+        .kpi-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; }
+        .kpi-card.gold::before { background: linear-gradient(90deg, #d4a843, #f0d078); }
+        .kpi-card.green::before { background: linear-gradient(90deg, #22c55e, #4ade80); }
+        .kpi-card.emerald::before { background: linear-gradient(90deg, #10b981, #34d399); }
+        .kpi-card.teal::before { background: linear-gradient(90deg, #14b8a6, #5eead4); }
+        .kpi-card.lime::before { background: linear-gradient(90deg, #84cc16, #a3e635); }
+        .kpi-icon {
+            width: 34px; height: 34px; border-radius: 8px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 15px; margin-bottom: 8px;
+        }
+        .kpi-card.gold .kpi-icon { background: rgba(212,168,67,0.15); color: #f0d078; }
+        .kpi-card.green .kpi-icon { background: rgba(34,197,94,0.15); color: #4ade80; }
+        .kpi-card.emerald .kpi-icon { background: rgba(16,185,129,0.15); color: #34d399; }
+        .kpi-card.teal .kpi-icon { background: rgba(20,184,166,0.15); color: #5eead4; }
+        .kpi-card.lime .kpi-icon { background: rgba(132,204,22,0.15); color: #a3e635; }
+        .kpi-label { font-size: 10px; color: #7a8f7e; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 3px; }
+        .kpi-value { font-size: 22px; font-weight: 800; color: #fff; }
+        .kpi-change { font-size: 11px; margin-top: 5px; display: flex; align-items: center; gap: 4px; }
+        .kpi-change.up { color: #4ade80; }
+        .kpi-change.down { color: #f87171; }
+
+        /* ===== CHART GRID ===== */
+        .charts-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+        .chart-card {
+            background: linear-gradient(145deg, #142018, #18301e);
+            border: 1px solid #1d3022; border-radius: 12px;
+            padding: 18px; transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .chart-card:hover { transform: translateY(-2px); box-shadow: 0 6px 24px rgba(0,0,0,0.25); }
+        .chart-card.wide { grid-column: span 2; }
+        .chart-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+        .chart-title { font-size: 14px; font-weight: 600; color: #e0e0e0; }
+        .chart-subtitle { font-size: 11px; color: #7a8f7e; margin-top: 2px; }
+        .chart-menu { width: 28px; height: 28px; border-radius: 6px; display: flex; align-items: center; justify-content: center; cursor: pointer; color: #7a8f7e; transition: all 0.3s; }
+        .chart-menu:hover { background: rgba(212,168,67,0.15); color: #d4a843; }
+
+        /* ===== BAR CHART ===== */
+        .bar-chart { display: flex; flex-direction: column; gap: 10px; }
+        .bar-row { display: flex; align-items: center; gap: 10px; }
+        .bar-label { width: 80px; font-size: 11px; color: #b0c4b4; text-align: right; flex-shrink: 0; }
+        .bar-track { flex: 1; height: 22px; background: rgba(212,168,67,0.08); border-radius: 4px; position: relative; overflow: hidden; }
+        .bar-fill { height: 100%; border-radius: 4px; transition: width 1.5s ease-out; }
+        .bar-value { font-size: 11px; color: #e0e0e0; font-weight: 600; margin-left: 8px; width: 55px; }
+
+        /* ===== WATERFALL ===== */
+        .waterfall { display: flex; align-items: flex-end; gap: 4px; height: 180px; padding-top: 20px; }
+        .waterfall-col { display: flex; flex-direction: column; align-items: center; flex: 1; height: 100%; justify-content: flex-end; }
+        .waterfall-bar { width: 100%; border-radius: 3px 3px 0 0; transition: height 1s ease-out; min-height: 4px; }
+        .waterfall-label { font-size: 9px; color: #7a8f7e; margin-top: 6px; text-align: center; }
+        .waterfall-value { font-size: 9px; color: #d4a843; margin-bottom: 4px; font-weight: 600; }
+
+        /* ===== RATIO CARDS ===== */
+        .ratio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+        .ratio-card {
+            background: rgba(212,168,67,0.05); border: 1px solid rgba(212,168,67,0.1);
+            border-radius: 8px; padding: 12px; text-align: center;
+            transition: all 0.3s;
+        }
+        .ratio-card:hover { background: rgba(212,168,67,0.1); border-color: rgba(212,168,67,0.2); }
+        .ratio-name { font-size: 10px; color: #7a8f7e; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+        .ratio-value { font-size: 18px; font-weight: 700; color: #d4a843; }
+        .ratio-change { font-size: 10px; margin-top: 3px; }
+        .ratio-change.up { color: #4ade80; }
+        .ratio-change.down { color: #f87171; }
+
+        /* ===== COMPARISON BARS ===== */
+        .comparison-chart { display: flex; flex-direction: column; gap: 12px; }
+        .comp-row { display: flex; align-items: center; gap: 8px; }
+        .comp-label { width: 70px; font-size: 11px; color: #b0c4b4; flex-shrink: 0; }
+        .comp-bars { flex: 1; display: flex; flex-direction: column; gap: 3px; }
+        .comp-bar-track { height: 14px; background: rgba(212,168,67,0.05); border-radius: 3px; position: relative; }
+        .comp-bar-fill { height: 100%; border-radius: 3px; transition: width 1.5s ease-out; }
+        .comp-legend { display: flex; gap: 16px; margin-top: 12px; justify-content: center; }
+        .comp-legend-item { display: flex; align-items: center; gap: 6px; font-size: 11px; color: #b0c4b4; }
+        .comp-legend-dot { width: 8px; height: 8px; border-radius: 2px; }
+
+        /* ===== CASH FLOW CHART ===== */
+        .cf-chart { display: flex; flex-direction: column; gap: 8px; }
+        .cf-row { display: flex; align-items: center; gap: 10px; }
+        .cf-label { width: 90px; font-size: 11px; color: #b0c4b4; flex-shrink: 0; }
+        .cf-track { flex: 1; height: 26px; background: rgba(212,168,67,0.05); border-radius: 4px; position: relative; display: flex; overflow: hidden; }
+        .cf-positive { height: 100%; background: linear-gradient(90deg, #22c55e, #4ade80); border-radius: 4px 0 0 4px; transition: width 1.5s ease-out; display: flex; align-items: center; justify-content: center; font-size: 9px; font-weight: 600; color: #0a1f0d; }
+        .cf-negative { height: 100%; background: linear-gradient(90deg, #ef4444, #f87171); border-radius: 0 4px 4px 0; transition: width 1.5s ease-out; display: flex; align-items: center; justify-content: center; font-size: 9px; font-weight: 600; color: #fff; }
+        .cf-net { font-size: 11px; font-weight: 700; width: 60px; text-align: right; }
+
+        /* ===== COST PIE (SIMULATED) ===== */
+        .cost-donut-container { display: flex; align-items: center; gap: 20px; }
+        .cost-donut-svg { width: 150px; height: 150px; flex-shrink: 0; }
+        .cost-legend { display: flex; flex-direction: column; gap: 6px; }
+        .cost-legend-item { display: flex; align-items: center; gap: 8px; font-size: 11px; color: #b0c4b4; }
+        .cost-legend-dot { width: 10px; height: 10px; border-radius: 3px; flex-shrink: 0; }
+        .cost-legend-value { font-weight: 600; color: #e0e0e0; margin-left: auto; padding-left: 10px; }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .kpi-card { animation: fadeInUp 0.6s ease-out forwards; opacity: 0; }
+        .kpi-card:nth-child(1) { animation-delay: 0.1s; }
+        .kpi-card:nth-child(2) { animation-delay: 0.15s; }
+        .kpi-card:nth-child(3) { animation-delay: 0.2s; }
+        .kpi-card:nth-child(4) { animation-delay: 0.25s; }
+        .kpi-card:nth-child(5) { animation-delay: 0.3s; }
+        .chart-card { animation: fadeInUp 0.6s ease-out forwards; opacity: 0; }
+        .chart-card:nth-child(1) { animation-delay: 0.4s; }
+        .chart-card:nth-child(2) { animation-delay: 0.5s; }
+        .chart-card:nth-child(3) { animation-delay: 0.6s; }
+        .chart-card:nth-child(4) { animation-delay: 0.7s; }
+        .chart-card:nth-child(5) { animation-delay: 0.8s; }
+        .chart-card:nth-child(6) { animation-delay: 0.9s; }
+
+        @keyframes barGrow { from { width: 0; } }
+        .bar-fill, .comp-bar-fill, .cf-positive, .cf-negative { animation: barGrow 1.5s ease-out; }
+
+        /* ===== SCROLLBAR ===== */
+        .content-area::-webkit-scrollbar { width: 6px; }
+        .content-area::-webkit-scrollbar-track { background: #0f1a14; }
+        .content-area::-webkit-scrollbar-thumb { background: #1d3022; border-radius: 3px; }
+        .content-area::-webkit-scrollbar-thumb:hover { background: #d4a843; }
+    </style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<div class="header">
+    <div class="header-left">
+        <div class="logo">AR</div>
+        <div>
+            <div class="header-title">AFRICA RETAIL GROUP - Dashboard Finance</div>
+            <div class="header-subtitle">Pilotage Financier | Consolidation Groupe</div>
+        </div>
+    </div>
+    <div class="header-right">
+        <div class="header-badge">Cl&ocirc;tur&eacute; T3 2025</div>
+        <div class="header-date">&#128197; Mars 2025</div>
+        <button class="refresh-btn">&#8635; Actualiser</button>
+    </div>
+</div>
+
+<!-- ===== MAIN ===== -->
+<div class="main-layout">
+
+    <!-- FILTERS -->
+    <div class="filters-panel">
+        <div class="filter-title">&#9881; Filtres</div>
+        <div class="filter-group">
+            <label class="filter-label">Entit&eacute;</label>
+            <select class="filter-select">
+                <option>Groupe Consolid&eacute;</option>
+                <option>C&ocirc;te d'Ivoire</option>
+                <option>S&eacute;n&eacute;gal</option>
+                <option>Cameroun</option>
+                <option>Mali</option>
+            </select>
+        </div>
+        <div class="filter-group">
+            <label class="filter-label">Exercice</label>
+            <select class="filter-select">
+                <option>2025</option>
+                <option>2024</option>
+                <option>2023</option>
+            </select>
+        </div>
+        <div class="filter-group">
+            <label class="filter-label">P&eacute;riode</label>
+            <select class="filter-select">
+                <option>Annuel</option>
+                <option>T1</option>
+                <option>T2</option>
+                <option>T3</option>
+                <option>T4</option>
+            </select>
+        </div>
+        <div class="filter-divider"></div>
+        <div class="filter-group">
+            <label class="filter-label">Type Budget</label>
+            <div class="filter-checkbox-group">
+                <label class="filter-checkbox"><input type="checkbox" checked> Budget Initial</label>
+                <label class="filter-checkbox"><input type="checkbox" checked> Budget R&eacute;vis&eacute;</label>
+                <label class="filter-checkbox"><input type="checkbox" checked> R&eacute;alis&eacute;</label>
+            </div>
+        </div>
+        <div class="filter-divider"></div>
+        <div class="filter-group">
+            <label class="filter-label">Devise</label>
+            <select class="filter-select">
+                <option>FCFA</option>
+                <option>EUR</option>
+                <option>USD</option>
+            </select>
+        </div>
+        <div class="filter-divider"></div>
+        <button class="filter-reset">&#10005; R&eacute;initialiser</button>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content-area">
+
+        <!-- KPI ROW -->
+        <div class="kpi-row">
+            <div class="kpi-card gold">
+                <div class="kpi-icon">&#128176;</div>
+                <div class="kpi-label">Chiffre d'Affaires</div>
+                <div class="kpi-value">6,78 Mrd</div>
+                <div class="kpi-change up">&#9650; +12,4%</div>
+            </div>
+            <div class="kpi-card green">
+                <div class="kpi-icon">&#128200;</div>
+                <div class="kpi-label">Marge Brute</div>
+                <div class="kpi-value">2,37 Mrd</div>
+                <div class="kpi-change up">&#9650; +14,2%</div>
+            </div>
+            <div class="kpi-card emerald">
+                <div class="kpi-icon">&#128178;</div>
+                <div class="kpi-label">EBITDA</div>
+                <div class="kpi-value">950 M</div>
+                <div class="kpi-change up">&#9650; +18,5%</div>
+            </div>
+            <div class="kpi-card teal">
+                <div class="kpi-icon">&#127974;</div>
+                <div class="kpi-label">R&eacute;sultat Net</div>
+                <div class="kpi-value">420 M</div>
+                <div class="kpi-change up">&#9650; +22,1%</div>
+            </div>
+            <div class="kpi-card lime">
+                <div class="kpi-icon">&#127974;</div>
+                <div class="kpi-label">Tr&eacute;sorerie</div>
+                <div class="kpi-value">1,2 Mrd</div>
+                <div class="kpi-change up">&#9650; +8,7%</div>
+            </div>
+        </div>
+
+        <!-- CHARTS -->
+        <div class="charts-grid">
+
+            <!-- P&L Trend -->
+            <div class="chart-card wide">
+                <div class="chart-header">
+                    <div>
+                        <div class="chart-title">&Eacute;volution P&L (Mrd FCFA)</div>
+                        <div class="chart-subtitle">Tendance trimestrielle CA, Marge et EBITDA</div>
+                    </div>
+                    <div class="chart-menu">&#8942;</div>
+                </div>
+                <svg viewBox="0 0 600 180" style="width:100%;height:180px;">
+                    <defs>
+                        <linearGradient id="plGrad1" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#d4a843" stop-opacity="0.25"/>
+                            <stop offset="100%" stop-color="#d4a843" stop-opacity="0.02"/>
+                        </linearGradient>
+                    </defs>
+                    <!-- Grid -->
+                    <line x1="40" y1="10" x2="600" y2="10" stroke="rgba(212,168,67,0.08)" stroke-width="1"/>
+                    <line x1="40" y1="50" x2="600" y2="50" stroke="rgba(212,168,67,0.08)" stroke-width="1"/>
+                    <line x1="40" y1="90" x2="600" y2="90" stroke="rgba(212,168,67,0.08)" stroke-width="1"/>
+                    <line x1="40" y1="130" x2="600" y2="130" stroke="rgba(212,168,67,0.08)" stroke-width="1"/>
+                    <!-- Y labels -->
+                    <text x="2" y="14" fill="#7a8f7e" font-size="9">8 Mrd</text>
+                    <text x="2" y="54" fill="#7a8f7e" font-size="9">6 Mrd</text>
+                    <text x="2" y="94" fill="#7a8f7e" font-size="9">4 Mrd</text>
+                    <text x="2" y="134" fill="#7a8f7e" font-size="9">2 Mrd</text>
+                    <!-- CA Area -->
+                    <polygon points="80,78 180,70 280,58 380,46 480,38 560,26 560,150 80,150" fill="url(#plGrad1)"/>
+                    <!-- CA Line -->
+                    <polyline points="80,78 180,70 280,58 380,46 480,38 560,26" fill="none" stroke="#d4a843" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- Marge Line -->
+                    <polyline points="80,120 180,114 280,106 380,98 480,90 560,84" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- EBITDA Line -->
+                    <polyline points="80,140 180,136 280,130 380,124 480,118 560,112" fill="none" stroke="#14b8a6" stroke-width="2" stroke-dasharray="6,4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- Dots CA -->
+                    <circle cx="80" cy="78" r="4" fill="#d4a843" stroke="#142018" stroke-width="2"/>
+                    <circle cx="180" cy="70" r="4" fill="#d4a843" stroke="#142018" stroke-width="2"/>
+                    <circle cx="280" cy="58" r="4" fill="#d4a843" stroke="#142018" stroke-width="2"/>
+                    <circle cx="380" cy="46" r="4" fill="#d4a843" stroke="#142018" stroke-width="2"/>
+                    <circle cx="480" cy="38" r="4" fill="#d4a843" stroke="#142018" stroke-width="2"/>
+                    <circle cx="560" cy="26" r="4" fill="#d4a843" stroke="#142018" stroke-width="2"/>
+                    <!-- Dots Marge -->
+                    <circle cx="80" cy="120" r="3" fill="#22c55e" stroke="#142018" stroke-width="2"/>
+                    <circle cx="180" cy="114" r="3" fill="#22c55e" stroke="#142018" stroke-width="2"/>
+                    <circle cx="280" cy="106" r="3" fill="#22c55e" stroke="#142018" stroke-width="2"/>
+                    <circle cx="380" cy="98" r="3" fill="#22c55e" stroke="#142018" stroke-width="2"/>
+                    <circle cx="480" cy="90" r="3" fill="#22c55e" stroke="#142018" stroke-width="2"/>
+                    <circle cx="560" cy="84" r="3" fill="#22c55e" stroke="#142018" stroke-width="2"/>
+                    <!-- X labels -->
+                    <text x="80" y="168" fill="#7a8f7e" font-size="9" text-anchor="middle">T1 24</text>
+                    <text x="180" y="168" fill="#7a8f7e" font-size="9" text-anchor="middle">T2 24</text>
+                    <text x="280" y="168" fill="#7a8f7e" font-size="9" text-anchor="middle">T3 24</text>
+                    <text x="380" y="168" fill="#7a8f7e" font-size="9" text-anchor="middle">T4 24</text>
+                    <text x="480" y="168" fill="#7a8f7e" font-size="9" text-anchor="middle">T1 25</text>
+                    <text x="560" y="168" fill="#7a8f7e" font-size="9" text-anchor="middle">T2 25</text>
+                </svg>
+                <div style="display:flex;gap:16px;justify-content:center;margin-top:8px;">
+                    <div style="display:flex;align-items:center;gap:6px;font-size:11px;color:#b0c4b4;">
+                        <div style="width:8px;height:8px;border-radius:50%;background:#d4a843;"></div> CA
+                    </div>
+                    <div style="display:flex;align-items:center;gap:6px;font-size:11px;color:#b0c4b4;">
+                        <div style="width:8px;height:8px;border-radius:50%;background:#22c55e;"></div> Marge Brute
+                    </div>
+                    <div style="display:flex;align-items:center;gap:6px;font-size:11px;color:#b0c4b4;">
+                        <div style="width:8px;height:8px;border-radius:50%;background:#14b8a6;"></div> EBITDA
+                    </div>
+                </div>
+            </div>
+
+            <!-- Budget vs Réalisé -->
+            <div class="chart-card">
+                <div class="chart-header">
+                    <div>
+                        <div class="chart-title">Budget vs R&eacute;alis&eacute;</div>
+                        <div class="chart-subtitle">&Eacute;cart en M FCFA</div>
+                    </div>
+                    <div class="chart-menu">&#8942;</div>
+                </div>
+                <div class="comparison-chart">
+                    <div class="comp-row">
+                        <div class="comp-label">CA</div>
+                        <div class="comp-bars">
+                            <div class="comp-bar-track"><div class="comp-bar-fill" style="width:82%;background:linear-gradient(90deg,#d4a843,#f0d078);"></div></div>
+                            <div class="comp-bar-track"><div class="comp-bar-fill" style="width:90%;background:linear-gradient(90deg,#22c55e,#4ade80);"></div></div>
+                        </div>
+                    </div>
+                    <div class="comp-row">
+                        <div class="comp-label">Marge</div>
+                        <div class="comp-bars">
+                            <div class="comp-bar-track"><div class="comp-bar-fill" style="width:60%;background:linear-gradient(90deg,#d4a843,#f0d078);"></div></div>
+                            <div class="comp-bar-track"><div class="comp-bar-fill" style="width:68%;background:linear-gradient(90deg,#22c55e,#4ade80);"></div></div>
+                        </div>
+                    </div>
+                    <div class="comp-row">
+                        <div class="comp-label">EBITDA</div>
+                        <div class="comp-bars">
+                            <div class="comp-bar-track"><div class="comp-bar-fill" style="width:45%;background:linear-gradient(90deg,#d4a843,#f0d078);"></div></div>
+                            <div class="comp-bar-track"><div class="comp-bar-fill" style="width:52%;background:linear-gradient(90deg,#22c55e,#4ade80);"></div></div>
+                        </div>
+                    </div>
+                    <div class="comp-row">
+                        <div class="comp-label">R&eacute;sultat</div>
+                        <div class="comp-bars">
+                            <div class="comp-bar-track"><div class="comp-bar-fill" style="width:30%;background:linear-gradient(90deg,#d4a843,#f0d078);"></div></div>
+                            <div class="comp-bar-track"><div class="comp-bar-fill" style="width:35%;background:linear-gradient(90deg,#22c55e,#4ade80);"></div></div>
+                        </div>
+                    </div>
+                    <div class="comp-row">
+                        <div class="comp-label">Tr&eacute;so</div>
+                        <div class="comp-bars">
+                            <div class="comp-bar-track"><div class="comp-bar-fill" style="width:55%;background:linear-gradient(90deg,#d4a843,#f0d078);"></div></div>
+                            <div class="comp-bar-track"><div class="comp-bar-fill" style="width:50%;background:linear-gradient(90deg,#22c55e,#4ade80);"></div></div>
+                        </div>
+                    </div>
+                    <div class="comp-legend">
+                        <div class="comp-legend-item"><div class="comp-legend-dot" style="background:#d4a843;"></div> Budget</div>
+                        <div class="comp-legend-item"><div class="comp-legend-dot" style="background:#22c55e;"></div> R&eacute;alis&eacute;</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cash Flow -->
+            <div class="chart-card">
+                <div class="chart-header">
+                    <div>
+                        <div class="chart-title">Cash-Flow (M FCFA)</div>
+                        <div class="chart-subtitle">Flux de tr&eacute;sorerie par trimestre</div>
+                    </div>
+                    <div class="chart-menu">&#8942;</div>
+                </div>
+                <div class="cf-chart">
+                    <div class="cf-row">
+                        <div class="cf-label">T1 2024</div>
+                        <div class="cf-track">
+                            <div class="cf-positive" style="width:45%;">+320</div>
+                            <div class="cf-negative" style="width:25%;">-180</div>
+                        </div>
+                        <div class="cf-net" style="color:#4ade80;">+140</div>
+                    </div>
+                    <div class="cf-row">
+                        <div class="cf-label">T2 2024</div>
+                        <div class="cf-track">
+                            <div class="cf-positive" style="width:50%;">+380</div>
+                            <div class="cf-negative" style="width:22%;">-170</div>
+                        </div>
+                        <div class="cf-net" style="color:#4ade80;">+210</div>
+                    </div>
+                    <div class="cf-row">
+                        <div class="cf-label">T3 2024</div>
+                        <div class="cf-track">
+                            <div class="cf-positive" style="width:42%;">+340</div>
+                            <div class="cf-negative" style="width:30%;">-240</div>
+                        </div>
+                        <div class="cf-net" style="color:#4ade80;">+100</div>
+                    </div>
+                    <div class="cf-row">
+                        <div class="cf-label">T4 2024</div>
+                        <div class="cf-track">
+                            <div class="cf-positive" style="width:55%;">+420</div>
+                            <div class="cf-negative" style="width:20%;">-150</div>
+                        </div>
+                        <div class="cf-net" style="color:#4ade80;">+270</div>
+                    </div>
+                    <div class="cf-row">
+                        <div class="cf-label">T1 2025</div>
+                        <div class="cf-track">
+                            <div class="cf-positive" style="width:48%;">+390</div>
+                            <div class="cf-negative" style="width:18%;">-140</div>
+                        </div>
+                        <div class="cf-net" style="color:#4ade80;">+250</div>
+                    </div>
+                </div>
+                <div style="display:flex;gap:16px;justify-content:center;margin-top:12px;">
+                    <div style="display:flex;align-items:center;gap:6px;font-size:11px;color:#b0c4b4;">
+                        <div style="width:8px;height:8px;border-radius:2px;background:#4ade80;"></div> Encaissements
+                    </div>
+                    <div style="display:flex;align-items:center;gap:6px;font-size:11px;color:#b0c4b4;">
+                        <div style="width:8px;height:8px;border-radius:2px;background:#f87171;"></div> D&eacute;caissements
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cost Structure -->
+            <div class="chart-card">
+                <div class="chart-header">
+                    <div>
+                        <div class="chart-title">Structure des Co&ucirc;ts</div>
+                        <div class="chart-subtitle">R&eacute;partition des charges op&eacute;rationnelles</div>
+                    </div>
+                    <div class="chart-menu">&#8942;</div>
+                </div>
+                <div class="cost-donut-container">
+                    <svg class="cost-donut-svg" viewBox="0 0 150 150">
+                        <circle cx="75" cy="75" r="55" fill="none" stroke="rgba(212,168,67,0.08)" stroke-width="20"/>
+                        <!-- Achats marchandises: 40% -->
+                        <circle cx="75" cy="75" r="55" fill="none" stroke="#d4a843" stroke-width="20"
+                            stroke-dasharray="138.2 207.3" stroke-dashoffset="0" transform="rotate(-90 75 75)"/>
+                        <!-- Personnel: 25% -->
+                        <circle cx="75" cy="75" r="55" fill="none" stroke="#22c55e" stroke-width="20"
+                            stroke-dasharray="86.4 259.1" stroke-dashoffset="-138.2" transform="rotate(-90 75 75)"/>
+                        <!-- Logistique: 15% -->
+                        <circle cx="75" cy="75" r="55" fill="none" stroke="#14b8a6" stroke-width="20"
+                            stroke-dasharray="51.8 293.7" stroke-dashoffset="-224.6" transform="rotate(-90 75 75)"/>
+                        <!-- Marketing: 10% -->
+                        <circle cx="75" cy="75" r="55" fill="none" stroke="#8b5cf6" stroke-width="20"
+                            stroke-dasharray="34.6 311.0" stroke-dashoffset="-276.4" transform="rotate(-90 75 75)"/>
+                        <!-- Autres: 10% -->
+                        <circle cx="75" cy="75" r="55" fill="none" stroke="#ef4444" stroke-width="20"
+                            stroke-dasharray="34.6 311.0" stroke-dashoffset="-311.0" transform="rotate(-90 75 75)"/>
+                        <text x="75" y="71" text-anchor="middle" fill="#e0e0e0" font-size="14" font-weight="700">4,41 Mrd</text>
+                        <text x="75" y="87" text-anchor="middle" fill="#7a8f7e" font-size="9">Co&ucirc;ts</text>
+                    </svg>
+                    <div class="cost-legend">
+                        <div class="cost-legend-item"><div class="cost-legend-dot" style="background:#d4a843;"></div> Achats<div class="cost-legend-value">40%</div></div>
+                        <div class="cost-legend-item"><div class="cost-legend-dot" style="background:#22c55e;"></div> Personnel<div class="cost-legend-value">25%</div></div>
+                        <div class="cost-legend-item"><div class="cost-legend-dot" style="background:#14b8a6;"></div> Logistique<div class="cost-legend-value">15%</div></div>
+                        <div class="cost-legend-item"><div class="cost-legend-dot" style="background:#8b5cf6;"></div> Marketing<div class="cost-legend-value">10%</div></div>
+                        <div class="cost-legend-item"><div class="cost-legend-dot" style="background:#ef4444;"></div> Autres<div class="cost-legend-value">10%</div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EBITDA Margin Trend -->
+            <div class="chart-card">
+                <div class="chart-header">
+                    <div>
+                        <div class="chart-title">Marge EBITDA</div>
+                        <div class="chart-subtitle">&Eacute;volution de la marge en %</div>
+                    </div>
+                    <div class="chart-menu">&#8942;</div>
+                </div>
+                <svg viewBox="0 0 280 150" style="width:100%;height:150px;">
+                    <defs>
+                        <linearGradient id="ebitdaGrad" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.2"/>
+                            <stop offset="100%" stop-color="#14b8a6" stop-opacity="0.02"/>
+                        </linearGradient>
+                    </defs>
+                    <line x1="30" y1="10" x2="280" y2="10" stroke="rgba(212,168,67,0.06)" stroke-width="1"/>
+                    <line x1="30" y1="45" x2="280" y2="45" stroke="rgba(212,168,67,0.06)" stroke-width="1"/>
+                    <line x1="30" y1="80" x2="280" y2="80" stroke="rgba(212,168,67,0.06)" stroke-width="1"/>
+                    <line x1="30" y1="115" x2="280" y2="115" stroke="rgba(212,168,67,0.06)" stroke-width="1"/>
+                    <text x="2" y="14" fill="#7a8f7e" font-size="8">20%</text>
+                    <text x="2" y="49" fill="#7a8f7e" font-size="8">15%</text>
+                    <text x="2" y="84" fill="#7a8f7e" font-size="8">10%</text>
+                    <text x="2" y="119" fill="#7a8f7e" font-size="8">5%</text>
+                    <polygon points="50,95 100,88 150,78 200,68 250,58 280,50 280,135 50,135" fill="url(#ebitdaGrad)"/>
+                    <polyline points="50,95 100,88 150,78 200,68 250,58 280,50" fill="none" stroke="#14b8a6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="50" cy="95" r="3" fill="#14b8a6" stroke="#142018" stroke-width="2"/>
+                    <circle cx="100" cy="88" r="3" fill="#14b8a6" stroke="#142018" stroke-width="2"/>
+                    <circle cx="150" cy="78" r="3" fill="#14b8a6" stroke="#142018" stroke-width="2"/>
+                    <circle cx="200" cy="68" r="3" fill="#14b8a6" stroke="#142018" stroke-width="2"/>
+                    <circle cx="250" cy="58" r="3" fill="#14b8a6" stroke="#142018" stroke-width="2"/>
+                    <circle cx="280" cy="50" r="3" fill="#14b8a6" stroke="#142018" stroke-width="2"/>
+                    <text x="50" y="148" fill="#7a8f7e" font-size="8" text-anchor="middle">2020</text>
+                    <text x="100" y="148" fill="#7a8f7e" font-size="8" text-anchor="middle">2021</text>
+                    <text x="150" y="148" fill="#7a8f7e" font-size="8" text-anchor="middle">2022</text>
+                    <text x="200" y="148" fill="#7a8f7e" font-size="8" text-anchor="middle">2023</text>
+                    <text x="250" y="148" fill="#7a8f7e" font-size="8" text-anchor="middle">2024</text>
+                    <text x="280" y="148" fill="#7a8f7e" font-size="8" text-anchor="middle">25</text>
+                </svg>
+            </div>
+
+            <!-- Financial Ratios -->
+            <div class="chart-card">
+                <div class="chart-header">
+                    <div>
+                        <div class="chart-title">Ratios Financiers</div>
+                        <div class="chart-subtitle">Indicateurs cl&eacute;s de performance</div>
+                    </div>
+                    <div class="chart-menu">&#8942;</div>
+                </div>
+                <div class="ratio-grid">
+                    <div class="ratio-card">
+                        <div class="ratio-name">Marge Brute</div>
+                        <div class="ratio-value">35%</div>
+                        <div class="ratio-change up">&#9650; +2 pts</div>
+                    </div>
+                    <div class="ratio-card">
+                        <div class="ratio-name">Marge EBITDA</div>
+                        <div class="ratio-value">14%</div>
+                        <div class="ratio-change up">&#9650; +1,5 pts</div>
+                    </div>
+                    <div class="ratio-card">
+                        <div class="ratio-name">Marge Nette</div>
+                        <div class="ratio-value">6,2%</div>
+                        <div class="ratio-change up">&#9650; +0,8 pts</div>
+                    </div>
+                    <div class="ratio-card">
+                        <div class="ratio-name">ROE</div>
+                        <div class="ratio-value">18,5%</div>
+                        <div class="ratio-change up">&#9650; +3,2 pts</div>
+                    </div>
+                    <div class="ratio-card">
+                        <div class="ratio-name">Endettement</div>
+                        <div class="ratio-value">42%</div>
+                        <div class="ratio-change down">&#9660; -4 pts</div>
+                    </div>
+                    <div class="ratio-card">
+                        <div class="ratio-name">Liquidit&eacute;</div>
+                        <div class="ratio-value">1,8x</div>
+                        <div class="ratio-change up">&#9650; +0,2x</div>
+                    </div>
+                    <div class="ratio-card">
+                        <div class="ratio-name">DSR</div>
+                        <div class="ratio-value">2,4 ans</div>
+                        <div class="ratio-change up">&#9650; -0,3 ans</div>
+                    </div>
+                    <div class="ratio-card">
+                        <div class="ratio-name">BFR/J CA</div>
+                        <div class="ratio-value">32 j</div>
+                        <div class="ratio-change down">&#9660; +2 j</div>
+                    </div>
+                    <div class="ratio-card">
+                        <div class="ratio-name">CIR</div>
+                        <div class="ratio-value">65%</div>
+                        <div class="ratio-change up">&#9650; -2 pts</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

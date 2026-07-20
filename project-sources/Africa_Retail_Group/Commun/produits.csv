@@ -1,0 +1,304 @@
+﻿ID_Produit,Nom_Produit,Categorie,Sous_Categorie,Prix_Unitaire,Cout_Unitaire,Marque
+PRD-01000,Nestlé Boissons 1,Alimentaire,Boissons,11252,8875,Nestlé
+PRD-01001,Coca-Cola Boissons 2,Alimentaire,Boissons,11179,7611,Coca-Cola
+PRD-01002,Unilever Boissons 3,Alimentaire,Boissons,9062,7631,Unilever
+PRD-01003,Unilever Boissons 4,Alimentaire,Boissons,3670,2656,Unilever
+PRD-01004,Nestlé Boissons 5,Alimentaire,Boissons,8638,5796,Nestlé
+PRD-01005,Bio Africa Boissons 6,Alimentaire,Boissons,3696,2597,Bio Africa
+PRD-01006,Nestlé Boissons 7,Alimentaire,Boissons,11503,9318,Nestlé
+PRD-01007,Bio Africa Boissons 8,Alimentaire,Boissons,5434,4408,Bio Africa
+PRD-01008,Tropical Boissons 9,Alimentaire,Boissons,1982,1496,Tropical
+PRD-01009,Tropical Produits laitiers 1,Alimentaire,Produits laitiers,9254,5999,Tropical
+PRD-01010,FreshCo Produits laitiers 2,Alimentaire,Produits laitiers,8275,5021,FreshCo
+PRD-01011,Bio Africa Produits laitiers 3,Alimentaire,Produits laitiers,1643,1276,Bio Africa
+PRD-01012,Tropical Produits laitiers 4,Alimentaire,Produits laitiers,8872,5978,Tropical
+PRD-01013,Nestlé Produits laitiers 5,Alimentaire,Produits laitiers,10088,6625,Nestlé
+PRD-01014,Unilever Produits laitiers 6,Alimentaire,Produits laitiers,12902,8172,Unilever
+PRD-01015,Bio Africa Produits laitiers 7,Alimentaire,Produits laitiers,4531,3131,Bio Africa
+PRD-01016,Tropical Produits laitiers 8,Alimentaire,Produits laitiers,2858,2175,Tropical
+PRD-01017,Savanna Produits laitiers 9,Alimentaire,Produits laitiers,10676,7250,Savanna
+PRD-01018,Unilever Produits laitiers 10,Alimentaire,Produits laitiers,9332,7533,Unilever
+PRD-01019,SABMiller Produits laitiers 11,Alimentaire,Produits laitiers,2869,2166,SABMiller
+PRD-01020,SABMiller Produits laitiers 12,Alimentaire,Produits laitiers,10427,6666,SABMiller
+PRD-01021,Nestlé Produits laitiers 13,Alimentaire,Produits laitiers,3821,3217,Nestlé
+PRD-01022,Bio Africa Épicerie 1,Alimentaire,Épicerie,4382,3494,Bio Africa
+PRD-01023,Tropical Épicerie 2,Alimentaire,Épicerie,3583,2598,Tropical
+PRD-01024,FreshCo Épicerie 3,Alimentaire,Épicerie,2572,2096,FreshCo
+PRD-01025,Savanna Épicerie 4,Alimentaire,Épicerie,11332,8418,Savanna
+PRD-01026,Bio Africa Épicerie 5,Alimentaire,Épicerie,5749,3453,Bio Africa
+PRD-01027,Coca-Cola Épicerie 6,Alimentaire,Épicerie,7888,6526,Coca-Cola
+PRD-01028,Nestlé Épicerie 7,Alimentaire,Épicerie,12986,10542,Nestlé
+PRD-01029,Coca-Cola Épicerie 8,Alimentaire,Épicerie,11985,8922,Coca-Cola
+PRD-01030,Unilever Épicerie 9,Alimentaire,Épicerie,6079,4262,Unilever
+PRD-01031,FreshCo Épicerie 10,Alimentaire,Épicerie,8172,4962,FreshCo
+PRD-01032,Nestlé Épicerie 11,Alimentaire,Épicerie,10364,8513,Nestlé
+PRD-01033,Savanna Épicerie 12,Alimentaire,Épicerie,11645,8908,Savanna
+PRD-01034,Savanna Épicerie 13,Alimentaire,Épicerie,6804,5012,Savanna
+PRD-01035,Coca-Cola Fruits & Légumes 1,Alimentaire,Fruits & Légumes,7861,6473,Coca-Cola
+PRD-01036,Savanna Fruits & Légumes 2,Alimentaire,Fruits & Légumes,12704,9186,Savanna
+PRD-01037,SABMiller Fruits & Légumes 3,Alimentaire,Fruits & Légumes,2716,1791,SABMiller
+PRD-01038,Nestlé Fruits & Légumes 4,Alimentaire,Fruits & Légumes,9185,6685,Nestlé
+PRD-01039,Unilever Fruits & Légumes 5,Alimentaire,Fruits & Légumes,13972,8807,Unilever
+PRD-01040,Savanna Fruits & Légumes 6,Alimentaire,Fruits & Légumes,3972,3137,Savanna
+PRD-01041,Unilever Fruits & Légumes 7,Alimentaire,Fruits & Légumes,1742,1269,Unilever
+PRD-01042,Unilever Fruits & Légumes 8,Alimentaire,Fruits & Légumes,14681,10524,Unilever
+PRD-01043,Coca-Cola Fruits & Légumes 9,Alimentaire,Fruits & Légumes,2362,1727,Coca-Cola
+PRD-01044,Coca-Cola Fruits & Légumes 10,Alimentaire,Fruits & Légumes,4343,2744,Coca-Cola
+PRD-01045,Bio Africa Fruits & Légumes 11,Alimentaire,Fruits & Légumes,14483,8947,Bio Africa
+PRD-01046,SABMiller Fruits & Légumes 12,Alimentaire,Fruits & Légumes,10838,8131,SABMiller
+PRD-01047,FreshCo Viandes & Poissons 1,Alimentaire,Viandes & Poissons,13544,9984,FreshCo
+PRD-01048,SABMiller Viandes & Poissons 2,Alimentaire,Viandes & Poissons,3758,2877,SABMiller
+PRD-01049,SABMiller Viandes & Poissons 3,Alimentaire,Viandes & Poissons,9032,7661,SABMiller
+PRD-01050,Nestlé Viandes & Poissons 4,Alimentaire,Viandes & Poissons,3820,2382,Nestlé
+PRD-01051,Tropical Viandes & Poissons 5,Alimentaire,Viandes & Poissons,1527,1207,Tropical
+PRD-01052,FreshCo Viandes & Poissons 6,Alimentaire,Viandes & Poissons,3606,2946,FreshCo
+PRD-01053,FreshCo Viandes & Poissons 7,Alimentaire,Viandes & Poissons,4023,2944,FreshCo
+PRD-01054,Bio Africa Viandes & Poissons 8,Alimentaire,Viandes & Poissons,3261,2693,Bio Africa
+PRD-01055,Bio Africa Viandes & Poissons 9,Alimentaire,Viandes & Poissons,5637,4212,Bio Africa
+PRD-01056,Nestlé Viandes & Poissons 10,Alimentaire,Viandes & Poissons,10264,6199,Nestlé
+PRD-01057,Unilever Viandes & Poissons 11,Alimentaire,Viandes & Poissons,1379,921,Unilever
+PRD-01058,Unilever Viandes & Poissons 12,Alimentaire,Viandes & Poissons,4106,3295,Unilever
+PRD-01059,FreshCo Viandes & Poissons 13,Alimentaire,Viandes & Poissons,2533,2037,FreshCo
+PRD-01060,SABMiller Surgelés 1,Alimentaire,Surgelés,13180,10955,SABMiller
+PRD-01061,Unilever Surgelés 2,Alimentaire,Surgelés,1234,741,Unilever
+PRD-01062,Nestlé Surgelés 3,Alimentaire,Surgelés,14550,8998,Nestlé
+PRD-01063,SABMiller Surgelés 4,Alimentaire,Surgelés,2912,2122,SABMiller
+PRD-01064,SABMiller Surgelés 5,Alimentaire,Surgelés,13037,8140,SABMiller
+PRD-01065,Coca-Cola Surgelés 6,Alimentaire,Surgelés,5995,3619,Coca-Cola
+PRD-01066,Savanna Surgelés 7,Alimentaire,Surgelés,13935,9110,Savanna
+PRD-01067,Savanna Surgelés 8,Alimentaire,Surgelés,6634,4051,Savanna
+PRD-01068,FreshCo Surgelés 9,Alimentaire,Surgelés,2745,2130,FreshCo
+PRD-01069,Nestlé Surgelés 10,Alimentaire,Surgelés,8898,6357,Nestlé
+PRD-01070,Tropical Surgelés 11,Alimentaire,Surgelés,1329,936,Tropical
+PRD-01071,Coca-Cola Surgelés 12,Alimentaire,Surgelés,1325,958,Coca-Cola
+PRD-01072,Coca-Cola Surgelés 13,Alimentaire,Surgelés,1494,1245,Coca-Cola
+PRD-01073,SABMiller Surgelés 14,Alimentaire,Surgelés,6355,3906,SABMiller
+PRD-01074,SABMiller Surgelés 15,Alimentaire,Surgelés,8894,7472,SABMiller
+PRD-01075,Shea Gold Soins visage 1,Hygiène & Beauté,Soins visage,16777,9738,Shea Gold
+PRD-01076,Dove Soins visage 2,Hygiène & Beauté,Soins visage,23433,16139,Dove
+PRD-01077,Belle Nature Soins visage 3,Hygiène & Beauté,Soins visage,8540,5724,Belle Nature
+PRD-01078,Nivea Soins visage 4,Hygiène & Beauté,Soins visage,17121,11300,Nivea
+PRD-01079,Dove Soins visage 5,Hygiène & Beauté,Soins visage,23296,10932,Dove
+PRD-01080,L'Oréal Soins visage 6,Hygiène & Beauté,Soins visage,11999,5405,L'Oréal
+PRD-01081,L'Oréal Soins visage 7,Hygiène & Beauté,Soins visage,2758,1892,L'Oréal
+PRD-01082,Dove Soins visage 8,Hygiène & Beauté,Soins visage,4179,2697,Dove
+PRD-01083,L'Oréal Soins visage 9,Hygiène & Beauté,Soins visage,22102,14126,L'Oréal
+PRD-01084,Shea Gold Soins cheveux 1,Hygiène & Beauté,Soins cheveux,21010,11323,Shea Gold
+PRD-01085,AfroCare Soins cheveux 2,Hygiène & Beauté,Soins cheveux,24612,12500,AfroCare
+PRD-01086,AfroCare Soins cheveux 3,Hygiène & Beauté,Soins cheveux,1188,600,AfroCare
+PRD-01087,Dove Soins cheveux 4,Hygiène & Beauté,Soins cheveux,23362,16796,Dove
+PRD-01088,Nivea Soins cheveux 5,Hygiène & Beauté,Soins cheveux,7347,3549,Nivea
+PRD-01089,Belle Nature Soins cheveux 6,Hygiène & Beauté,Soins cheveux,14277,9541,Belle Nature
+PRD-01090,AfroCare Soins cheveux 7,Hygiène & Beauté,Soins cheveux,6055,3918,AfroCare
+PRD-01091,Belle Nature Soins cheveux 8,Hygiène & Beauté,Soins cheveux,16222,10882,Belle Nature
+PRD-01092,Shea Gold Soins cheveux 9,Hygiène & Beauté,Soins cheveux,7027,3356,Shea Gold
+PRD-01093,L'Oréal Soins cheveux 10,Hygiène & Beauté,Soins cheveux,3215,2003,L'Oréal
+PRD-01094,L'Oréal Parfums 1,Hygiène & Beauté,Parfums,1085,563,L'Oréal
+PRD-01095,Belle Nature Parfums 2,Hygiène & Beauté,Parfums,24515,17198,Belle Nature
+PRD-01096,Shea Gold Parfums 3,Hygiène & Beauté,Parfums,14240,8853,Shea Gold
+PRD-01097,L'Oréal Parfums 4,Hygiène & Beauté,Parfums,3685,1719,L'Oréal
+PRD-01098,Belle Nature Parfums 5,Hygiène & Beauté,Parfums,22694,13306,Belle Nature
+PRD-01099,Pure Essence Parfums 6,Hygiène & Beauté,Parfums,9861,5761,Pure Essence
+PRD-01100,Shea Gold Parfums 7,Hygiène & Beauté,Parfums,4059,2669,Shea Gold
+PRD-01101,Pure Essence Parfums 8,Hygiène & Beauté,Parfums,24333,17959,Pure Essence
+PRD-01102,Dove Parfums 9,Hygiène & Beauté,Parfums,6042,4079,Dove
+PRD-01103,L'Oréal Parfums 10,Hygiène & Beauté,Parfums,9488,5522,L'Oréal
+PRD-01104,Pure Essence Parfums 11,Hygiène & Beauté,Parfums,10753,6063,Pure Essence
+PRD-01105,Nivea Parfums 12,Hygiène & Beauté,Parfums,23218,15765,Nivea
+PRD-01106,Pure Essence Hygiène corporelle 1,Hygiène & Beauté,Hygiène corporelle,20459,9934,Pure Essence
+PRD-01107,L'Oréal Hygiène corporelle 2,Hygiène & Beauté,Hygiène corporelle,5305,2507,L'Oréal
+PRD-01108,Pure Essence Hygiène corporelle 3,Hygiène & Beauté,Hygiène corporelle,23340,11888,Pure Essence
+PRD-01109,Pure Essence Hygiène corporelle 4,Hygiène & Beauté,Hygiène corporelle,18641,12593,Pure Essence
+PRD-01110,Nivea Hygiène corporelle 5,Hygiène & Beauté,Hygiène corporelle,19897,14278,Nivea
+PRD-01111,Pure Essence Hygiène corporelle 6,Hygiène & Beauté,Hygiène corporelle,1929,1174,Pure Essence
+PRD-01112,Nivea Hygiène corporelle 7,Hygiène & Beauté,Hygiène corporelle,20598,12604,Nivea
+PRD-01113,Dove Hygiène corporelle 8,Hygiène & Beauté,Hygiène corporelle,20693,10111,Dove
+PRD-01114,Nivea Hygiène corporelle 9,Hygiène & Beauté,Hygiène corporelle,1568,1085,Nivea
+PRD-01115,Dove Hygiène corporelle 10,Hygiène & Beauté,Hygiène corporelle,7686,5604,Dove
+PRD-01116,Dove Maquillage 1,Hygiène & Beauté,Maquillage,16396,10331,Dove
+PRD-01117,Pure Essence Maquillage 2,Hygiène & Beauté,Maquillage,13869,6494,Pure Essence
+PRD-01118,L'Oréal Maquillage 3,Hygiène & Beauté,Maquillage,22049,14809,L'Oréal
+PRD-01119,AfroCare Maquillage 4,Hygiène & Beauté,Maquillage,24101,16156,AfroCare
+PRD-01120,L'Oréal Maquillage 5,Hygiène & Beauté,Maquillage,15318,9900,L'Oréal
+PRD-01121,Pure Essence Maquillage 6,Hygiène & Beauté,Maquillage,8528,4845,Pure Essence
+PRD-01122,AfroCare Maquillage 7,Hygiène & Beauté,Maquillage,3775,1813,AfroCare
+PRD-01123,Nivea Maquillage 8,Hygiène & Beauté,Maquillage,7113,3822,Nivea
+PRD-01124,L'Oréal Maquillage 9,Hygiène & Beauté,Maquillage,13478,6847,L'Oréal
+PRD-01125,Belle Nature Maquillage 10,Hygiène & Beauté,Maquillage,18266,9634,Belle Nature
+PRD-01126,Belle Nature Maquillage 11,Hygiène & Beauté,Maquillage,5729,3555,Belle Nature
+PRD-01127,Belle Nature Maquillage 12,Hygiène & Beauté,Maquillage,23099,13006,Belle Nature
+PRD-01128,Lenovo Téléphones 1,Électronique,Téléphones,179957,137959,Lenovo
+PRD-01129,JBL Téléphones 2,Électronique,Téléphones,143828,120941,JBL
+PRD-01130,Infinix Téléphones 3,Électronique,Téléphones,71185,54600,Infinix
+PRD-01131,Sony Téléphones 4,Électronique,Téléphones,238675,171712,Sony
+PRD-01132,Lenovo Téléphones 5,Électronique,Téléphones,145096,106392,Lenovo
+PRD-01133,Lenovo Téléphones 6,Électronique,Téléphones,103985,84646,Lenovo
+PRD-01134,JBL Téléphones 7,Électronique,Téléphones,165421,134250,JBL
+PRD-01135,HP Téléphones 8,Électronique,Téléphones,181355,134430,HP
+PRD-01136,Infinix Téléphones 9,Électronique,Téléphones,232304,195889,Infinix
+PRD-01137,Tecno Ordinateurs 1,Électronique,Ordinateurs,287356,215452,Tecno
+PRD-01138,Lenovo Ordinateurs 2,Électronique,Ordinateurs,82501,70965,Lenovo
+PRD-01139,Samsung Ordinateurs 3,Électronique,Ordinateurs,20944,14728,Samsung
+PRD-01140,Tecno Ordinateurs 4,Électronique,Ordinateurs,162119,117175,Tecno
+PRD-01141,HP Ordinateurs 5,Électronique,Ordinateurs,252829,208130,HP
+PRD-01142,Sony Ordinateurs 6,Électronique,Ordinateurs,89175,68557,Sony
+PRD-01143,Samsung Ordinateurs 7,Électronique,Ordinateurs,312968,227813,Samsung
+PRD-01144,Tecno Ordinateurs 8,Électronique,Ordinateurs,273555,234226,Tecno
+PRD-01145,Oppo Ordinateurs 9,Électronique,Ordinateurs,22325,18980,Oppo
+PRD-01146,Tecno Ordinateurs 10,Électronique,Ordinateurs,162479,120188,Tecno
+PRD-01147,JBL Ordinateurs 11,Électronique,Ordinateurs,332764,240161,JBL
+PRD-01148,Sony Ordinateurs 12,Électronique,Ordinateurs,291546,230445,Sony
+PRD-01149,Infinix Ordinateurs 13,Électronique,Ordinateurs,261561,210574,Infinix
+PRD-01150,HP Audio 1,Électronique,Audio,294753,248930,HP
+PRD-01151,Oppo Audio 2,Électronique,Audio,221228,186955,Oppo
+PRD-01152,Tecno Audio 3,Électronique,Audio,251173,214276,Tecno
+PRD-01153,JBL Audio 4,Électronique,Audio,115300,91314,JBL
+PRD-01154,Infinix Audio 5,Électronique,Audio,57037,46964,Infinix
+PRD-01155,Infinix Audio 6,Électronique,Audio,248715,220649,Infinix
+PRD-01156,Sony Audio 7,Électronique,Audio,119154,96135,Sony
+PRD-01157,Samsung Audio 8,Électronique,Audio,76358,62306,Samsung
+PRD-01158,Samsung Audio 9,Électronique,Audio,300573,224492,Samsung
+PRD-01159,Sony Audio 10,Électronique,Audio,169558,120632,Sony
+PRD-01160,Lenovo Audio 11,Électronique,Audio,264949,193230,Lenovo
+PRD-01161,Sony Audio 12,Électronique,Audio,190686,143601,Sony
+PRD-01162,Oppo Accessoires 1,Électronique,Accessoires,80700,65596,Oppo
+PRD-01163,Samsung Accessoires 2,Électronique,Accessoires,139156,106625,Samsung
+PRD-01164,Sony Accessoires 3,Électronique,Accessoires,254843,186519,Sony
+PRD-01165,Infinix Accessoires 4,Électronique,Accessoires,343349,272336,Infinix
+PRD-01166,Sony Accessoires 5,Électronique,Accessoires,209203,160542,Sony
+PRD-01167,Tecno Accessoires 6,Électronique,Accessoires,226749,197920,Tecno
+PRD-01168,Oppo Accessoires 7,Électronique,Accessoires,67697,57405,Oppo
+PRD-01169,JBL Accessoires 8,Électronique,Accessoires,78023,65120,JBL
+PRD-01170,Sony Accessoires 9,Électronique,Accessoires,100999,71685,Sony
+PRD-01171,Sony Accessoires 10,Électronique,Accessoires,92034,81323,Sony
+PRD-01172,Samsung Accessoires 11,Électronique,Accessoires,263413,234328,Samsung
+PRD-01173,HP Électroménager 1,Électronique,Électroménager,229300,170543,HP
+PRD-01174,Samsung Électroménager 2,Électronique,Électroménager,265210,188320,Samsung
+PRD-01175,HP Électroménager 3,Électronique,Électroménager,294534,228480,HP
+PRD-01176,HP Électroménager 4,Électronique,Électroménager,48546,37191,HP
+PRD-01177,HP Électroménager 5,Électronique,Électroménager,165437,140415,HP
+PRD-01178,JBL Électroménager 6,Électronique,Électroménager,62887,48961,JBL
+PRD-01179,Tecno Électroménager 7,Électronique,Électroménager,273338,237052,Tecno
+PRD-01180,Lenovo Électroménager 8,Électronique,Électroménager,42294,37847,Lenovo
+PRD-01181,Lenovo Électroménager 9,Électronique,Électroménager,203650,146301,Lenovo
+PRD-01182,Sony Électroménager 10,Électronique,Électroménager,141846,107377,Sony
+PRD-01183,Tecno Électroménager 11,Électronique,Électroménager,209274,153583,Tecno
+PRD-01184,HP Électroménager 12,Électronique,Électroménager,40156,29936,HP
+PRD-01185,Tecno Électroménager 13,Électronique,Électroménager,279698,220070,Tecno
+PRD-01186,Woodin Homme 1,Mode,Homme,43554,21844,Woodin
+PRD-01187,Zara Homme 2,Mode,Homme,41465,24781,Zara
+PRD-01188,Classic Fit Homme 3,Mode,Homme,34765,19223,Classic Fit
+PRD-01189,Vlisco Homme 4,Mode,Homme,76941,39188,Vlisco
+PRD-01190,Classic Fit Homme 5,Mode,Homme,37860,24764,Classic Fit
+PRD-01191,H&M Homme 6,Mode,Homme,59236,24308,H&M
+PRD-01192,Woodin Homme 7,Mode,Homme,50041,21223,Woodin
+PRD-01193,Classic Fit Homme 8,Mode,Homme,39713,22610,Classic Fit
+PRD-01194,Woodin Femme 1,Mode,Femme,68434,30849,Woodin
+PRD-01195,Zara Femme 2,Mode,Femme,23756,13416,Zara
+PRD-01196,Classic Fit Femme 3,Mode,Femme,38247,19770,Classic Fit
+PRD-01197,Vlisco Femme 4,Mode,Femme,28239,15580,Vlisco
+PRD-01198,Woodin Femme 5,Mode,Femme,16184,10299,Woodin
+PRD-01199,Classic Fit Femme 6,Mode,Femme,22151,13647,Classic Fit
+PRD-01200,Afrika Style Femme 7,Mode,Femme,56692,34986,Afrika Style
+PRD-01201,Zara Femme 8,Mode,Femme,42297,27184,Zara
+PRD-01202,H&M Femme 9,Mode,Femme,58166,32191,H&M
+PRD-01203,Classic Fit Femme 10,Mode,Femme,20745,11559,Classic Fit
+PRD-01204,Urban Wear Femme 11,Mode,Femme,40284,18616,Urban Wear
+PRD-01205,Zara Femme 12,Mode,Femme,24950,14438,Zara
+PRD-01206,Woodin Enfant 1,Mode,Enfant,53789,31698,Woodin
+PRD-01207,Afrika Style Enfant 2,Mode,Enfant,43412,24847,Afrika Style
+PRD-01208,Urban Wear Enfant 3,Mode,Enfant,44930,26709,Urban Wear
+PRD-01209,Vlisco Enfant 4,Mode,Enfant,23131,14447,Vlisco
+PRD-01210,Zara Enfant 5,Mode,Enfant,58260,35267,Zara
+PRD-01211,Urban Wear Enfant 6,Mode,Enfant,43797,20643,Urban Wear
+PRD-01212,H&M Enfant 7,Mode,Enfant,16940,8104,H&M
+PRD-01213,Woodin Enfant 8,Mode,Enfant,58518,23818,Woodin
+PRD-01214,Afrika Style Enfant 9,Mode,Enfant,48550,19704,Afrika Style
+PRD-01215,Classic Fit Enfant 10,Mode,Enfant,17141,10829,Classic Fit
+PRD-01216,H&M Enfant 11,Mode,Enfant,25577,12471,H&M
+PRD-01217,Woodin Chaussures 1,Mode,Chaussures,5550,3794,Woodin
+PRD-01218,Woodin Chaussures 2,Mode,Chaussures,56399,37343,Woodin
+PRD-01219,Classic Fit Chaussures 3,Mode,Chaussures,60718,40634,Classic Fit
+PRD-01220,Zara Chaussures 4,Mode,Chaussures,46777,26157,Zara
+PRD-01221,Vlisco Chaussures 5,Mode,Chaussures,28575,11726,Vlisco
+PRD-01222,Woodin Chaussures 6,Mode,Chaussures,75403,41975,Woodin
+PRD-01223,Classic Fit Chaussures 7,Mode,Chaussures,7097,3921,Classic Fit
+PRD-01224,Afrika Style Chaussures 8,Mode,Chaussures,51097,34946,Afrika Style
+PRD-01225,H&M Chaussures 9,Mode,Chaussures,65269,27104,H&M
+PRD-01226,Zara Chaussures 10,Mode,Chaussures,79526,52842,Zara
+PRD-01227,Afrika Style Accessoires mode 1,Mode,Accessoires mode,48498,24951,Afrika Style
+PRD-01228,Classic Fit Accessoires mode 2,Mode,Accessoires mode,42761,24153,Classic Fit
+PRD-01229,Vlisco Accessoires mode 3,Mode,Accessoires mode,25194,13188,Vlisco
+PRD-01230,Vlisco Accessoires mode 4,Mode,Accessoires mode,25820,13264,Vlisco
+PRD-01231,Afrika Style Accessoires mode 5,Mode,Accessoires mode,76888,51533,Afrika Style
+PRD-01232,Classic Fit Accessoires mode 6,Mode,Accessoires mode,18207,11592,Classic Fit
+PRD-01233,Urban Wear Accessoires mode 7,Mode,Accessoires mode,8333,5233,Urban Wear
+PRD-01234,Afrika Style Accessoires mode 8,Mode,Accessoires mode,7855,5492,Afrika Style
+PRD-01235,Vlisco Accessoires mode 9,Mode,Accessoires mode,55771,31177,Vlisco
+PRD-01236,Zara Accessoires mode 10,Mode,Accessoires mode,20055,9785,Zara
+PRD-01237,Urban Wear Accessoires mode 11,Mode,Accessoires mode,69049,46860,Urban Wear
+PRD-01238,H&M Accessoires mode 12,Mode,Accessoires mode,74065,34340,H&M
+PRD-01239,Urban Wear Accessoires mode 13,Mode,Accessoires mode,48004,22026,Urban Wear
+PRD-01240,H&M Accessoires mode 14,Mode,Accessoires mode,35161,18868,H&M
+PRD-01241,HomeStyle Meubles 1,Maison,Meubles,165846,129716,HomeStyle
+PRD-01242,Maison Africa Meubles 2,Maison,Meubles,159148,103643,Maison Africa
+PRD-01243,Dekor Meubles 3,Maison,Meubles,184475,127327,Dekor
+PRD-01244,Confort Plus Meubles 4,Maison,Meubles,138670,86678,Confort Plus
+PRD-01245,HomeStyle Meubles 5,Maison,Meubles,101593,68733,HomeStyle
+PRD-01246,IKEA Meubles 6,Maison,Meubles,120813,69787,IKEA
+PRD-01247,Artisan Bois Meubles 7,Maison,Meubles,66497,49035,Artisan Bois
+PRD-01248,IKEA Meubles 8,Maison,Meubles,48098,30370,IKEA
+PRD-01249,Dekor Meubles 9,Maison,Meubles,118663,94315,Dekor
+PRD-01250,Artisan Bois Meubles 10,Maison,Meubles,164820,108112,Artisan Bois
+PRD-01251,Confort Plus Décoration 1,Maison,Décoration,105236,72554,Confort Plus
+PRD-01252,HomeStyle Décoration 2,Maison,Décoration,38753,25332,HomeStyle
+PRD-01253,Artisan Bois Décoration 3,Maison,Décoration,163406,91137,Artisan Bois
+PRD-01254,Confort Plus Décoration 4,Maison,Décoration,71548,51277,Confort Plus
+PRD-01255,Artisan Bois Décoration 5,Maison,Décoration,23606,17936,Artisan Bois
+PRD-01256,Confort Plus Décoration 6,Maison,Décoration,139654,101661,Confort Plus
+PRD-01257,Confort Plus Décoration 7,Maison,Décoration,163273,108164,Confort Plus
+PRD-01258,Confort Plus Décoration 8,Maison,Décoration,20348,14994,Confort Plus
+PRD-01259,IKEA Décoration 9,Maison,Décoration,194126,135686,IKEA
+PRD-01260,Dekor Décoration 10,Maison,Décoration,165511,132361,Dekor
+PRD-01261,Confort Plus Linge de maison 1,Maison,Linge de maison,13678,9170,Confort Plus
+PRD-01262,Dekor Linge de maison 2,Maison,Linge de maison,152019,97847,Dekor
+PRD-01263,IKEA Linge de maison 3,Maison,Linge de maison,43101,28563,IKEA
+PRD-01264,HomeStyle Linge de maison 4,Maison,Linge de maison,89309,55857,HomeStyle
+PRD-01265,IKEA Linge de maison 5,Maison,Linge de maison,8687,5581,IKEA
+PRD-01266,Maison Africa Linge de maison 6,Maison,Linge de maison,142827,103166,Maison Africa
+PRD-01267,IKEA Linge de maison 7,Maison,Linge de maison,111794,86830,IKEA
+PRD-01268,IKEA Linge de maison 8,Maison,Linge de maison,93905,72366,IKEA
+PRD-01269,Maison Africa Linge de maison 9,Maison,Linge de maison,101180,62818,Maison Africa
+PRD-01270,Dekor Linge de maison 10,Maison,Linge de maison,141966,98826,Dekor
+PRD-01271,Confort Plus Linge de maison 11,Maison,Linge de maison,196108,144937,Confort Plus
+PRD-01272,Dekor Linge de maison 12,Maison,Linge de maison,31494,23694,Dekor
+PRD-01273,Dekor Linge de maison 13,Maison,Linge de maison,103123,59829,Dekor
+PRD-01274,IKEA Linge de maison 14,Maison,Linge de maison,57421,34596,IKEA
+PRD-01275,Confort Plus Linge de maison 15,Maison,Linge de maison,69955,42188,Confort Plus
+PRD-01276,IKEA Cuisine 1,Maison,Cuisine,58719,42592,IKEA
+PRD-01277,Dekor Cuisine 2,Maison,Cuisine,117245,74452,Dekor
+PRD-01278,Maison Africa Cuisine 3,Maison,Cuisine,90970,61761,Maison Africa
+PRD-01279,HomeStyle Cuisine 4,Maison,Cuisine,111728,74203,HomeStyle
+PRD-01280,Confort Plus Cuisine 5,Maison,Cuisine,186772,108813,Confort Plus
+PRD-01281,Artisan Bois Cuisine 6,Maison,Cuisine,50045,35245,Artisan Bois
+PRD-01282,Confort Plus Cuisine 7,Maison,Cuisine,11599,7120,Confort Plus
+PRD-01283,Artisan Bois Cuisine 8,Maison,Cuisine,182946,128921,Artisan Bois
+PRD-01284,Artisan Bois Cuisine 9,Maison,Cuisine,159102,101347,Artisan Bois
+PRD-01285,Maison Africa Cuisine 10,Maison,Cuisine,100580,79533,Maison Africa
+PRD-01286,Dekor Cuisine 11,Maison,Cuisine,193175,138507,Dekor
+PRD-01287,IKEA Cuisine 12,Maison,Cuisine,175216,120886,IKEA
+PRD-01288,IKEA Bricolage 1,Maison,Bricolage,145321,101362,IKEA
+PRD-01289,Artisan Bois Bricolage 2,Maison,Bricolage,194081,151634,Artisan Bois
+PRD-01290,HomeStyle Bricolage 3,Maison,Bricolage,69697,43688,HomeStyle
+PRD-01291,Artisan Bois Bricolage 4,Maison,Bricolage,18822,13512,Artisan Bois
+PRD-01292,Artisan Bois Bricolage 5,Maison,Bricolage,172290,121464,Artisan Bois
+PRD-01293,HomeStyle Bricolage 6,Maison,Bricolage,126479,73123,HomeStyle
+PRD-01294,Confort Plus Bricolage 7,Maison,Bricolage,174859,138318,Confort Plus
+PRD-01295,IKEA Bricolage 8,Maison,Bricolage,49250,30973,IKEA
+PRD-01296,HomeStyle Bricolage 9,Maison,Bricolage,199493,122351,HomeStyle
+PRD-01297,Confort Plus Bricolage 10,Maison,Bricolage,195733,119379,Confort Plus
+PRD-01298,Artisan Bois Bricolage 11,Maison,Bricolage,174898,120519,Artisan Bois
+PRD-01299,Artisan Bois Bricolage 12,Maison,Bricolage,61995,49147,Artisan Bois
+PRD-01300,HomeStyle Bricolage 13,Maison,Bricolage,159840,116149,HomeStyle
+PRD-01301,HomeStyle Bricolage 14,Maison,Bricolage,87845,64913,HomeStyle
+PRD-01302,Confort Plus Bricolage 15,Maison,Bricolage,114488,68907,Confort Plus
