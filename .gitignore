@@ -16,8 +16,9 @@ dist-ssr
 .env
 .env.local
 
-# Zips bruts d'origine, déjà réorganisés dans project-sources/ + public/projects/
+# Fichiers bruts d'origine, déjà copiés dans public/projects/ et public/certifications/
 /PROJETS/
+/CERTIFICATIONS/
 
 # Editor directories and files
 .vscode/*
